@@ -1,0 +1,475 @@
+/* =========================================================
+   Ulbra Carreiras — Identidade Visual Ulbra 2026
+   Bootstrap 4.3.1 | classes próprias prefixadas com .ulbra-
+   ========================================================= */
+:root {
+  --ulbra-verde-escuro: #0D3634;
+  --ulbra-verde: #045A52;
+  --ulbra-verde-claro: #91BAA3;
+  --ulbra-areia: #F5CE99;
+  --ulbra-dourado: #CCA269;
+  --ulbra-marrom: #66563D;
+  --ulbra-branco: #FFFFFF;
+  --ulbra-fundo: #FDF8F1;               /* areia a ~12% sobre branco */
+  --ulbra-tag: rgba(145, 186, 163, .28); /* verde-claro translúcido */
+  --ulbra-font-destaque: 'Playfair Display', Georgia, serif;
+  --ulbra-font-base: 'Inter', Arial, sans-serif;
+  --ulbra-ease: cubic-bezier(.2, .7, .2, 1);
+  /* textura granulada do gradiente da marca */
+  --ulbra-grao: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- Base (escopada) ---------- */
+.ulbra-carreiras {
+  font-family: var(--ulbra-font-base);
+  color: var(--ulbra-verde-escuro);
+  background: var(--ulbra-fundo);
+  font-size: 1rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+.ulbra-carreiras a:not([class]) { color: var(--ulbra-verde); }
+.ulbra-carreiras a:focus-visible,
+.ulbra-carreiras button:focus-visible,
+.ulbra-carreiras input:focus-visible {
+  outline: 3px solid var(--ulbra-areia);
+  outline-offset: 3px;
+}
+.ulbra-container { max-width: 1140px; }
+.ulbra-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* =========================================================
+   HERO
+   ========================================================= */
+.ulbra-hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--ulbra-branco);
+  background-color: var(--ulbra-verde-escuro);
+  display: flex;
+  flex-direction: column;
+}
+/* camada da foto: permite o zoom suave de entrada sem mexer no texto */
+.ulbra-hero::before {
+  content: "";
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: -2;
+  background-image: var(--ulbra-hero-img);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center right;
+  transform-origin: 75% 40%;
+  animation: ulbra-kenburns 2.6s var(--ulbra-ease) both;
+}
+/* véu de leitura + grão sutil */
+.ulbra-hero::after {
+  content: "";
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: -1;
+  background: var(--ulbra-grao);
+  opacity: .06;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+.ulbra-hero > .container { width: 100%; position: relative; }
+
+.ulbra-hero--home     { --ulbra-hero-img: url(../img/hero-home.jpg);      min-height: 704px; padding: 90px 0 80px; }
+.ulbra-hero--trabalhe { --ulbra-hero-img: url(../img/hero-parceiros.jpg); }
+.ulbra-hero--parceiras{ --ulbra-hero-img: url(../img/hero-empresas.jpg);  }
+.ulbra-hero--vagas    { min-height: 715px; padding: 150px 0 0; }
+
+.ulbra-hero__titulo { margin: 0; line-height: 0; }
+.ulbra-hero__logo {
+  display: block;
+  width: 500px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 48px;
+  animation: ulbra-decolar 1.1s cubic-bezier(.16, 1, .3, 1) .15s backwards;
+}
+.ulbra-hero--home .ulbra-hero__logo { width: 430px; margin-bottom: 24px; }
+.ulbra-hero__logo-link { display: inline-block; }
+
+.ulbra-hero__texto {
+  font-size: 1.5rem;
+  line-height: 1.5;
+  max-width: 560px;
+  font-weight: 300;
+  animation: ulbra-subir .9s var(--ulbra-ease) .35s backwards;
+}
+.ulbra-hero__texto strong,
+.ulbra-hero__texto .ulbra-dest {
+  color: var(--ulbra-areia);
+  font-family: var(--ulbra-font-base);
+  font-weight: 600;
+}
+.ulbra-hero--home .ulbra-hero__texto {
+  font-family: var(--ulbra-font-destaque);
+  font-weight: 600;
+  font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+  line-height: 1.3;
+  margin-bottom: 48px;
+}
+
+/* =========================================================
+   CARDS DA HOME
+   ========================================================= */
+.ulbra-cards > [class*="col-"] { animation: ulbra-subir .9s var(--ulbra-ease) backwards; }
+.ulbra-cards > [class*="col-"]:nth-child(1) { animation-delay: .55s; }
+.ulbra-cards > [class*="col-"]:nth-child(2) { animation-delay: .72s; }
+
+.ulbra-card {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  padding: 26px 28px 28px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .86);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, .55);
+  box-shadow: 0 10px 30px rgba(13, 54, 52, .18);
+  transition: transform .4s var(--ulbra-ease), box-shadow .4s var(--ulbra-ease);
+}
+.ulbra-card:hover,
+.ulbra-card:focus-within { transform: translateY(-8px); box-shadow: 0 22px 44px rgba(13, 54, 52, .28); }
+/* no hover do card, só o botão muda para areia */
+.ulbra-card:hover .ulbra-btn--primario,
+.ulbra-card:focus-within .ulbra-btn--primario { background: var(--ulbra-areia); border-color: var(--ulbra-areia); color: var(--ulbra-verde-escuro); }
+
+.ulbra-card__icone {
+  width: 64px; height: 64px;
+  border-radius: 12px;
+  background: var(--ulbra-branco);
+  box-shadow: 0 4px 14px rgba(13, 54, 52, .1);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 24px;
+}
+.ulbra-card__titulo {
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -.03em;
+  text-transform: uppercase;
+  color: var(--ulbra-verde);
+  margin-bottom: 14px;
+}
+.ulbra-card__texto { font-size: 1.05rem; color: var(--ulbra-verde-escuro); min-height: 56px; }
+
+.ulbra-icone svg {
+  width: 34px; height: 34px;
+  fill: none;
+  stroke: var(--ulbra-verde);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* =========================================================
+   BOTÕES
+   ========================================================= */
+.ulbra-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: .8rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: .95rem;
+  transition: background-color .25s, color .25s, border-color .25s, transform .25s var(--ulbra-ease), box-shadow .25s;
+}
+/* brilho que atravessa o botão no hover */
+.ulbra-btn::after {
+  content: "";
+  position: absolute;
+  top: 0; bottom: 0; left: -60%;
+  width: 40%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .35), transparent);
+  transform: skewX(-20deg);
+  pointer-events: none;
+}
+.ulbra-btn:hover::after,
+.ulbra-btn:focus-visible::after { animation: ulbra-brilho .75s ease; }
+.ulbra-btn:hover { transform: translateY(-2px); }
+.ulbra-btn:active { transform: translateY(0); }
+.ulbra-btn:focus { box-shadow: 0 0 0 .2rem rgba(204, 162, 105, .55); }
+
+.ulbra-btn--primario { background: var(--ulbra-verde); border: 1px solid var(--ulbra-verde); color: var(--ulbra-branco); min-width: 210px; }
+.ulbra-btn--primario:hover,
+.ulbra-btn--primario:focus { background: var(--ulbra-verde-escuro); border-color: var(--ulbra-verde-escuro); color: var(--ulbra-branco); }
+
+.ulbra-btn--ouro { background: var(--ulbra-dourado); border: 1px solid var(--ulbra-dourado); color: var(--ulbra-verde-escuro); }
+.ulbra-btn--ouro:hover,
+.ulbra-btn--ouro:focus { background: var(--ulbra-areia); border-color: var(--ulbra-areia); color: var(--ulbra-verde-escuro); }
+
+.ulbra-btn--borda { background: var(--ulbra-branco); border: 1px solid var(--ulbra-verde); color: var(--ulbra-verde-escuro); }
+.ulbra-btn--borda:hover,
+.ulbra-btn--borda:focus { background: var(--ulbra-verde); color: var(--ulbra-branco); }
+
+.ulbra-seta { display: inline-block; margin-left: 12px; transition: transform .3s var(--ulbra-ease); }
+.ulbra-btn:hover .ulbra-seta,
+.ulbra-btn:focus .ulbra-seta { transform: translateX(6px); }
+
+/* =========================================================
+   BUSCA
+   ========================================================= */
+.ulbra-busca-wrap { padding-bottom: 98px; margin-top: auto; }
+.ulbra-busca {
+  background: rgba(13, 54, 52, .55);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(245, 206, 153, .18);
+  border-radius: 10px;
+  padding: 24px;
+  animation: ulbra-subir .9s var(--ulbra-ease) .55s backwards;
+}
+.ulbra-busca__campo { position: relative; }
+.ulbra-busca__campo svg {
+  position: absolute; left: 30px; top: 13px;
+  width: 24px; height: 24px;
+  fill: none; stroke: var(--ulbra-verde); stroke-width: 2; stroke-linecap: round;
+  pointer-events: none;
+  transition: transform .3s var(--ulbra-ease);
+}
+.ulbra-busca .form-control {
+  height: 50px;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: var(--ulbra-branco);
+  padding-left: 50px;
+  font-size: 1rem;
+  color: var(--ulbra-verde-escuro);
+  transition: border-color .25s, box-shadow .25s;
+}
+.ulbra-busca .form-control::placeholder { color: var(--ulbra-marrom); opacity: 1; }
+.ulbra-busca .form-control:focus { border-color: var(--ulbra-dourado); box-shadow: 0 0 0 4px rgba(204, 162, 105, .3); }
+.ulbra-busca__campo:focus-within svg { transform: scale(1.12) rotate(-8deg); }
+.ulbra-busca__filtrar {
+  display: flex; align-items: center;
+  height: 50px; width: 100%;
+  padding: 0;
+  background: none; border: 0;
+  color: var(--ulbra-branco);
+  font-weight: 600; font-size: .95rem;
+  cursor: pointer;
+}
+.ulbra-busca__filtrar svg {
+  width: 48px; height: 30px; margin-right: 20px;
+  fill: none; stroke: var(--ulbra-areia); stroke-width: 3; stroke-linecap: round;
+}
+.ulbra-busca__filtrar svg path { transition: transform .35s var(--ulbra-ease); }
+.ulbra-busca__filtrar:hover svg path { transform: translateX(6px); }
+.ulbra-busca__filtrar:hover { color: var(--ulbra-areia); }
+.ulbra-busca__filtrar:hover svg { stroke: var(--ulbra-areia); }
+
+/* =========================================================
+   LISTA DE VAGAS
+   ========================================================= */
+.ulbra-vagas { padding: 64px 0 70px; }
+.ulbra-vagas__titulo {
+  position: relative;
+  font-family: var(--ulbra-font-destaque);
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 700;
+  color: var(--ulbra-verde-escuro);
+  text-align: center;
+  margin-bottom: 48px;
+  padding-bottom: 18px;
+}
+.ulbra-vagas__titulo::after {
+  content: "";
+  position: absolute; left: 50%; bottom: 0;
+  width: 72px; height: 3px; margin-left: -36px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--ulbra-dourado), var(--ulbra-areia));
+  transform: scaleX(0);
+  transition: transform .8s var(--ulbra-ease) .3s;
+}
+.ulbra-vagas__titulo.ulbra-visivel::after,
+html:not(.ulbra-js) .ulbra-vagas__titulo::after { transform: scaleX(1); }
+
+.ulbra-vaga {
+  position: relative;
+  overflow: hidden;
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--ulbra-branco);
+  border-radius: 14px;
+  padding: 26px 30px;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 10px rgba(13, 54, 52, .06);
+  transition: box-shadow .35s var(--ulbra-ease), transform .35s var(--ulbra-ease);
+}
+.ulbra-vaga:hover,
+.ulbra-vaga:focus-within { box-shadow: 0 16px 36px rgba(13, 54, 52, .16); transform: translateY(-3px); }
+.ulbra-vaga--destaque { box-shadow: 0 8px 28px rgba(13, 54, 52, .13); }
+
+.ulbra-vaga__tag {
+  display: inline-block;
+  background: var(--ulbra-tag);
+  color: var(--ulbra-verde);
+  font-size: .75rem; font-weight: 800;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  padding: .35rem .85rem;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+.ulbra-vaga__titulo { font-size: 1.3rem; font-weight: 700; color: var(--ulbra-verde-escuro); margin-bottom: 6px; }
+.ulbra-vaga__local { color: var(--ulbra-marrom); margin: 0; display: flex; align-items: center; }
+.ulbra-vaga__local svg { width: 16px; height: 16px; margin-right: 6px; fill: none; stroke: var(--ulbra-dourado); stroke-width: 2; }
+
+/* =========================================================
+   FAIXA DE LINKS (gradiente granulado da marca)
+   ========================================================= */
+.ulbra-faixa {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 80px 0;
+  background: linear-gradient(160deg, var(--ulbra-verde-escuro) 0%, var(--ulbra-verde) 100%);
+}
+.ulbra-faixa::before {          /* grão */
+  content: "";
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0;
+  z-index: -1;
+  background: var(--ulbra-grao);
+  opacity: .12;
+  mix-blend-mode: overlay;
+}
+.ulbra-faixa::after {           /* brilho dourado que passeia lentamente */
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 520px; height: 520px;
+  top: -200px; left: -120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(245, 206, 153, .22) 0%, rgba(245, 206, 153, 0) 65%);
+  animation: ulbra-orbita 18s ease-in-out infinite alternate;
+}
+.ulbra-faixa__link {
+  display: flex; align-items: center;
+  height: 100%;
+  padding: 34px 36px;
+  border: 1px solid rgba(145, 186, 163, .45);
+  border-radius: 12px;
+  background: rgba(13, 54, 52, .35);
+  color: var(--ulbra-branco);
+  text-decoration: none;
+  transition: transform .35s var(--ulbra-ease), border-color .35s, background-color .35s;
+}
+.ulbra-carreiras .ulbra-faixa__link:hover,
+.ulbra-carreiras .ulbra-faixa__link:focus { color: var(--ulbra-branco); text-decoration: none; border-color: var(--ulbra-dourado); background: rgba(13, 54, 52, .65); transform: translateY(-5px); }
+.ulbra-faixa__ico svg {
+  width: 56px; height: 56px; margin-right: 22px;
+  fill: none; stroke: var(--ulbra-areia); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+  transition: transform .4s var(--ulbra-ease);
+}
+.ulbra-faixa__link:hover .ulbra-faixa__ico svg { transform: scale(1.12) rotate(-6deg); }
+.ulbra-faixa__link strong { display: block; text-transform: uppercase; font-size: 1.15rem; }
+.ulbra-faixa__sub { display: block; text-transform: uppercase; font-size: 1.15rem; font-weight: 300; color: var(--ulbra-areia); }
+
+/* =========================================================
+   RODAPÉ
+   ========================================================= */
+.ulbra-rodape { background: var(--ulbra-verde-escuro); color: var(--ulbra-branco); text-align: center; padding: 48px 0 40px; }
+.ulbra-rodape__logos { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; margin-bottom: 28px; }
+.ulbra-rodape__logos img { height: 38px; width: auto; margin: 0 36px 8px; transition: transform .3s var(--ulbra-ease); }
+.ulbra-rodape__logos img.ulbra-rodape__ulbra { height: 46px; }
+.ulbra-rodape__logos img:hover { transform: scale(1.05); }
+.ulbra-rodape small { display: block; font-size: .8rem; line-height: 1.8; color: rgba(255, 255, 255, .88); }
+
+/* =========================================================
+   RESPONSIVO
+   ========================================================= */
+@media (max-width: 991.98px) {
+  .ulbra-hero--vagas { padding-top: 90px; min-height: 620px; }
+  .ulbra-hero::before { background-position: 70% center; }
+  /* véu para leitura quando o texto encosta na foto (tablet) */
+  .ulbra-hero::before {
+    background-image: linear-gradient(90deg, rgba(13, 54, 52, .88) 0%, rgba(13, 54, 52, .25) 75%), var(--ulbra-hero-img);
+  }
+  .ulbra-card__texto { min-height: 0; }
+}
+
+/* Celular: imagens verticais próprias (foto no topo, texto na área escura) */
+@media (max-width: 767.98px) {
+  .ulbra-hero--home     { --ulbra-hero-img: url(../img/mobile-home.jpg); }
+  .ulbra-hero--trabalhe { --ulbra-hero-img: url(../img/mobile-empresa.jpg); }
+  .ulbra-hero--parceiras{ --ulbra-hero-img: url(../img/mobile-parceiros.jpg); }
+
+  .ulbra-hero--home,
+  .ulbra-hero--trabalhe,
+  .ulbra-hero--parceiras {
+    /* a base da foto é #183D36; o fundo continua nela e escurece até o verde-escuro */
+    background-image: linear-gradient(180deg, #183D36 0, #183D36 133vw, var(--ulbra-verde-escuro) 100%);
+    min-height: 0;
+    padding: 72vw 0 0;
+  }
+  .ulbra-hero::before {
+    background-image: var(--ulbra-hero-img);
+    bottom: auto;
+    height: 133vw;              /* proporção 402 × 534 */
+    background-size: 100% auto;
+    background-position: top center;
+    transform-origin: 50% 20%;
+  }
+  .ulbra-hero--home { padding-bottom: 32px; }
+  .ulbra-hero__logo,
+  .ulbra-hero--home .ulbra-hero__logo { width: 100%; margin-bottom: 20px; }
+  .ulbra-hero__logo-link { display: block; }
+  .ulbra-hero__texto { font-size: 1.125rem; margin-bottom: 28px; }
+  .ulbra-hero--home .ulbra-hero__texto { margin-bottom: 28px; }
+  .ulbra-busca-wrap { padding-bottom: 40px; }
+  .ulbra-busca { padding: 16px; }
+  .ulbra-busca .form-control { font-size: .9rem; padding-left: 46px; }
+  .ulbra-busca__campo svg { left: 26px; }
+  /* celular: só o ícone do filtro ao lado da busca */
+  .ulbra-busca__filtrar { width: 50px; justify-content: center; }
+  .ulbra-busca__filtrar svg { width: 36px; height: 24px; margin-right: 0; }
+  .ulbra-busca__filtrar-texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .ulbra-vagas { padding: 48px 0; }
+  .ulbra-faixa { padding: 56px 0; }
+  .ulbra-faixa__link { padding: 24px; }
+  .ulbra-faixa__link strong,
+  .ulbra-faixa__sub { font-size: 1rem; }
+  .ulbra-faixa__ico svg { width: 44px; height: 44px; margin-right: 16px; }
+}
+@media (max-width: 575.98px) {
+  .ulbra-btn--primario { width: 100%; }
+  .ulbra-vaga { flex-direction: column; align-items: flex-start; padding: 22px; }
+  .ulbra-vaga .ulbra-btn { margin-top: 18px; width: 100%; }
+  .ulbra-rodape__logos img { margin: 0 14px 16px; }
+}
+
+/* =========================================================
+   ANIMAÇÕES
+   ========================================================= */
+@keyframes ulbra-subir   { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+@keyframes ulbra-kenburns{ from { transform: scale(1.1); opacity: .4; } to { transform: scale(1); opacity: 1; } }
+@keyframes ulbra-decolar { from { opacity: 0; transform: translate(-160px, 26px) rotate(-6deg); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes ulbra-brilho  { from { left: -60%; } to { left: 130%; } }
+@keyframes ulbra-orbita  { from { transform: translate(0, 0); } to { transform: translate(70vw, 260px); } }
+
+/* Revelação ao rolar (ativa só com JavaScript) */
+.ulbra-js .ulbra-reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity .8s var(--ulbra-ease), transform .8s var(--ulbra-ease), box-shadow .35s var(--ulbra-ease);
+}
+.ulbra-js .ulbra-reveal.ulbra-visivel { opacity: 1; transform: none; }
+.ulbra-js .ulbra-vaga.ulbra-reveal.ulbra-visivel:hover { transform: translateY(-3px); }
+
+/* Menos movimento para quem prefere */
+@media (prefers-reduced-motion: reduce) {
+  .ulbra-carreiras *,
+  .ulbra-carreiras *::before,
+  .ulbra-carreiras *::after { animation: none !important; transition: none !important; }
+  .ulbra-js .ulbra-reveal { opacity: 1; transform: none; }
+  .ulbra-vagas__titulo::after { transform: scaleX(1); }
+}
