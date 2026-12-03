@@ -16,6 +16,7 @@
 <body class="ulbra-carreiras">
 
 <header class="ulbra-hero ulbra-hero--vagas ulbra-hero--parceiras">
+  <div class="ulbra-hero__bg" aria-hidden="true"></div>
   <div class="container ulbra-container">
     <h1 class="ulbra-hero__titulo">
       <a class="ulbra-hero__logo-link" href="index.html"><img class="ulbra-hero__logo" src="img/logo-ulbra-carreiras.png" alt="Ulbra Carreiras" width="423" height="76"></a>
@@ -30,7 +31,20 @@
           <input type="search" class="form-control" placeholder="Pesquise por cargo, curso ou palavra-chave" aria-label="Pesquisar vagas">
         </div>
         <div class="col-auto col-md-3 pl-0 pl-md-3">
-          <button type="button" class="ulbra-busca__filtrar"><svg viewBox="0 0 48 30" aria-hidden="true"><path d="M2 4h44"/><path d="M2 15h32"/><path d="M2 26h20"/></svg> <span class="ulbra-busca__filtrar-texto">Filtrar vagas</span></button>
+          <button type="button" class="ulbra-busca__filtrar" aria-expanded="false" aria-controls="ulbra-filtros"><svg viewBox="0 0 48 30" aria-hidden="true"><path d="M2 4h44"/><path d="M2 15h32"/><path d="M2 26h20"/></svg> <span class="ulbra-busca__filtrar-texto">Filtrar vagas</span></button>
+        </div>
+      </div>
+      <div class="ulbra-filtros" id="ulbra-filtros" hidden>
+        <div class="row">
+          <div class="col-md-4 mb-3 mb-md-0">
+            <label class="ulbra-filtros__campo">Tipo de Vaga<select name="tipo"><option>Todas</option></select><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></label>
+          </div>
+          <div class="col-md-4 mb-3 mb-md-0">
+            <label class="ulbra-filtros__campo">Estado<select name="estado"><option>Todos</option></select><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></label>
+          </div>
+          <div class="col-md-4">
+            <label class="ulbra-filtros__campo">Área<select name="area"><option>Todas</option></select><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></label>
+          </div>
         </div>
       </div>
     </form>
@@ -47,7 +61,7 @@
         <h3 class="ulbra-vaga__titulo">Matemática Licenciatura e Bacharelado</h3>
         <p class="ulbra-vaga__local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Porto Alegre, RS</p>
       </div>
-      <a href="#" class="btn ulbra-btn ulbra-btn--ouro">Ver oportunidade <span class="ulbra-seta" aria-hidden="true">&rarr;</span></a>
+      <button type="button" class="btn ulbra-btn ulbra-btn--borda" data-toggle="modal" data-target="#ulbra-modal-vaga">Ver oportunidade <span class="ulbra-seta" aria-hidden="true">&rarr;</span></button>
     </article>
 
     <article class="ulbra-vaga">
@@ -56,7 +70,7 @@
         <h3 class="ulbra-vaga__titulo">Matemática Licenciatura e Bacharelado</h3>
         <p class="ulbra-vaga__local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Porto Alegre, RS</p>
       </div>
-      <a href="#" class="btn ulbra-btn ulbra-btn--borda">Ver oportunidade <span class="ulbra-seta" aria-hidden="true">&rarr;</span></a>
+      <button type="button" class="btn ulbra-btn ulbra-btn--borda" data-toggle="modal" data-target="#ulbra-modal-vaga">Ver oportunidade <span class="ulbra-seta" aria-hidden="true">&rarr;</span></button>
     </article>
 
     <article class="ulbra-vaga">
@@ -65,7 +79,7 @@
         <h3 class="ulbra-vaga__titulo">Matemática Licenciatura e Bacharelado</h3>
         <p class="ulbra-vaga__local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Porto Alegre, RS</p>
       </div>
-      <a href="#" class="btn ulbra-btn ulbra-btn--borda">Ver oportunidade <span class="ulbra-seta" aria-hidden="true">&rarr;</span></a>
+      <button type="button" class="btn ulbra-btn ulbra-btn--borda" data-toggle="modal" data-target="#ulbra-modal-vaga">Ver oportunidade <span class="ulbra-seta" aria-hidden="true">&rarr;</span></button>
     </article>
   </div>
 </main>
@@ -82,6 +96,36 @@
     </div>
   </div>
 </section>
+
+<div class="modal fade ulbra-modal" id="ulbra-modal-vaga" tabindex="-1" role="dialog" aria-labelledby="ulbra-modal-vaga-titulo" aria-hidden="true" data-vaga="345655">
+  <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title" id="ulbra-modal-vaga-titulo">MATEMATICA LICENCIATURA E BACHERELADO</h2>
+        <button type="button" class="ulbra-modal__fechar" data-dismiss="modal" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <div class="modal-body">
+        <div class="ulbra-modal__info">
+          <span class="ulbra-vaga__tag">Estágio</span>
+          <span class="ulbra-modal__cidade"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>SAO PAULO</span>
+        </div>
+        <dl class="m-0">
+          <div class="ulbra-modal__secao"><dt>Escolaridade:</dt><dd>Conclusão no 2º semestre de 2027 até o 1º semestre de 2031.</dd></div>
+          <div class="ulbra-modal__secao"><dt>Horário:</dt><dd>Segunda a Sexta feira das 13h ás 19h</dd></div>
+          <div class="ulbra-modal__secao"><dt>Salário:</dt><dd>R$ 1300.00</dd></div>
+          <div class="ulbra-modal__secao"><dt>Beneficios:</dt><dd><ul><li>Day-off</li><li>AuxilioTransporte</li><li>Possibilidade de Porrogação e Efetivação</li></ul></dd></div>
+          <div class="ulbra-modal__secao"><dt>Contato:</dt><dd>Interessados entrar em contato pelo telefone 35149300 ou acessar nube.com.br</dd></div>
+        </dl>
+        <p class="ulbra-modal__codigo">Codigo vaga 345655</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn ulbra-btn ulbra-btn--primario ulbra-btn--compartilhar" data-compartilhar><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>Compartilhar vaga</button>
+        <p class="ulbra-modal__aviso" aria-live="polite" data-aviso></p>
+        <label class="ulbra-modal__link" data-link-box hidden>Link da vaga<input type="text" readonly data-link></label>
+      </div>
+    </div>
+  </div>
+</div>
 
 <footer class="ulbra-rodape">
   <div class="container ulbra-container">
