@@ -38,8 +38,7 @@ body.med-pre-home {
 #pre-home .hero-bg {
   position: absolute; top: 0; right: 0; bottom: 0; z-index: 0;
   width: 100%;
-  /* foto original da página (provisória pelo endereço da Ulbra até a cópia entrar em img/) */
-  background: url("https://www.ulbra.br/themes/img/faculdade-medicina/bg-prehome.webp") no-repeat 70% center;
+  background: url("../img/bg-prehome.webp") no-repeat 70% center;
   background-size: cover;
 }
 #pre-home .hero-overlay {
