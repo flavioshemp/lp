@@ -151,7 +151,7 @@ body.med-manaus {
 #topo { padding: 0 !important; background: var(--med-dark); color: var(--med-mist); }
 #topo .hero-bg {
   position: absolute; top: 0; right: 0; bottom: 0; z-index: 0; width: 72%;
-  background: url("../img/bg-hero-medica.webp") no-repeat 60% 30%;
+  background: url("../img/bg-hero-medica-2.webp") no-repeat 60% 30%;
   background-size: cover;
 }
 #topo .hero-overlay {
@@ -221,6 +221,14 @@ body.med-manaus {
   #topo .hero-symbol .sym-float { animation: med-flutuar 4s ease-in-out infinite; transform-origin: 50% 0; will-change: transform; }
   #topo .hero-symbol .sym-shine { animation: med-brilho 3.6s ease-in-out infinite; }
   #topo .hero-symbol::after { animation: med-halo 4s ease-in-out infinite; }
+}
+/* versão mais sutil no celular */
+@keyframes med-flutuar-sutil {
+  0%, 100% { transform: translateY(0) rotate(-1.5deg); filter: drop-shadow(0 0 10px #deb76140); }
+  50%      { transform: translateY(-10px) rotate(1.5deg); filter: drop-shadow(0 8px 18px #deb76180); }
+}
+@media (max-width: 768px) and (prefers-reduced-motion: no-preference) {
+  #topo .hero-symbol .sym-float { animation-name: med-flutuar-sutil; animation-duration: 4.5s; }
 }
 
 /* ===== produtos ===== */
@@ -376,7 +384,8 @@ footer.med-footer .captcha { margin-bottom: 0; padding-bottom: 1.5rem; color: rg
                 linear-gradient(0deg, var(--med-dark) 0, var(--med-dark) calc(100% - 26rem), #252116db calc(100% - 20rem), transparent calc(100% - 11rem), #25211685 100%);
   }
   #topo .hero-copy { padding: 17rem 0 3.5rem; }
-  #topo .hero-symbol { display: none; }
+  /* símbolo no celular: canto esquerdo da foto, movimento mais sutil */
+  #topo .hero-symbol { top: 7.25rem; left: 1.75rem; right: auto; bottom: auto; width: 6.5rem; }
   #mapa .mapa-symbol { top: 3.5rem; width: 18rem; filter: blur(8px) opacity(.55); }
   #topo h1 { font-size: clamp(2.15rem, 9.5vw, 3.3rem); }
   #noticia .news-item .thumb { width: 6.5rem; height: 5rem; }
