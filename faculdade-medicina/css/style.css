@@ -91,6 +91,7 @@ body.med-pre-home {
   letter-spacing: -.035em;
 }
 .titulo-estudo em {
+  display: block;
   font-family: 'Playfair Display', serif;
   font-weight: 600;
   font-size: calc(1em + 2pt);
@@ -100,7 +101,7 @@ body.med-pre-home {
 /* ===== lista de cidades ===== */
 .lista-cidades h3 {
   margin: 0 0 .35rem;
-  color: var(--med-gold-ink);
+  color: var(--med-verde);
   font-family: 'Inter', sans-serif;
   font-weight: 600;
   font-size: .8rem;
