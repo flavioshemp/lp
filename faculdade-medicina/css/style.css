@@ -128,9 +128,9 @@ body.med-pre-home {
 /* ===== lista de cidades ===== */
 .lista-cidades h3 {
   margin: 0 0 .35rem;
-  color: var(--med-dark);
+  color: var(--med-gold);
   font-family: 'Inter', sans-serif;
-  font-weight: 600;
+  font-weight: 700;
   font-size: .8rem;
   letter-spacing: .12em;
 }
@@ -199,9 +199,9 @@ body.med-pre-home {
 
 /* ===== responsivo ===== */
 @media (max-width: 767.98px) {
-  #pre-home { display: block; min-height: 0; padding: 1.75rem 0 2.5rem; }
-  .logo-topo-wrap { margin: 0 0 12.5rem; }
-  .logo-topo { height: 68px; }
+  #pre-home { display: block; min-height: 0; padding: 10.5rem 0 2.5rem; }
+  .logo-topo-wrap { margin: 0 auto 1.25rem; }
+  .logo-topo { height: 100px; }
   #pre-home .hero-bg { height: 22rem; bottom: auto; background-position: 70% center; }
   #pre-home .hero-overlay {
     background: linear-gradient(0deg, var(--med-dark) 0, var(--med-dark) calc(100% - 22rem), #38332dd9 calc(100% - 15rem), #38332d99 calc(100% - 6rem), #252116cc 100%);
