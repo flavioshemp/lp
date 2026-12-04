@@ -1,17 +1,34 @@
-/* LP Medicina Manaus — animação de entrada das seções */
+/* LP Medicina Manaus — animação de entrada das seções
+   Os elementos .reveal só ficam ocultos depois que este script roda
+   (classe js-reveal no <html>); sem JS, todo o conteúdo aparece. */
 (function () {
-  var itens = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window)) {
-    itens.forEach(function (el) { el.classList.add('visivel'); });
-    return;
-  }
-  var obs = new IntersectionObserver(function (entradas) {
-    entradas.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add('visivel'); obs.unobserve(e.target); }
+  var itens = [].slice.call(document.querySelectorAll('.reveal'));
+  if (!itens.length) return;
+
+  document.documentElement.classList.add('js-reveal');
+  itens.forEach(function (el, i) { el.style.transitionDelay = ((i % 4) * 0.1) + 's'; });
+
+  function verificar() {
+    var limite = window.innerHeight * 0.92;
+    itens = itens.filter(function (el) {
+      if (el.getBoundingClientRect().top < limite) { el.classList.add('visivel'); return false; }
+      return true;
     });
-  }, { threshold: 0.12 });
-  itens.forEach(function (el, i) {
-    el.style.transitionDelay = ((i % 4) * 0.1) + 's';
-    obs.observe(el);
-  });
+    if (!itens.length) {
+      window.removeEventListener('scroll', agendar);
+      window.removeEventListener('resize', agendar);
+    }
+  }
+
+  var pendente = false;
+  function agendar() {
+    if (pendente) return;
+    pendente = true;
+    setTimeout(function () { pendente = false; verificar(); }, 60);
+  }
+
+  window.addEventListener('scroll', agendar, { passive: true });
+  window.addEventListener('resize', agendar);
+  window.addEventListener('load', verificar);
+  verificar();
 })();

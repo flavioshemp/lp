@@ -326,8 +326,8 @@ footer.med-footer .captcha { margin-bottom: 0; padding-bottom: 1.5rem; color: rg
 
 /* ===== animação ===== */
 @media (prefers-reduced-motion: no-preference) {
-  .reveal { opacity: 0; transform: translateY(1.5rem); transition: opacity 700ms ease, transform 700ms ease; }
-  .reveal.visivel { opacity: 1; transform: none; }
+  .js-reveal .reveal { opacity: 0; transform: translateY(1.5rem); transition: opacity 700ms ease, transform 700ms ease; }
+  .js-reveal .reveal.visivel { opacity: 1; transform: none; }
 }
 
 /* ===== responsivo ===== */
