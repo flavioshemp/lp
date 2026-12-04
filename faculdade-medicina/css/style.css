@@ -1,0 +1,241 @@
+/* LP Faculdades de Medicina Ulbra — escolha da unidade
+   Bootstrap 4.3.1 · Inter + Playfair Display
+   Mesma identidade da LP medicina-manaus (marrom e dourado).
+   Estilos exclusivos desta LP (escopo body.med-pre-home). */
+
+:root {
+  --med-ink: #302c26;
+  --med-dark: #38332d;
+  --med-dark-2: #453e37;
+  --med-gold: #e2ba64;
+  --med-gold-ink: #765817;
+  --med-gold-light: #f5d89c;
+  --med-glow: #deb7612e;
+  --med-mist: #f8f6f5;
+  --med-paper: #eeebe7;
+}
+
+body.med-pre-home {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  color: var(--med-mist);
+  background: var(--med-dark);
+  line-height: 1.6;
+}
+
+.med-pre-home a:focus-visible { outline: 2px solid var(--med-gold); outline-offset: 3px; }
+
+/* ===== hero com a foto ===== */
+#pre-home {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  padding: 3rem 0;
+  overflow: hidden;
+  background: var(--med-dark);
+}
+#pre-home .hero-bg {
+  position: absolute; top: 0; right: 0; bottom: 0; z-index: 0;
+  width: 68%;
+  background: url("../img/bg-hero-medica-2.webp") no-repeat 62% 30%;
+  background-size: cover;
+}
+#pre-home .hero-overlay {
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: 0;
+  background: radial-gradient(ellipse at 16% 100%, #deb76138, transparent 55%),
+              radial-gradient(ellipse 36% 40% at 100% 24%, var(--med-glow), transparent),
+              linear-gradient(90deg, var(--med-dark) 3%, var(--med-dark) 32%, #252116ec 44%, #25211666 62%, transparent 80%),
+              linear-gradient(0deg, var(--med-dark) 1%, #25211630 30%, transparent 60%, #25211655);
+}
+#pre-home > .container-fluid { z-index: 2; }
+
+/* ===== painel de vidro ===== */
+.glass-panel {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(1.75rem, 4vw, 3rem) clamp(1.25rem, 3.5vw, 2.75rem) clamp(1.5rem, 3vw, 2.5rem);
+  border-radius: 24px;
+}
+.glass-panel::before {
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: -1;
+  border: 1px solid rgba(255, 255, 255, .2); border-radius: 24px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, .13) 0%, rgba(255, 255, 255, .03) 45%, rgba(56, 51, 45, .35) 100%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%); backdrop-filter: blur(18px) saturate(150%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), inset 0 -1px 0 rgba(255, 255, 255, .05), 0 18px 50px rgba(0, 0, 0, .3);
+  content: "";
+}
+@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .glass-panel::before { background: rgba(56, 51, 45, .92); }
+}
+.glass-panel .logo { display: block; width: auto; max-width: 100%; height: clamp(64px, 9vw, 92px); margin: 0 auto; }
+
+.titulo-estudo {
+  margin: 1.5rem 0 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #f3cd964d;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: clamp(2rem, 3.6vw, 3.2rem);
+  line-height: 1.05;
+  letter-spacing: -.035em;
+}
+.titulo-estudo em {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-size: calc(1em + 2pt);
+  color: var(--med-gold);
+}
+
+/* ===== lista de cidades ===== */
+.lista-cidades h3 {
+  margin: 0 0 .35rem;
+  color: var(--med-gold);
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: .8rem;
+  letter-spacing: .12em;
+}
+.lista-cidades ul { margin: 0 0 1.6rem; }
+.lista-cidades li + li { margin-top: .1rem; }
+.lista-cidades a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: .55rem .25rem .55rem 1.2rem;
+  border-bottom: 1px solid rgba(245, 206, 153, .25);
+  color: var(--med-mist);
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: clamp(1.2rem, 1.6vw, 1.4rem);
+  line-height: 1.2;
+  text-decoration: none;
+  transition: color 250ms ease, padding 250ms ease, background-color 250ms ease;
+}
+/* losango antes do nome da cidade */
+.lista-cidades a::before {
+  position: absolute; top: 50%; left: .15rem;
+  width: .45rem; height: .45rem;
+  border: 1px solid var(--med-gold);
+  transform: translateY(-50%) rotate(45deg);
+  transition: background-color 250ms ease;
+  content: "";
+}
+/* seta à direita */
+.lista-cidades a::after {
+  color: var(--med-gold);
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-size: 1.1rem;
+  opacity: .55;
+  transform: translateX(-6px);
+  transition: opacity 250ms ease, transform 250ms ease;
+  content: "→";
+}
+.lista-cidades a:hover,
+.lista-cidades a:focus {
+  padding-left: 1.5rem;
+  background: rgba(255, 255, 255, .05);
+  color: var(--med-gold-light);
+  text-decoration: none;
+}
+.lista-cidades a:hover::before,
+.lista-cidades a:focus::before { background: var(--med-gold); }
+.lista-cidades a:hover::after,
+.lista-cidades a:focus::after { opacity: 1; transform: none; }
+
+/* ===== símbolo flutuante com brilho ===== */
+.symbol-anchor { position: absolute; z-index: 1; pointer-events: none; }
+.hero-symbol { right: 4rem; bottom: 3.5rem; width: clamp(8rem, 13vw, 11.5rem); }
+.hero-symbol .sym-float { position: relative; display: block; }
+.hero-symbol img { display: block; width: 100%; height: auto; }
+.hero-symbol .sym-shine {
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0;
+  background: linear-gradient(115deg, transparent 38%, rgba(255, 248, 225, .95) 50%, transparent 62%) no-repeat;
+  background-size: 260% 100%;
+  background-position: 160% 0;
+  -webkit-mask: url("../img/simbolo-med-ulbra.png") center / contain no-repeat;
+  mask: url("../img/simbolo-med-ulbra.png") center / contain no-repeat;
+  mix-blend-mode: screen;
+}
+.hero-symbol::after {
+  position: absolute; top: 50%; left: 50%; z-index: -1; width: 130%; height: 130%;
+  background: radial-gradient(circle, rgba(245, 216, 156, .38) 0%, rgba(226, 186, 100, .12) 40%, transparent 68%);
+  transform: translate(-50%, -50%);
+  content: "";
+}
+@keyframes med-flutuar {
+  0%, 100% { transform: translateY(0) rotate(-2.5deg); filter: drop-shadow(0 0 14px #deb76140); }
+  50%      { transform: translateY(-26px) rotate(2.5deg); filter: drop-shadow(0 18px 28px #deb7618c); }
+}
+@keyframes med-flutuar-sutil {
+  0%, 100% { transform: translateY(0) rotate(-1.5deg); filter: drop-shadow(0 0 10px #deb76140); }
+  50%      { transform: translateY(-10px) rotate(1.5deg); filter: drop-shadow(0 8px 18px #deb76180); }
+}
+@keyframes med-brilho {
+  0%   { background-position: 160% 0; }
+  45%  { background-position: -60% 0; }
+  100% { background-position: -60% 0; }
+}
+@keyframes med-halo {
+  0%, 100% { opacity: .55; transform: translate(-50%, -50%) scale(.92); }
+  50%      { opacity: 1; transform: translate(-50%, -62%) scale(1.06); }
+}
+@keyframes med-entrar {
+  from { opacity: 0; transform: translateY(1.5rem); }
+  to   { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-symbol .sym-float { animation: med-flutuar 4s ease-in-out infinite; transform-origin: 50% 0; will-change: transform; }
+  .hero-symbol .sym-shine { animation: med-brilho 3.6s ease-in-out infinite; }
+  .hero-symbol::after { animation: med-halo 4s ease-in-out infinite; }
+  /* entrada do painel: só quando o script marcou a página */
+  .js-anima .glass-panel { animation: med-entrar 800ms ease both; }
+}
+
+/* ===== rodapé ===== */
+.med-footer {
+  padding: 2.5rem 0 1.75rem;
+  border-top: 1px solid #f3cd9633;
+  background: radial-gradient(ellipse at 0% 100%, var(--med-glow), transparent 55%), var(--med-dark);
+  color: var(--med-paper);
+}
+.med-footer .logo { display: block; width: auto; height: 56px; margin: 0 auto 1.5rem; }
+.med-footer .disclaimer {
+  max-width: 62rem;
+  margin: 0 auto;
+  color: rgba(238, 235, 231, .78);
+  font-size: .8rem;
+  line-height: 1.6;
+}
+
+/* ===== responsivo ===== */
+@media (max-width: 991.98px) {
+  #pre-home .hero-bg { width: 85%; }
+  #pre-home .hero-overlay {
+    background: radial-gradient(ellipse at 16% 100%, #deb76138, transparent 55%),
+                linear-gradient(90deg, var(--med-dark) 4%, #252116e0 40%, #25211655 70%, transparent 95%),
+                linear-gradient(0deg, var(--med-dark) 1%, transparent 55%, #25211655);
+  }
+}
+@media (max-width: 767.98px) {
+  #pre-home { display: block; min-height: 0; padding: 15rem 0 2.5rem; }
+  #pre-home .hero-bg { width: 100%; height: 24rem; bottom: auto; background-position: 62% 22%; }
+  #pre-home .hero-overlay {
+    background: radial-gradient(ellipse at 16% 100%, #deb76138, transparent 55%),
+                linear-gradient(0deg, var(--med-dark) 0, var(--med-dark) calc(100% - 24rem), #252116db calc(100% - 18rem), transparent calc(100% - 9rem), #25211685 100%);
+  }
+  #pre-home > .container-fluid { padding-left: 1rem; padding-right: 1rem; }
+  .hero-symbol { top: 2.5rem; left: 1.75rem; right: auto; bottom: auto; width: 6.5rem; }
+  .titulo-estudo { margin: 1.25rem 0 1.5rem; padding-bottom: 1.25rem; }
+}
+@media (max-width: 767.98px) and (prefers-reduced-motion: no-preference) {
+  .hero-symbol .sym-float { animation-name: med-flutuar-sutil; animation-duration: 4.5s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .med-pre-home *, .med-pre-home *::before, .med-pre-home *::after { animation: none !important; transition: none !important; }
+}
