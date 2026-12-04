@@ -128,7 +128,7 @@ body.med-pre-home {
 /* ===== lista de cidades ===== */
 .lista-cidades h3 {
   margin: 0 0 .35rem;
-  color: var(--med-gold);
+  color: var(--med-gold-ink);
   font-family: 'Inter', sans-serif;
   font-weight: 700;
   font-size: .8rem;
@@ -178,7 +178,7 @@ body.med-pre-home {
   /* entrada do painel: só quando o script marcou a página */
   .js-anima .glass-panel { animation: med-entrar 800ms ease both; }
   /* brilho no logo: uma única vez, logo após o carregamento */
-  .js-anima .logo-brilho { animation: med-brilho-logo 1.6s ease-in-out .9s 1 both; }
+  .js-anima .logo-brilho { animation: med-brilho-logo 3.2s ease-in-out 1s 1 both; }
 }
 
 /* ===== rodapé ===== */
@@ -204,7 +204,7 @@ body.med-pre-home {
   .logo-topo { height: 100px; }
   #pre-home .hero-bg { height: 22rem; bottom: auto; background-position: 70% center; }
   #pre-home .hero-overlay {
-    background: linear-gradient(0deg, var(--med-dark) 0, var(--med-dark) calc(100% - 22rem), #38332dd9 calc(100% - 15rem), #38332d99 calc(100% - 6rem), #252116cc 100%);
+    background: linear-gradient(0deg, var(--med-dark) 0, var(--med-dark) calc(100% - 22rem), #38332dcc calc(100% - 16rem), #38332d59 calc(100% - 9rem), #25211640 100%);
   }
   #pre-home > .container-fluid { padding-left: 1rem; padding-right: 1rem; }
   .titulo-estudo { margin: 0 0 1.5rem; padding-bottom: 1.25rem; }
