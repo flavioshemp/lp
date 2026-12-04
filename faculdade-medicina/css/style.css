@@ -13,6 +13,7 @@
   --med-glow: #deb7612e;
   --med-mist: #f8f6f5;
   --med-paper: #eeebe7;
+  --med-verde: #045a52;
 }
 
 body.med-pre-home {
@@ -60,8 +61,8 @@ body.med-pre-home {
 .glass-panel::before {
   position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: -1;
   border: 1px solid rgba(255, 255, 255, .65); border-radius: 24px;
-  background: linear-gradient(145deg, rgba(255, 255, 255, .72) 0%, rgba(255, 255, 255, .5) 50%, rgba(248, 246, 245, .42) 100%);
-  -webkit-backdrop-filter: blur(22px) saturate(170%); backdrop-filter: blur(22px) saturate(170%);
+  background: linear-gradient(145deg, rgba(255, 255, 255, .9) 0%, rgba(255, 255, 255, .82) 50%, rgba(255, 255, 255, .76) 100%);
+  -webkit-backdrop-filter: blur(36px) saturate(140%); backdrop-filter: blur(36px) saturate(140%);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .95), inset 0 -1px 0 rgba(255, 255, 255, .35), 0 18px 50px rgba(37, 33, 22, .25);
   content: "";
 }
@@ -82,7 +83,7 @@ body.med-pre-home {
   margin: 1.5rem 0 2rem;
   padding-bottom: 1.5rem;
   border-bottom: 1px solid #ded7d0;
-  color: var(--med-ink);
+  color: var(--med-verde);
   font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: clamp(2rem, 3.6vw, 3.2rem);
@@ -93,7 +94,7 @@ body.med-pre-home {
   font-family: 'Playfair Display', serif;
   font-weight: 600;
   font-size: calc(1em + 2pt);
-  color: var(--med-gold-ink);
+  color: var(--med-verde);
 }
 
 /* ===== lista de cidades ===== */
