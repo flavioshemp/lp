@@ -13,7 +13,6 @@
   --med-glow: #deb7612e;
   --med-mist: #f8f6f5;
   --med-paper: #eeebe7;
-  --med-verde: #045a52;
 }
 
 body.med-pre-home {
@@ -79,18 +78,39 @@ body.med-pre-home {
   .glass-panel::before { background: rgba(248, 246, 245, .96); }
 }
 /* logo acima do bloco */
+.logo-topo-wrap {
+  position: relative;
+  display: block;
+  width: -webkit-fit-content; width: -moz-fit-content; width: fit-content;
+  max-width: 100%;
+  margin: 0 auto clamp(1.25rem, 3vw, 2rem);
+}
 .logo-topo {
   display: block; width: auto; max-width: 100%;
   height: clamp(96px, 11vw, 150px);
-  margin: 0 auto clamp(1.25rem, 3vw, 2rem);
   filter: drop-shadow(0 4px 18px rgba(0, 0, 0, .35));
+}
+/* faixa de luz que passa uma vez pelo logo, recortada no formato dele */
+.logo-brilho {
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0;
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 250, 232, .95) 50%, transparent 65%) no-repeat;
+  background-size: 250% 100%;
+  background-position: 170% 0;
+  -webkit-mask: url("../img/med-ulbra-logo-branco.png") center / contain no-repeat;
+  mask: url("../img/med-ulbra-logo-branco.png") center / contain no-repeat;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+@keyframes med-brilho-logo {
+  from { background-position: 170% 0; }
+  to   { background-position: -70% 0; }
 }
 
 .titulo-estudo {
   margin: 0 0 2rem;
   padding-bottom: 1.5rem;
   border-bottom: 1px solid #ded7d0;
-  color: var(--med-verde);
+  color: var(--med-dark);
   font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: clamp(2rem, 3.6vw, 3.2rem);
@@ -102,13 +122,13 @@ body.med-pre-home {
   font-family: 'Playfair Display', serif;
   font-weight: 600;
   font-size: calc(1em + 2pt);
-  color: var(--med-verde);
+  color: var(--med-dark);
 }
 
 /* ===== lista de cidades ===== */
 .lista-cidades h3 {
   margin: 0 0 .35rem;
-  color: var(--med-verde);
+  color: var(--med-dark);
   font-family: 'Inter', sans-serif;
   font-weight: 600;
   font-size: .8rem;
@@ -157,6 +177,8 @@ body.med-pre-home {
 @media (prefers-reduced-motion: no-preference) {
   /* entrada do painel: só quando o script marcou a página */
   .js-anima .glass-panel { animation: med-entrar 800ms ease both; }
+  /* brilho no logo: uma única vez, logo após o carregamento */
+  .js-anima .logo-brilho { animation: med-brilho-logo 1.6s ease-in-out .9s 1 both; }
 }
 
 /* ===== rodapé ===== */
@@ -178,7 +200,8 @@ body.med-pre-home {
 /* ===== responsivo ===== */
 @media (max-width: 767.98px) {
   #pre-home { display: block; min-height: 0; padding: 1.75rem 0 2.5rem; }
-  .logo-topo { height: 68px; margin: 0 0 12.5rem; }
+  .logo-topo-wrap { margin: 0 0 12.5rem; }
+  .logo-topo { height: 68px; }
   #pre-home .hero-bg { height: 22rem; bottom: auto; background-position: 70% center; }
   #pre-home .hero-overlay {
     background: linear-gradient(0deg, var(--med-dark) 0, var(--med-dark) calc(100% - 22rem), #38332dd9 calc(100% - 15rem), #38332d99 calc(100% - 6rem), #252116cc 100%);
