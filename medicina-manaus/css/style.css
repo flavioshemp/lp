@@ -74,13 +74,18 @@ body.med-manaus {
 /* ===== barra de menu (padrão do site da faculdade) ===== */
 #header { position: absolute; top: 24px; left: 0; right: 0; z-index: 1030; }
 #header .glass { position: relative; isolation: isolate; border-radius: 24px; }
+/* barra superior com efeito vidro */
 #header .glass::before {
-  transition: background-color 300ms ease, border-color 300ms ease;
   position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: -1;
-  border: 1px solid rgba(245, 206, 153, .3); border-radius: 24px;
-  background: rgba(56, 51, 45, .55);
-  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, .2); border-radius: 24px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, .14) 0%, rgba(255, 255, 255, .03) 50%, rgba(56, 51, 45, .22) 100%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%); backdrop-filter: blur(16px) saturate(150%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), inset 0 -1px 0 rgba(255, 255, 255, .05), 0 8px 28px rgba(0, 0, 0, .18);
+  transition: background 300ms ease, border-color 300ms ease;
   content: "";
+}
+@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  #header .glass::before { background: rgba(56, 51, 45, .8); }
 }
 #header .header-box { min-height: 64px; padding: .55rem 1.1rem; }
 #header .logo { display: block; width: auto; max-height: 40px; }
@@ -126,7 +131,7 @@ body.med-manaus {
 }
 /* barra superior também fica mais vítrea com o menu aberto */
 #header .glass.menu-aberto::before {
-  background: rgba(56, 51, 45, .3);
+  background: linear-gradient(135deg, rgba(255, 255, 255, .2) 0%, rgba(255, 255, 255, .06) 50%, rgba(56, 51, 45, .16) 100%);
   -webkit-backdrop-filter: blur(18px) saturate(160%); backdrop-filter: blur(18px) saturate(160%);
   border-color: rgba(255, 255, 255, .25);
 }
@@ -163,15 +168,16 @@ body.med-manaus {
   color: #fff;
   max-width: 14ch;
   font-family: 'Inter', sans-serif;
-  font-weight: 700;
-  font-size: clamp(2.9rem, 5.6vw, 5.7rem);
-  line-height: .96;
-  letter-spacing: -.058em;
+  font-weight: 400;
+  font-size: clamp(2.4rem, 4.4vw, 4.4rem);
+  line-height: 1;
+  letter-spacing: -.035em;
   margin-bottom: 0;
 }
 #topo h1 em {
   display: block;
   font-family: 'Playfair Display', serif;
+  font-weight: 600;
   font-size: calc(1em + 2pt);
   color: var(--med-gold);
   line-height: 1.1;
@@ -372,7 +378,7 @@ footer.med-footer .captcha { margin-bottom: 0; padding-bottom: 1.5rem; color: rg
   #topo .hero-copy { padding: 17rem 0 3.5rem; }
   #topo .hero-symbol { display: none; }
   #mapa .mapa-symbol { top: 3.5rem; width: 18rem; filter: blur(8px) opacity(.55); }
-  #topo h1 { font-size: clamp(2.5rem, 11vw, 4rem); }
+  #topo h1 { font-size: clamp(2.15rem, 9.5vw, 3.3rem); }
   #noticia .news-item .thumb { width: 6.5rem; height: 5rem; }
   footer.med-footer { text-align: center; }
 }
