@@ -140,7 +140,7 @@ body.med-manaus {
 #header .menu-dropdown .nav-link:focus,
 #header .menu-dropdown .show > .nav-link { color: var(--med-gold); }
 #header .menu-dropdown .dropdown-menu {
-  position: static; float: none; margin: 0 0 .4rem; padding: 0 0 0 .85rem;
+  position: static !important; float: none; top: auto !important; left: auto !important; transform: none !important; will-change: auto; margin: 0 0 .4rem; padding: 0 0 0 .85rem;
   border: 0; border-left: 1px solid rgba(245, 206, 153, .35); border-radius: 0; background: transparent;
 }
 #header .menu-dropdown .dropdown-item { padding: .35rem .5rem; color: var(--med-paper); font-size: .88rem; white-space: normal; }
