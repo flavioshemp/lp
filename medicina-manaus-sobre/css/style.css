@@ -154,16 +154,16 @@ body.med-manaus {
   color: var(--med-mist);
 }
 #topo .hero-bg {
-  position: absolute; top: 0; right: 0; bottom: 0; z-index: 0; width: 70%;
-  background: url("../img/bg-hero-medica-2.webp") no-repeat 60% 28%;
+  position: absolute; top: 0; right: 0; bottom: 0; z-index: 0; width: 100%;
+  background: url("../img/campus-manaus.webp") no-repeat center 55%;
   background-size: cover;
 }
 #topo .hero-overlay {
   position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: 0;
   background: radial-gradient(ellipse at 16% 100%, #deb76138, transparent 55%),
               radial-gradient(ellipse 36% 40% at 100% 24%, var(--med-glow), transparent),
-              linear-gradient(90deg, var(--med-dark) 3%, var(--med-dark) 30%, #252116ec 42%, #25211672 62%, transparent 82%),
-              linear-gradient(0deg, var(--med-dark) 1%, #25211630 32%, transparent 61%, #25211665);
+              linear-gradient(90deg, #252116f0 0%, #38332dd9 30%, #38332d80 55%, #38332d26 80%, transparent 100%),
+              linear-gradient(0deg, var(--med-dark) 0%, #25211640 35%, transparent 60%, #25211680 100%);
 }
 #topo .container { z-index: 1; }
 #topo .titulo { display: flex; flex-direction: column; justify-content: flex-end; min-height: min(34rem, 70vh); padding: 9rem 0 4rem; }
@@ -177,10 +177,8 @@ body.med-manaus {
 }
 #topo .lead em {
   color: var(--med-gold);
-  font-family: 'Playfair Display', serif;
-  font-weight: 600;
-  font-size: 1.45em;
-  letter-spacing: 0;
+  font-style: normal;
+  font-weight: 700;
 }
 #topo h1 {
   max-width: 14ch;
@@ -188,11 +186,11 @@ body.med-manaus {
   padding-top: 1.1rem;
   border-top: 1px solid #f3cd9666;
   color: #fff;
-  font-family: 'Inter', sans-serif;
-  font-weight: 400;
-  font-size: clamp(2.4rem, 4.8vw, 4.6rem);
-  line-height: 1;
-  letter-spacing: -.035em;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  font-size: clamp(2.5rem, 5vw, 4.8rem);
+  line-height: 1.05;
+  letter-spacing: -.01em;
   text-shadow: 0 1px 8px #302c26b3;
 }
 
@@ -251,16 +249,6 @@ body.med-manaus {
 /* texto */
 .texto { color: var(--med-ink); font-size: 1.04rem; line-height: 1.75; }
 .texto p { margin-bottom: 1.25rem; }
-.texto .ilustrativa {
-  float: right;
-  width: 46%;
-  margin: .35rem 0 1.25rem 2rem;
-  overflow: hidden;
-  border-radius: 15px;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, .12);
-}
-.texto .ilustrativa img { display: block; width: 100%; height: auto; }
-
 /* documentos */
 .documentos { clear: both; display: flex; flex-wrap: wrap; margin: 2.25rem -.5rem 0; }
 .doc-link {
@@ -316,7 +304,6 @@ footer.med-footer .captcha { margin-bottom: 0; padding-bottom: 1.5rem; color: rg
   footer.med-footer { padding-top: 36px; }
   footer.med-footer .navbar { display: none; }
   .sidebar { position: static; }
-  #topo .hero-bg { width: 85%; }
 }
 @media (max-width: 768px) {
   .med-manaus .container { padding-left: 1rem; padding-right: 1rem; }
@@ -325,7 +312,7 @@ footer.med-footer .captcha { margin-bottom: 0; padding-bottom: 1.5rem; color: rg
   #header .logo { max-height: 34px; }
   #header .btn-inscreva { padding: 7px 16px; font-size: 11px; }
   #header #menuCollapse { right: 0; width: 100%; }
-  #topo .hero-bg { width: 100%; height: 20rem; bottom: auto; background-position: 62% 22%; }
+  #topo .hero-bg { height: 20rem; bottom: auto; background-position: center; }
   #topo .hero-overlay {
     background: linear-gradient(0deg, var(--med-dark) 0, var(--med-dark) calc(100% - 20rem), #252116db calc(100% - 14rem), #2521164d calc(100% - 7rem), #25211685 100%);
   }
@@ -333,7 +320,6 @@ footer.med-footer .captcha { margin-bottom: 0; padding-bottom: 1.5rem; color: rg
   #conteudo { padding-top: 2.5rem !important; }
   #conteudo .conteudo-symbol { top: 6rem; width: 16rem; filter: blur(8px) opacity(.5); }
   .texto { font-size: 1rem; }
-  .texto .ilustrativa { float: none; width: 100%; margin: 0 0 1.5rem; }
   footer.med-footer { text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) {
