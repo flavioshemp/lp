@@ -94,7 +94,7 @@
 }
 .ulbra-hero > .container { width: 100%; position: relative; }
 
-.ulbra-hero--home     { --ulbra-hero-img: url(../img/hero-home.jpg);      min-height: 704px; padding: 90px 0 80px; }
+.ulbra-hero--home     { --ulbra-hero-img: url(../img/hero-home-2.jpg);      min-height: 704px; padding: 90px 0 80px; }
 .ulbra-hero--trabalhe { --ulbra-hero-img: url(../img/hero-parceiros.jpg); }
 .ulbra-hero--parceiras{ --ulbra-hero-img: url(../img/hero-empresas.jpg);  }
 .ulbra-hero--vagas    { min-height: 715px; padding: 150px 0 0; }
