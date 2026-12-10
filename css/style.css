@@ -77,8 +77,7 @@
     position: absolute;
     top: 0; right: 0; bottom: 0; left: 0;
     background:
-      radial-gradient(ellipse 70% 50% at 20% 22%, rgba(13, 54, 52, .65) 0%, rgba(13, 54, 52, .35) 55%, rgba(13, 54, 52, 0) 100%),
-      linear-gradient(90deg, rgba(13, 54, 52, .45) 0%, rgba(13, 54, 52, .2) 45%, rgba(13, 54, 52, 0) 70%);
+      radial-gradient(ellipse 48% 40% at 24% 26%, rgba(13, 54, 52, .72) 0%, rgba(13, 54, 52, .45) 55%, rgba(13, 54, 52, 0) 100%);
   }
 }
 /* véu de leitura + grão sutil */
@@ -94,7 +93,7 @@
 }
 .ulbra-hero > .container { width: 100%; position: relative; }
 
-.ulbra-hero--home     { --ulbra-hero-img: url(../img/hero-home-2.jpg);      min-height: 704px; padding: 90px 0 80px; }
+.ulbra-hero--home     { --ulbra-hero-img: url(../img/hero-home-3.jpg);      min-height: 704px; padding: 90px 0 80px; }
 .ulbra-hero--trabalhe { --ulbra-hero-img: url(../img/hero-parceiros.jpg); }
 .ulbra-hero--parceiras{ --ulbra-hero-img: url(../img/hero-empresas.jpg);  }
 .ulbra-hero--vagas    { min-height: 715px; padding: 150px 0 0; }
@@ -125,6 +124,7 @@
   font-weight: 600;
 }
 .ulbra-hero--home .ulbra-hero__texto {
+  text-shadow: 0 2px 18px rgba(13, 54, 52, .55);
   font-family: var(--ulbra-font-destaque);
   font-weight: 600;
   font-size: clamp(1.6rem, 3.2vw, 2.25rem);
@@ -512,7 +512,7 @@ html:not(.ulbra-js) .ulbra-vagas__titulo::after { transform: scaleX(1); }
 
 /* Celular: imagens verticais próprias (foto no topo, texto na área escura) */
 @media (max-width: 767.98px) {
-  .ulbra-hero--home     { --ulbra-hero-img: url(../img/mobile-home.jpg); }
+  .ulbra-hero--home     { --ulbra-hero-img: url(../img/mobile-home-2.jpg); }
   .ulbra-hero--trabalhe { --ulbra-hero-img: url(../img/mobile-empresa.jpg); }
   .ulbra-hero--parceiras{ --ulbra-hero-img: url(../img/mobile-parceiros.jpg); }
 
