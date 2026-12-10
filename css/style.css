@@ -105,7 +105,7 @@
 .ulbra-hero > .container { width: 100%; position: relative; }
 
 .ulbra-hero--home     { --ulbra-hero-img: url(../img/hero-home-5.jpg);      min-height: 704px; padding: 90px 0 80px; }
-.ulbra-hero--trabalhe { --ulbra-hero-img: url(../img/hero-trabalhe-2.jpg); }
+.ulbra-hero--trabalhe { --ulbra-hero-img: url(../img/hero-trabalhe-3.jpg); }
 .ulbra-hero--parceiras{ --ulbra-hero-img: url(../img/hero-parceiras-2.jpg);  }
 .ulbra-hero--vagas    { min-height: 715px; padding: 150px 0 0; }
 
@@ -529,7 +529,7 @@ html:not(.ulbra-js) .ulbra-vagas__titulo::after { transform: scaleX(1); }
 /* Celular: imagens verticais próprias (foto no topo, texto na área escura) */
 @media (max-width: 767.98px) {
   .ulbra-hero--home     { --ulbra-hero-img: url(../img/mobile-home-4.jpg); }
-  .ulbra-hero--trabalhe { --ulbra-hero-img: url(../img/mobile-trabalhe-2.jpg); }
+  .ulbra-hero--trabalhe { --ulbra-hero-img: url(../img/mobile-trabalhe-3.jpg); }
   .ulbra-hero--parceiras{ --ulbra-hero-img: url(../img/mobile-parceiras-2.jpg); }
 
   .ulbra-hero--home,
