@@ -77,6 +77,7 @@
     position: absolute;
     top: 0; right: 0; bottom: 0; left: 0;
     background:
+      linear-gradient(180deg, rgba(13, 54, 52, 0) 72%, rgba(13, 54, 52, .85) 96%, var(--ulbra-verde-escuro) 100%),
       radial-gradient(ellipse 34% 26% at 22% 15%, rgba(13, 54, 52, .78) 0%, rgba(13, 54, 52, .5) 55%, rgba(13, 54, 52, 0) 100%),
       radial-gradient(ellipse 48% 40% at 24% 26%, rgba(13, 54, 52, .72) 0%, rgba(13, 54, 52, .45) 55%, rgba(13, 54, 52, 0) 100%);
   }
@@ -133,6 +134,7 @@
   font-family: var(--ulbra-font-base);
   font-weight: 600;
 }
+.ulbra-hero__texto .ulbra-dest-home { color: var(--ulbra-areia); font-style: italic; }
 .ulbra-hero--home .ulbra-hero__texto {
   text-shadow: 0 2px 18px rgba(13, 54, 52, .55);
   font-family: var(--ulbra-font-destaque);
@@ -195,11 +197,14 @@
 .ulbra-card:hover .ulbra-btn--primario,
 .ulbra-card:focus-within .ulbra-btn--primario { background: var(--ulbra-areia); border-color: var(--ulbra-areia); color: var(--ulbra-verde-escuro); }
 
+/* conteúdo do card em coluna: o botão fica sempre no rodapé, alinhado entre os cards */
+.ulbra-card { display: flex; flex-direction: column; }
+.ulbra-card .ulbra-btn { margin-top: auto; align-self: flex-start; }
 .ulbra-card__icone {
   width: 64px; height: 64px;
   border-radius: 12px;
-  background: rgba(255, 255, 255, .78);
-  box-shadow: 0 4px 14px rgba(13, 54, 52, .1);
+  background: var(--ulbra-verde-escuro);
+  box-shadow: 0 6px 16px rgba(13, 54, 52, .25);
   display: flex; align-items: center; justify-content: center;
   margin-bottom: 24px;
 }
@@ -213,6 +218,7 @@
 }
 .ulbra-card__texto { font-size: 1.05rem; color: var(--ulbra-verde-escuro); min-height: 56px; }
 
+.ulbra-card .ulbra-card__icone svg { stroke: var(--ulbra-areia); }
 .ulbra-icone svg {
   width: 34px; height: 34px;
   fill: none;
