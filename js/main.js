@@ -67,7 +67,7 @@
 (function () {
   'use strict';
   var root = document.documentElement;
-  var itens = document.querySelectorAll('.ulbra-vagas__titulo, .ulbra-vaga, .ulbra-faixa [class*="col-"], .ulbra-rodape__logos, .ulbra-rodape small');
+  var itens = document.querySelectorAll('.ulbra-vagas__titulo, .ulbra-vaga, .ulbra-faixa [class*="col-"]');
 
   // Sem suporte ou com "menos movimento": mostra tudo sem animar
   var reduzir = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
