@@ -134,11 +134,12 @@
   font-family: var(--ulbra-font-base);
   font-weight: 600;
 }
-.ulbra-hero__texto .ulbra-dest-home { color: var(--ulbra-areia); font-style: italic; }
+.ulbra-hero__texto .ulbra-dest-home { color: var(--ulbra-areia); font-style: normal; font-weight: 700; }
 .ulbra-hero--home .ulbra-hero__texto {
   text-shadow: 0 2px 18px rgba(13, 54, 52, .55);
-  font-family: var(--ulbra-font-destaque);
-  font-weight: 600;
+  font-family: var(--ulbra-font-base);
+  font-weight: 400;
+  letter-spacing: -.01em;
   font-size: clamp(1.6rem, 3.2vw, 2.25rem);
   line-height: 1.3;
   margin-bottom: 48px;
