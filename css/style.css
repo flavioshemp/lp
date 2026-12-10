@@ -104,7 +104,7 @@
 }
 .ulbra-hero > .container { width: 100%; position: relative; }
 
-.ulbra-hero--home     { --ulbra-hero-img: url(../img/hero-home-4.jpg);      min-height: 704px; padding: 90px 0 80px; }
+.ulbra-hero--home     { --ulbra-hero-img: url(../img/hero-home-5.jpg);      min-height: 704px; padding: 90px 0 80px; }
 .ulbra-hero--trabalhe { --ulbra-hero-img: url(../img/hero-trabalhe-2.jpg); }
 .ulbra-hero--parceiras{ --ulbra-hero-img: url(../img/hero-parceiras-2.jpg);  }
 .ulbra-hero--vagas    { min-height: 715px; padding: 150px 0 0; }
@@ -203,8 +203,8 @@
 .ulbra-card__icone {
   width: 64px; height: 64px;
   border-radius: 12px;
-  background: var(--ulbra-verde-escuro);
-  box-shadow: 0 6px 16px rgba(13, 54, 52, .25);
+  background: rgba(255, 255, 255, .78);
+  box-shadow: 0 4px 14px rgba(13, 54, 52, .1);
   display: flex; align-items: center; justify-content: center;
   margin-bottom: 24px;
 }
@@ -218,7 +218,6 @@
 }
 .ulbra-card__texto { font-size: 1.05rem; color: var(--ulbra-verde-escuro); min-height: 56px; }
 
-.ulbra-card .ulbra-card__icone svg { stroke: var(--ulbra-areia); }
 .ulbra-icone svg {
   width: 34px; height: 34px;
   fill: none;
@@ -528,7 +527,7 @@ html:not(.ulbra-js) .ulbra-vagas__titulo::after { transform: scaleX(1); }
 
 /* Celular: imagens verticais próprias (foto no topo, texto na área escura) */
 @media (max-width: 767.98px) {
-  .ulbra-hero--home     { --ulbra-hero-img: url(../img/mobile-home-3.jpg); }
+  .ulbra-hero--home     { --ulbra-hero-img: url(../img/mobile-home-4.jpg); }
   .ulbra-hero--trabalhe { --ulbra-hero-img: url(../img/mobile-trabalhe-2.jpg); }
   .ulbra-hero--parceiras{ --ulbra-hero-img: url(../img/mobile-parceiras-2.jpg); }
 
