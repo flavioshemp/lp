@@ -134,15 +134,16 @@
   height: 100%;
   padding: 26px 28px 28px;
   border-radius: 14px;
-  background: rgba(255, 255, 255, .86);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, .55);
-  box-shadow: 0 10px 30px rgba(13, 54, 52, .18);
+  /* vidro: mais transparente, com desfoque forte para manter a leitura */
+  background: linear-gradient(145deg, rgba(255, 255, 255, .7) 0%, rgba(255, 255, 255, .56) 100%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, .7);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), 0 10px 30px rgba(13, 54, 52, .22);
   transition: transform .4s var(--ulbra-ease), box-shadow .4s var(--ulbra-ease);
 }
 .ulbra-card:hover,
-.ulbra-card:focus-within { transform: translateY(-8px); box-shadow: 0 22px 44px rgba(13, 54, 52, .28); }
+.ulbra-card:focus-within { transform: translateY(-8px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), 0 22px 44px rgba(13, 54, 52, .3); }
 /* no hover do card, só o botão muda para areia */
 .ulbra-card:hover .ulbra-btn--primario,
 .ulbra-card:focus-within .ulbra-btn--primario { background: var(--ulbra-areia); border-color: var(--ulbra-areia); color: var(--ulbra-verde-escuro); }
@@ -150,7 +151,7 @@
 .ulbra-card__icone {
   width: 64px; height: 64px;
   border-radius: 12px;
-  background: var(--ulbra-branco);
+  background: rgba(255, 255, 255, .78);
   box-shadow: 0 4px 14px rgba(13, 54, 52, .1);
   display: flex; align-items: center; justify-content: center;
   margin-bottom: 24px;
@@ -160,7 +161,7 @@
   font-weight: 800;
   letter-spacing: -.03em;
   text-transform: uppercase;
-  color: var(--ulbra-verde);
+  color: var(--ulbra-verde-escuro);
   margin-bottom: 14px;
 }
 .ulbra-card__texto { font-size: 1.05rem; color: var(--ulbra-verde-escuro); min-height: 56px; }
@@ -421,9 +422,8 @@ html:not(.ulbra-js) .ulbra-vagas__titulo::after { transform: scaleX(1); }
    ========================================================= */
 .ulbra-rodape { background: var(--ulbra-verde-escuro); color: var(--ulbra-branco); text-align: center; padding: 48px 0 40px; }
 .ulbra-rodape__logos { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; margin-bottom: 28px; }
-.ulbra-rodape__logos img { height: 38px; width: auto; margin: 0 36px 8px; transition: transform .3s var(--ulbra-ease); }
+.ulbra-rodape__logos img { height: 38px; width: auto; margin: 0 36px 8px; }
 .ulbra-rodape__logos img.ulbra-rodape__ulbra { height: 46px; }
-.ulbra-rodape__logos img:hover { transform: scale(1.05); }
 .ulbra-rodape small { display: block; font-size: .8rem; line-height: 1.8; color: rgba(255, 255, 255, .88); }
 
 /* =========================================================
