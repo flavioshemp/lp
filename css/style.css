@@ -70,6 +70,17 @@
   transform-origin: 75% 40%;
   animation: ulbra-kenburns 2.6s var(--ulbra-ease) both;
 }
+/* Home (tablet e desktop): escurece a área do logo e da frase para melhorar a leitura */
+@media (min-width: 768px) {
+  .ulbra-hero--home .ulbra-hero__bg::after {
+    content: "";
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background:
+      radial-gradient(ellipse 70% 50% at 20% 22%, rgba(13, 54, 52, .65) 0%, rgba(13, 54, 52, .35) 55%, rgba(13, 54, 52, 0) 100%),
+      linear-gradient(90deg, rgba(13, 54, 52, .45) 0%, rgba(13, 54, 52, .2) 45%, rgba(13, 54, 52, 0) 70%);
+  }
+}
 /* véu de leitura + grão sutil */
 .ulbra-hero::after {
   content: "";
