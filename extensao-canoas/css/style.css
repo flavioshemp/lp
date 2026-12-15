@@ -56,8 +56,8 @@
 .ulbra-ext .ulbra-trilha a{color:#fff;opacity:.85}
 .ulbra-ext .ulbra-hero h1{font-family:var(--ulbra-font-destaque);font-weight:700;font-size:clamp(2.75rem,7vw,4.75rem);line-height:1.02;color:var(--ulbra-areia);margin-bottom:1.25rem;letter-spacing:-.02em}
 .ulbra-ext .ulbra-hero h1::after{content:"";display:block;width:72px;height:3px;background:var(--ulbra-dourado);margin-top:1rem;border-radius:3px}
-.ulbra-ext .ulbra-hero p{font-size:clamp(1rem,1.4vw,1.125rem);max-width:600px;color:#fff}
-.ulbra-ext .ulbra-hero p.ulbra-hero-destaque{color:#fff;font-weight:500}
+.ulbra-ext .ulbra-hero p{font-size:clamp(1rem,1.4vw,1.125rem);max-width:600px;color:#fff;font-weight:300}
+.ulbra-ext .ulbra-hero p.ulbra-hero-destaque{color:#fff;font-weight:300}
 @media (max-width:767.98px){.ulbra-ext .ulbra-hero{background-image:linear-gradient(0deg,rgba(13,54,52,.98) 0%,rgba(13,54,52,.88) 55%,rgba(13,54,52,.35) 100%),url("../img/hero-extensao.jpg");background-position:70% center}}
 
 .ulbra-ext .ulbra-subnav{position:relative;z-index:5;margin-top:-84px;margin-bottom:28px}
