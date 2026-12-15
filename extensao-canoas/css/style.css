@@ -65,9 +65,9 @@
 .ulbra-ext .ulbra-subnav-box>a:hover,.ulbra-ext .ulbra-subnav-box>.dropdown>a:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
 .ulbra-ext .ulbra-subnav-box>a.ativo{background:var(--ulbra-areia);color:var(--ulbra-verde-escuro);font-weight:600}
 .ulbra-ext .ulbra-subnav .dropdown{position:relative}
-.ulbra-ext .ulbra-subnav .dropdown-menu{border:0;border-radius:14px;box-shadow:0 18px 40px rgba(13,54,52,.18);padding:.5rem}
-.ulbra-ext .ulbra-subnav .dropdown-item{border-radius:8px;padding:.55rem .85rem;color:var(--ulbra-verde-escuro)}
-.ulbra-ext .ulbra-subnav .dropdown-item:hover{background:#eef4f1;color:var(--ulbra-verde)}
+.ulbra-ext .ulbra-subnav .dropdown-menu{background:rgba(13,54,52,.62);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,255,255,.22);border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.25);padding:.5rem;margin-top:.6rem}
+.ulbra-ext .ulbra-subnav .dropdown-item{border-radius:8px;padding:.55rem .85rem;color:#fff}
+.ulbra-ext .ulbra-subnav .dropdown-item:hover,.ulbra-ext .ulbra-subnav .dropdown-item:focus{background:rgba(255,255,255,.14);color:var(--ulbra-areia)}
 @media (max-width:575.98px){.ulbra-ext .ulbra-subnav-box{border-radius:18px}}
 
 .ulbra-ext .ulbra-cursos{padding:4rem 0 4.5rem;background:#f7f5f0}
