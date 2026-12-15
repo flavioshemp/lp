@@ -92,6 +92,8 @@
 
 
 /* ===== Página de curso ===== */
+.ulbra-ext .ulbra-tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.05em;padding:.3rem .65rem;border-radius:999px;margin-right:.35rem;text-transform:uppercase}
+.ulbra-ext .ulbra-tag-mod{background:#e6efeb;color:var(--ulbra-verde)}
 .ulbra-ext .ulbra-pill-areia{background:var(--ulbra-areia);color:var(--ulbra-verde-escuro);font-weight:700;min-height:54px}
 .ulbra-ext .ulbra-pill-areia:hover{background:#fff;color:var(--ulbra-verde-escuro);text-decoration:none}
 .ulbra-ext .ulbra-tag-areia{background:var(--ulbra-areia);color:var(--ulbra-verde-escuro)}
@@ -111,14 +113,14 @@
 .ulbra-ext .ulbra-doc svg{color:var(--ulbra-verde)}
 .ulbra-ext .ulbra-doc:hover{border-color:var(--ulbra-verde);background:#eef4f1;text-decoration:none}
 
-.ulbra-ext .ulbra-resumo{border-radius:24px;padding:1.75rem;box-shadow:0 24px 48px rgba(13,54,52,.22);overflow:hidden}
+.ulbra-ext .ulbra-resumo{border-radius:24px;padding:1.5rem;box-shadow:0 24px 48px rgba(13,54,52,.22);overflow:hidden}
 @media (min-width:992px){.ulbra-ext .ulbra-resumo{position:sticky;top:96px}}
 .ulbra-ext .ulbra-resumo::after{content:"";position:absolute;right:-80px;top:-80px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(245,206,153,.35),rgba(245,206,153,0) 70%);z-index:-1}
 .ulbra-ext .ulbra-resumo-grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-gap:12px;margin-bottom:1.4rem}
 .ulbra-ext .ulbra-resumo-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:1rem}
 .ulbra-ext .ulbra-resumo-item svg{color:var(--ulbra-areia)}
 .ulbra-ext .ulbra-resumo-item p{margin:.6rem 0 .1rem;font-size:.82rem;color:rgba(255,255,255,.78)}
-.ulbra-ext .ulbra-resumo-item strong{font-size:1.4rem;color:#fff}
+.ulbra-ext .ulbra-resumo-item strong{font-size:1.3rem;line-height:1.2;color:#fff;white-space:nowrap}
 .ulbra-ext .ulbra-link-info{background:none;border:0;color:#fff;font-family:inherit;font-size:.95rem;font-weight:500;text-decoration:underline;text-underline-offset:3px;min-height:44px;cursor:pointer}
 .ulbra-ext .ulbra-link-info:hover{color:var(--ulbra-areia)}
 
