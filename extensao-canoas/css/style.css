@@ -1,0 +1,169 @@
+/* Extensão – Ulbra Canoas | identidade visual Ulbra 2026 */
+:root{
+  --ulbra-verde-escuro:#0D3634;--ulbra-verde:#045A52;--ulbra-verde-claro:#91BAA3;
+  --ulbra-areia:#F5CE99;--ulbra-dourado:#CCA269;--ulbra-marrom:#66563D;--ulbra-branco:#FFFFFF;
+  --ulbra-font-destaque:'Playfair Display',Georgia,serif;--ulbra-font-base:'Inter',Arial,sans-serif;
+  --ulbra-grao:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.ulbra-ext{font-family:var(--ulbra-font-base);color:var(--ulbra-verde-escuro);font-size:16px;line-height:1.55;overflow-x:hidden;background:#fff}
+.ulbra-ext a{color:var(--ulbra-verde)}
+.ulbra-ext a:focus-visible,.ulbra-ext button:focus-visible,.ulbra-ext input:focus-visible,.ulbra-ext select:focus-visible,.ulbra-ext textarea:focus-visible{outline:3px solid var(--ulbra-dourado);outline-offset:2px;box-shadow:none}
+.ulbra-ext h1,.ulbra-ext h2,.ulbra-ext h3{font-family:var(--ulbra-font-base);font-weight:700;letter-spacing:-.01em}
+.ulbra-ext .ulbra-grad{position:relative;background:radial-gradient(120% 90% at 85% 0%,#045A52 0%,rgba(4,90,82,0) 60%),linear-gradient(160deg,#0D3634 0%,#0b4642 55%,#045A52 100%);color:#fff;isolation:isolate}
+.ulbra-ext .ulbra-grad::before{content:"";position:absolute;inset:0;background-image:var(--ulbra-grao);opacity:.09;mix-blend-mode:overlay;pointer-events:none;z-index:-1}
+.ulbra-ext .ulbra-pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.5rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid transparent;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.ulbra-ext .ulbra-pill-ouro{background:var(--ulbra-dourado);color:var(--ulbra-verde-escuro)}
+.ulbra-ext .ulbra-pill-ouro:hover{background:var(--ulbra-areia);color:var(--ulbra-verde-escuro);text-decoration:none}
+.ulbra-ext .ulbra-pill-linha{border-color:var(--ulbra-verde);color:var(--ulbra-verde);background:transparent}
+.ulbra-ext .ulbra-pill-linha:hover{background:var(--ulbra-verde);color:#fff;text-decoration:none}
+.ulbra-ext .ulbra-pill-claro{border-color:rgba(245,206,153,.7);color:var(--ulbra-areia);background:transparent}
+.ulbra-ext .ulbra-pill-claro:hover{background:var(--ulbra-areia);color:var(--ulbra-verde-escuro);text-decoration:none}
+.ulbra-ext .ulbra-titulo-secao{font-size:clamp(1.75rem,3.2vw,2.25rem);color:var(--ulbra-verde-escuro);margin-bottom:.5rem}
+.ulbra-ext .ulbra-grad .ulbra-titulo-secao{color:var(--ulbra-areia)}
+.ulbra-ext .ulbra-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.ulbra-ext *,.ulbra-ext *::before,.ulbra-ext *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.ulbra-ext .ulbra-topo{position:sticky;top:0;z-index:1030;background:linear-gradient(90deg,#0C3A37 0%,#084843 50%,#055850 100%)}
+.ulbra-ext .ulbra-topo .navbar{padding:.6rem 0;min-height:68px}
+.ulbra-ext .ulbra-logo{display:flex;align-items:center;text-decoration:none}
+.ulbra-ext .ulbra-logo img{height:48px;width:auto}
+.ulbra-ext .ulbra-logo-txt{display:none;font-weight:700;font-size:1.6rem;color:var(--ulbra-dourado);line-height:1}
+.ulbra-ext .ulbra-logo-txt small{display:block;font-size:.8rem;font-weight:500;color:var(--ulbra-dourado)}
+.ulbra-ext .ulbra-logo.sem-img .ulbra-logo-txt{display:block}
+.ulbra-ext .ulbra-topo-link{color:#fff;font-size:.95rem;font-weight:400;padding:.5rem 1rem;display:inline-flex;align-items:center;min-height:44px}
+.ulbra-ext .ulbra-topo-link:hover{color:var(--ulbra-areia);text-decoration:none}
+.ulbra-ext .ulbra-topo .ulbra-pill{min-height:36px;padding:.25rem 1.5rem}
+.ulbra-ext .ulbra-pill-aluno{border-color:var(--ulbra-areia);color:#fff;font-weight:400;background:transparent}
+.ulbra-ext .ulbra-pill-aluno:hover{background:rgba(245,206,153,.15);color:#fff;text-decoration:none}
+.ulbra-ext .ulbra-topo .ulbra-pill-ouro{color:#fff}
+.ulbra-ext .ulbra-topo .ulbra-pill-ouro:hover{color:var(--ulbra-verde-escuro)}
+.ulbra-ext .ulbra-topo-link svg{margin-right:.35rem}
+.ulbra-ext .ulbra-topo .dropdown-menu{border:0;border-radius:14px;box-shadow:0 18px 40px rgba(13,54,52,.18);padding:.5rem;min-width:260px}
+.ulbra-ext .ulbra-topo .dropdown-item{border-radius:8px;padding:.55rem .85rem;font-size:.92rem;color:var(--ulbra-verde-escuro)}
+.ulbra-ext .ulbra-topo .dropdown-item:hover,.ulbra-ext .ulbra-topo .dropdown-item:focus{background:#eef4f1;color:var(--ulbra-verde)}
+.ulbra-ext .ulbra-burger{width:44px;height:44px;border:0;border-radius:50%;background:transparent;display:inline-flex;align-items:center;justify-content:center;color:#fff}
+.ulbra-ext .ulbra-burger:hover{background:rgba(255,255,255,.1)}
+.ulbra-ext .ulbra-menu{background:var(--ulbra-verde-escuro)}
+.ulbra-ext .ulbra-menu a{color:#fff;display:block;padding:.75rem 0;font-weight:500;border-bottom:1px solid rgba(255,255,255,.1)}
+.ulbra-ext .ulbra-menu a:hover{color:var(--ulbra-areia);text-decoration:none}
+@media (min-width:768px){.ulbra-ext .ulbra-menu ul{columns:3;column-gap:2rem}.ulbra-ext .ulbra-menu li{break-inside:avoid}}
+
+.ulbra-ext .ulbra-hero{position:relative;min-height:clamp(440px,68vh,620px);display:flex;align-items:flex-end;color:#fff;background-color:var(--ulbra-verde-escuro);background-image:linear-gradient(90deg,rgba(13,54,52,.96) 0%,rgba(13,54,52,.82) 38%,rgba(13,54,52,.15) 75%),linear-gradient(0deg,rgba(13,54,52,.9) 0%,rgba(13,54,52,0) 45%),url("img/hero-extensao.jpg");background-size:cover;background-position:right center;overflow:hidden;isolation:isolate}
+.ulbra-ext .ulbra-hero::before{content:"";position:absolute;inset:0;background-image:var(--ulbra-grao);opacity:.08;mix-blend-mode:overlay;z-index:-1}
+.ulbra-ext .ulbra-hero-arco{position:absolute;right:-120px;top:-120px;width:420px;height:420px;border:1px solid rgba(204,162,105,.35);border-radius:50%;z-index:-1}
+.ulbra-ext .ulbra-hero-arco+.ulbra-hero-arco{right:-60px;top:-60px;width:300px;height:300px}
+.ulbra-ext .ulbra-trilha{font-size:.85rem;color:var(--ulbra-areia);margin-bottom:1rem}
+.ulbra-ext .ulbra-trilha a{color:#fff;opacity:.85}
+.ulbra-ext .ulbra-hero h1{font-family:var(--ulbra-font-destaque);font-weight:700;font-size:clamp(2.75rem,7vw,4.75rem);line-height:1.02;color:#fff;margin-bottom:1.25rem;letter-spacing:-.02em}
+.ulbra-ext .ulbra-hero h1::after{content:"";display:block;width:72px;height:3px;background:var(--ulbra-dourado);margin-top:1rem;border-radius:3px}
+.ulbra-ext .ulbra-hero p{font-size:clamp(1rem,1.4vw,1.125rem);max-width:600px;color:rgba(255,255,255,.92)}
+.ulbra-ext .ulbra-hero p.ulbra-hero-destaque{color:var(--ulbra-areia);font-weight:500}
+@media (max-width:767.98px){.ulbra-ext .ulbra-hero{background-image:linear-gradient(0deg,rgba(13,54,52,.98) 0%,rgba(13,54,52,.88) 55%,rgba(13,54,52,.35) 100%),url("img/hero-extensao.jpg");background-position:70% center}}
+
+.ulbra-ext .ulbra-subnav{position:relative;z-index:5;margin-top:-34px}
+.ulbra-ext .ulbra-subnav-box{background:#fff;border-radius:999px;box-shadow:0 14px 36px rgba(13,54,52,.16);padding:.4rem;display:flex;align-items:center;overflow-x:auto;scrollbar-width:none}
+.ulbra-ext .ulbra-subnav-box::-webkit-scrollbar{display:none}
+.ulbra-ext .ulbra-subnav-box>a,.ulbra-ext .ulbra-subnav-box>.dropdown>a{flex:none;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;padding:.4rem 1.1rem;border-radius:999px;color:var(--ulbra-verde-escuro);font-weight:500;font-size:.95rem}
+.ulbra-ext .ulbra-subnav-box>a:hover,.ulbra-ext .ulbra-subnav-box>.dropdown>a:hover{background:#eef4f1;text-decoration:none}
+.ulbra-ext .ulbra-subnav-box>a.ativo{background:var(--ulbra-verde);color:#fff}
+.ulbra-ext .ulbra-subnav .dropdown{position:static}
+.ulbra-ext .ulbra-subnav .dropdown-menu{border:0;border-radius:14px;box-shadow:0 18px 40px rgba(13,54,52,.18);padding:.5rem}
+.ulbra-ext .ulbra-subnav .dropdown-item{border-radius:8px;padding:.55rem .85rem;color:var(--ulbra-verde-escuro)}
+.ulbra-ext .ulbra-subnav .dropdown-item:hover{background:#eef4f1;color:var(--ulbra-verde)}
+@media (max-width:575.98px){.ulbra-ext .ulbra-subnav-box{border-radius:18px}}
+
+.ulbra-ext .ulbra-cursos{padding:4rem 0 4.5rem;background:#f7f5f0}
+.ulbra-ext .ulbra-abas{display:inline-flex;background:#e9efec;border-radius:999px;padding:.3rem;margin-bottom:1.5rem}
+.ulbra-ext .ulbra-abas a{display:inline-flex;align-items:center;min-height:44px;padding:.4rem 1.6rem;border-radius:999px;font-weight:600;font-size:.9rem;letter-spacing:.04em;color:var(--ulbra-verde-escuro)}
+.ulbra-ext .ulbra-abas a.ativo{background:var(--ulbra-verde-escuro);color:var(--ulbra-areia)}
+.ulbra-ext .ulbra-abas a:hover{text-decoration:none}
+.ulbra-ext .ulbra-painel{border-radius:24px;padding:1.5rem;margin-bottom:2rem;overflow:hidden}
+@media (min-width:992px){.ulbra-ext .ulbra-painel{padding:2rem 2.25rem}}
+.ulbra-ext .ulbra-busca{position:relative;margin-bottom:1.25rem}
+.ulbra-ext .ulbra-busca svg{position:absolute;left:1.15rem;top:50%;transform:translateY(-50%);color:var(--ulbra-verde)}
+.ulbra-ext .ulbra-busca input{width:100%;height:56px;border-radius:999px;border:0;padding:0 1.25rem 0 3.1rem;font-size:1rem;color:var(--ulbra-verde-escuro);background:#fff}
+.ulbra-ext .ulbra-busca input::placeholder{color:#5f6f6c}
+.ulbra-ext .ulbra-painel label{font-size:.85rem;font-weight:600;color:var(--ulbra-areia);margin-bottom:.35rem}
+.ulbra-ext .ulbra-painel .custom-select{height:48px;border-radius:12px;border:1px solid rgba(245,206,153,.35);background-color:rgba(255,255,255,.08);color:#fff;font-size:1rem;background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3e%3cpath fill='none' stroke='%23F5CE99' stroke-width='2' d='M1 1l5 5 5-5'/%3e%3c/svg%3e");background-size:12px 8px}
+.ulbra-ext .ulbra-painel .custom-select option{color:var(--ulbra-verde-escuro)}
+.ulbra-ext .ulbra-painel .custom-select:focus{border-color:var(--ulbra-areia);box-shadow:0 0 0 .2rem rgba(245,206,153,.25)}
+.ulbra-ext .ulbra-limpar{background:none;border:0;color:var(--ulbra-areia);font-weight:600;font-size:.9rem;min-height:44px;padding:0 .25rem;text-decoration:underline;text-underline-offset:3px}
+.ulbra-ext .ulbra-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:1.25rem}
+.ulbra-ext .ulbra-contagem{font-weight:600;color:var(--ulbra-verde-escuro);margin:0}
+.ulbra-ext .ulbra-contagem b{font-family:var(--ulbra-font-destaque);font-size:1.6rem;color:var(--ulbra-verde);margin-right:.3rem}
+.ulbra-ext .ulbra-consulta{font-weight:600;text-decoration:underline;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center}
+.ulbra-ext .ulbra-grade{display:grid;grid-template-columns:minmax(0,1fr);grid-gap:1rem}
+@media (min-width:576px){.ulbra-ext .ulbra-grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:992px){.ulbra-ext .ulbra-grade{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1200px){.ulbra-ext .ulbra-grade{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ulbra-ext .ulbra-mais{display:none;text-align:center;margin-top:1.75rem}
+.ulbra-ext .ulbra-mais.mostrar{display:block}
+.ulbra-ext .ulbra-card{position:relative;display:flex;flex-direction:column;background:#fff;border-radius:16px;padding:1.15rem;min-height:168px;border:1px solid rgba(13,54,52,.08);border-top-width:4px;box-shadow:0 2px 6px rgba(13,54,52,.04);color:var(--ulbra-verde-escuro);text-decoration:none;transition:transform .25s,box-shadow .25s,border-color .25s}
+.ulbra-ext .ulbra-card:hover,.ulbra-ext .ulbra-card:focus-visible{transform:translateY(-4px);box-shadow:0 18px 36px rgba(13,54,52,.14);border-color:rgba(204,162,105,.7);text-decoration:none;color:var(--ulbra-verde-escuro)}
+.ulbra-ext .ulbra-card-area{font-size:.78rem;font-weight:400;color:var(--ulbra-marrom);display:flex;align-items:center;margin-bottom:.6rem}
+.ulbra-ext .ulbra-card h3{font-size:.95rem;font-weight:600;line-height:1.35;margin:0 0 .75rem;flex:1}
+.ulbra-ext .ulbra-card-rodape{display:flex;align-items:center;justify-content:space-between}
+.ulbra-ext .ulbra-tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.05em;padding:.3rem .65rem;border-radius:999px;margin-right:.35rem;text-transform:uppercase}
+.ulbra-ext .ulbra-tag-mod{background:#e6efeb;color:var(--ulbra-verde)}
+.ulbra-ext .ulbra-tag-gratis{background:var(--ulbra-verde);color:#fff}
+.ulbra-ext .ulbra-tag-pago{background:var(--ulbra-areia);color:var(--ulbra-verde-escuro);text-transform:none;letter-spacing:0}
+.ulbra-ext .ulbra-vazio{display:none;text-align:center;background:#fff;border-radius:18px;padding:2.5rem 1.5rem;border:1px dashed rgba(13,54,52,.2)}
+.ulbra-ext .ulbra-vazio.mostrar{display:block}
+
+.ulbra-ext .ulbra-duas{padding:4.5rem 0}
+.ulbra-ext .ulbra-bloco{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:100%;height:100%;min-height:320px;border-radius:24px;padding:2.5rem;transition:transform .25s,box-shadow .25s}
+.ulbra-ext .ulbra-bloco:hover,.ulbra-ext .ulbra-bloco:focus-visible{transform:translateY(-4px);box-shadow:0 18px 36px rgba(13,54,52,.18);text-decoration:none}
+.ulbra-ext button.ulbra-bloco{border:1px solid rgba(245,206,153,.35);color:#fff;font-family:inherit;cursor:pointer}
+.ulbra-ext .ulbra-bloco-icone{width:84px;height:84px;border-radius:50%;border:2px solid var(--ulbra-areia);display:inline-flex;align-items:center;justify-content:center;color:var(--ulbra-areia);margin-bottom:1rem}
+.ulbra-ext .ulbra-bloco strong{font-size:1.6rem;font-weight:700;display:block}
+.ulbra-ext .ulbra-bloco span.sub{font-size:1.05rem;color:var(--ulbra-areia);margin-top:.35rem}
+.ulbra-ext .ulbra-club{position:relative;overflow:hidden;align-items:flex-start;background:#121626;border:1px solid rgba(204,162,105,.45);padding:2rem 2.25rem}
+.ulbra-ext .ulbra-club .foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% 30%}
+.ulbra-ext .ulbra-club::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,16,30,.88) 0%,rgba(13,16,30,.6) 40%,rgba(13,16,30,0) 65%)}
+.ulbra-ext .ulbra-club .logo{position:relative;z-index:1;width:210px;max-width:45%;height:auto}
+
+.ulbra-ext .ulbra-final{padding:5rem 0;text-align:center}
+.ulbra-ext .ulbra-final h2{font-family:var(--ulbra-font-destaque);font-size:clamp(2.2rem,5vw,3.5rem);color:var(--ulbra-areia);line-height:1.05;margin-bottom:1rem}
+.ulbra-ext .ulbra-final p{max-width:620px;margin:0 auto 2rem;color:rgba(255,255,255,.9);font-size:1.1rem}
+.ulbra-ext .ulbra-redes{margin-top:3rem}
+.ulbra-ext .ulbra-redes p{font-size:.9rem;margin-bottom:.75rem;color:var(--ulbra-areia)}
+.ulbra-ext .ulbra-redes a{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--ulbra-areia);color:var(--ulbra-verde-escuro);margin:0 .3rem;transition:transform .2s,background .2s}
+.ulbra-ext .ulbra-redes a:hover{background:#fff;transform:translateY(-3px)}
+
+.ulbra-ext .ulbra-rodape{background:var(--ulbra-verde-escuro);color:#fff;padding:1.75rem 0 2rem}
+.ulbra-ext .ulbra-rodape-menu{display:flex;flex-wrap:wrap;justify-content:center;list-style:none;margin:0;padding:0}
+.ulbra-ext .ulbra-rodape-menu>li{margin:0 .6rem}
+.ulbra-ext .ulbra-rodape-menu>li>a{color:#fff;font-size:1.15rem;display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.ulbra-ext .ulbra-rodape-menu>li>a:hover{color:var(--ulbra-areia)}
+.ulbra-ext .ulbra-rodape-menu .dropdown-toggle::after{display:none}
+.ulbra-ext .ulbra-rodape .dropdown-menu{border:0;border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.3);padding:.5rem;max-height:70vh;overflow:auto}
+.ulbra-ext .ulbra-rodape .dropdown-item{border-radius:8px;padding:.45rem .8rem;color:var(--ulbra-verde-escuro);font-size:.95rem}
+.ulbra-ext .ulbra-rodape .dropdown-item:hover{background:#eef4f1;color:var(--ulbra-verde)}
+.ulbra-ext .ulbra-rodape-linha{height:2px;background:var(--ulbra-areia);margin-top:1.25rem}
+.ulbra-ext .ulbra-selos{padding:4rem 0}
+.ulbra-ext .ulbra-endereco{font-size:1.1rem;line-height:1.5}
+.ulbra-ext .ulbra-endereco a{color:#fff}
+.ulbra-ext .ulbra-privacidade{color:#fff;opacity:.5;font-size:.9rem;text-decoration:underline}
+.ulbra-ext .ulbra-privacidade:hover{opacity:.8;color:#fff}
+
+.ulbra-ext .ulbra-modal .modal-content{border:0;border-radius:24px;overflow:hidden}
+.ulbra-ext .ulbra-fechar{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ulbra-verde-escuro);font-size:1.6rem;line-height:1}
+.ulbra-ext .ulbra-contato-info{padding:2rem}
+@media (min-width:992px){.ulbra-ext .ulbra-contato-info,.ulbra-ext .ulbra-contato-form{padding:3rem}}
+.ulbra-ext .ulbra-setor{padding:1.25rem 0;border-bottom:1px solid rgba(245,206,153,.25)}
+.ulbra-ext .ulbra-setor:last-child{border-bottom:0}
+.ulbra-ext .ulbra-setor h3{font-size:1.15rem;color:var(--ulbra-areia);margin-bottom:.5rem}
+.ulbra-ext .ulbra-setor p{margin:0 0 .2rem;color:rgba(255,255,255,.9);font-size:.95rem}
+.ulbra-ext .ulbra-setor a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.ulbra-ext .ulbra-contato-form{padding:2rem}
+.ulbra-ext .ulbra-contato-form label{font-weight:600;font-size:.9rem}
+.ulbra-ext .ulbra-contato-form .form-control,.ulbra-ext .ulbra-contato-form .custom-select{min-height:48px;border-radius:12px;border-color:rgba(13,54,52,.2);font-size:1rem}
+.ulbra-ext .ulbra-contato-form .form-control:focus,.ulbra-ext .ulbra-contato-form .custom-select:focus{border-color:var(--ulbra-verde);box-shadow:0 0 0 .2rem rgba(4,90,82,.15)}
+.ulbra-ext .ulbra-btn-enviar{background:var(--ulbra-verde);color:#fff;border:0}
+.ulbra-ext .ulbra-btn-enviar:hover{background:var(--ulbra-verde-escuro);color:#fff}
+.ulbra-ext .ulbra-ok{display:none;margin-top:1rem;padding:.85rem 1rem;border-radius:12px;background:#e6efeb;color:var(--ulbra-verde-escuro);font-weight:500}
+
+.ulbra-ext .ulbra-flutua{position:fixed;right:18px;bottom:18px;z-index:1020;display:inline-flex;align-items:center;min-height:52px;padding:.5rem 1.2rem .5rem .6rem;border-radius:999px;background:var(--ulbra-verde);color:#fff;font-weight:600;font-size:.9rem;box-shadow:0 12px 28px rgba(13,54,52,.35)}
+.ulbra-ext .ulbra-flutua i{width:38px;height:38px;border-radius:50%;background:var(--ulbra-areia);color:var(--ulbra-verde-escuro);display:inline-flex;align-items:center;justify-content:center;margin-right:.6rem;font-style:normal}
+.ulbra-ext .ulbra-flutua:hover{background:var(--ulbra-verde-escuro);color:#fff;text-decoration:none}
+@media (max-width:575.98px){.ulbra-ext .ulbra-flutua span{display:none}.ulbra-ext .ulbra-flutua{padding:.5rem}.ulbra-ext .ulbra-flutua i{margin:0}}
