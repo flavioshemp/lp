@@ -118,7 +118,9 @@
 .ulbra-ext .ulbra-doc:hover{border-color:var(--ulbra-verde);background:#eef4f1;text-decoration:none}
 
 .ulbra-ext .ulbra-resumo{border-radius:24px;padding:1.5rem;box-shadow:0 24px 48px rgba(13,54,52,.22);overflow:hidden}
-@media (min-width:992px){.ulbra-ext .ulbra-resumo{position:sticky;top:96px}}
+@media (min-width:992px){.ulbra-ext .ulbra-resumo{position:sticky;top:96px}
+  /* o card para de acompanhar a rolagem um pouco antes do fim do texto, longe da foto de Mais vantagens */
+  .ulbra-ext .ulbra-curso-conteudo .col-lg-4{padding-bottom:2.5rem}}
 .ulbra-ext .ulbra-resumo::after{content:"";position:absolute;right:-80px;top:-80px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(245,206,153,.35),rgba(245,206,153,0) 70%);z-index:-1}
 .ulbra-ext .ulbra-resumo-grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-gap:12px;margin-bottom:1.4rem}
 .ulbra-ext .ulbra-resumo-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:1rem}
