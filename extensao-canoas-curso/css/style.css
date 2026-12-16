@@ -135,36 +135,34 @@
 .ulbra-ext .ulbra-info-contato{color:rgba(255,255,255,.92);font-size:.95rem;margin-bottom:1.5rem}
 .ulbra-ext .ulbra-info-contato a{color:#fff;text-decoration:underline}
 
-/* ===== Mais vantagens para você (cards sobre fundo verde-claro com gradientes, sombra e textura) ===== */
-.ulbra-ext .ulbra-vantagens{position:relative;overflow:hidden;padding:5rem 0 4.5rem;isolation:isolate;
+/* ===== Mais vantagens para você (banner com lista e pessoa à direita) ===== */
+.ulbra-ext .ulbra-vantagens{padding:7.5rem 0 4.5rem;background:#fff}
+.ulbra-ext .ulbra-vant-box{position:relative;padding:3rem 3.5rem;border-radius:24px;
   background:
-    radial-gradient(38% 70% at 6% 15%,rgba(255,255,255,.95) 0%,rgba(255,255,255,0) 70%),
-    radial-gradient(45% 90% at 104% 45%,rgba(13,54,52,.34) 0%,rgba(4,90,82,.16) 38%,rgba(4,90,82,0) 72%),
-    radial-gradient(30% 55% at 78% 6%,rgba(145,186,163,.45) 0%,rgba(145,186,163,0) 70%),
-    radial-gradient(40% 60% at 45% 110%,rgba(145,186,163,.4) 0%,rgba(145,186,163,0) 70%),
-    radial-gradient(22% 36% at 26% 92%,rgba(245,206,153,.2) 0%,rgba(245,206,153,0) 70%),
-    linear-gradient(110deg,#F8F7F3 0%,#EEF4F1 38%,#DDEAE3 68%,#C6DBCF 100%)}
-.ulbra-ext .ulbra-vantagens::before,.ulbra-ext .ulbra-vantagens::after{content:"";position:absolute;z-index:-1;border-radius:50%;pointer-events:none;filter:blur(70px)}
-.ulbra-ext .ulbra-vantagens::before{width:620px;height:620px;right:-260px;top:-140px;background:rgba(4,90,82,.26)}
-.ulbra-ext .ulbra-vantagens::after{width:460px;height:460px;left:30%;bottom:-280px;background:rgba(4,90,82,.12)}
-/* textura granulada, mais presente à direita */
-.ulbra-ext .ulbra-vant-grao{position:absolute;inset:0;z-index:-1;background-image:var(--ulbra-grao);opacity:.16;mix-blend-mode:overlay;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 10%,#000 75%);mask-image:linear-gradient(90deg,transparent 10%,#000 75%)}
-.ulbra-ext .ulbra-vant-topo{max-width:760px;margin-bottom:2.5rem}
-.ulbra-ext .ulbra-vantagens h2{margin:0;font-family:var(--ulbra-font-destaque);font-weight:700;font-size:clamp(1.9rem,3vw,2.5rem);line-height:1.08;text-wrap:balance;letter-spacing:-.02em;color:var(--ulbra-verde-escuro)}
-.ulbra-ext .ulbra-vantagens h2::after{content:"";display:block;width:64px;height:3px;margin:1rem 0 1.25rem;border-radius:2px;background:#B8862E}
-.ulbra-ext .ulbra-vant-lead{max-width:56ch;margin:0;font-size:1.15rem;line-height:1.6;color:#2D3B39}
-.ulbra-ext .ulbra-vantagens-botoes{margin-top:1.75rem}
-.ulbra-ext .ulbra-vantagens-botoes .ulbra-pill{min-height:52px;margin:0 .35rem .6rem;font-family:inherit;cursor:pointer}
-.ulbra-ext .ulbra-vantagens-botoes .ulbra-pill-linha{border-width:2px;background:rgba(255,255,255,.6)}
-/* cards: 3 colunas e os 2 restantes centralizados */
-.ulbra-ext .ulbra-vant-grade{display:flex;flex-wrap:wrap;justify-content:center;margin:0 -.5rem;padding:0}
-.ulbra-ext .ulbra-vant-card{display:flex;align-items:center;flex:0 0 100%;max-width:100%;min-height:96px;margin:0 0 1rem;padding:1rem 1.1rem;border:1px solid rgba(255,255,255,.9);border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.97),rgba(247,245,240,.92));box-shadow:0 8px 22px rgba(13,54,52,.10);transition:transform .25s,box-shadow .25s}
-.ulbra-ext .ulbra-vant-card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(13,54,52,.14)}
-.ulbra-ext .ulbra-vant-icone{flex:none;display:inline-flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:14px;background:linear-gradient(145deg,#FBE9CD,#F5CE99);color:var(--ulbra-verde-escuro);box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
-.ulbra-ext .ulbra-vant-txt{position:relative;margin-left:.9rem;padding-left:.9rem;font-weight:500;font-size:1.02rem;line-height:1.38;color:var(--ulbra-verde-escuro)}
-.ulbra-ext .ulbra-vant-txt::before{content:"";position:absolute;left:0;top:50%;width:1px;height:2.2rem;background:rgba(13,54,52,.25);transform:translateY(-50%)}
-.ulbra-ext .ulbra-vantagens-nota{max-width:70ch;margin:1rem auto 0;text-align:center;font-size:.9rem;font-weight:500;line-height:1.5;color:var(--ulbra-verde-escuro)}
-@media (min-width:576px){.ulbra-ext .ulbra-vant-card{flex-basis:calc(50% - 1rem);max-width:calc(50% - 1rem);margin:0 .5rem 1rem}}
-@media (min-width:992px){.ulbra-ext .ulbra-vant-card{flex-basis:calc(33.333% - 1.25rem);max-width:calc(33.333% - 1.25rem);margin:0 .625rem 1.25rem}.ulbra-ext .ulbra-vantagens{padding:5.5rem 0 5rem}}
-@media (max-width:991.98px){.ulbra-ext .ulbra-vantagens{padding:4rem 0}.ulbra-ext .ulbra-vantagens::before{width:360px;height:360px;right:-170px;top:40%}.ulbra-ext .ulbra-vantagens::after{left:-80px}}
-@media (max-width:575.98px){.ulbra-ext .ulbra-vant-card{min-height:0}}
+    radial-gradient(45% 80% at 8% 20%,rgba(255,255,255,.95) 0%,rgba(255,255,255,0) 70%),
+    radial-gradient(40% 90% at 100% 30%,rgba(13,54,52,.35) 0%,rgba(13,54,52,0) 70%),
+    linear-gradient(100deg,#FBF9F4 0%,#EEF3EE 32%,#C9E2D6 55%,#74B3A2 80%,#3E9583 100%);
+  box-shadow:0 20px 50px rgba(13,54,52,.12)}
+.ulbra-ext .ulbra-vant-conteudo{position:relative;z-index:2;max-width:60%}
+.ulbra-ext .ulbra-vantagens h2{margin:0;font-family:var(--ulbra-font-destaque);font-weight:700;font-size:clamp(1.9rem,3vw,2.5rem);line-height:1.1;letter-spacing:-.01em;color:var(--ulbra-verde-escuro)}
+.ulbra-ext .ulbra-vantagens h2::after{content:"";display:block;width:96px;height:3px;margin:.75rem 0 1.5rem;border-radius:2px;background:#B8862E}
+.ulbra-ext .ulbra-vant-lista{list-style:none;margin:0 0 1.25rem;padding:0}
+.ulbra-ext .ulbra-vant-lista li{display:flex;align-items:flex-start;margin-bottom:.7rem;font-size:1.08rem;line-height:1.4;color:var(--ulbra-verde-escuro)}
+.ulbra-ext .ulbra-vant-check{flex:none;margin:.05rem .75rem 0 0;fill:var(--ulbra-verde)}
+.ulbra-ext .ulbra-vantagens-nota{margin:0 0 1.75rem;font-size:.82rem;line-height:1.5;color:var(--ulbra-verde-escuro)}
+.ulbra-ext .ulbra-vantagens-botoes{display:flex;flex-wrap:wrap}
+.ulbra-ext .ulbra-vant-btn{min-height:50px;margin:0 .75rem .75rem 0;padding:.5rem 1.75rem;border:0;background:#fff;color:var(--ulbra-verde-escuro);font-family:inherit;cursor:pointer;box-shadow:0 6px 16px rgba(13,54,52,.10)}
+.ulbra-ext .ulbra-vant-btn:hover{background:var(--ulbra-areia);color:var(--ulbra-verde-escuro);text-decoration:none}
+.ulbra-ext .ulbra-vant-btn-forte{background:var(--ulbra-verde);color:#fff}
+.ulbra-ext .ulbra-vant-btn-forte:hover{background:var(--ulbra-verde-escuro);color:#fff}
+/* pessoa: ultrapassa o topo do banner */
+.ulbra-ext .ulbra-vant-pessoa{position:absolute;right:4%;bottom:0;z-index:1;width:auto;height:128%;pointer-events:none}
+.ulbra-ext .ulbra-vant-pessoa img{display:block;width:auto;height:100%;filter:drop-shadow(0 12px 24px rgba(13,54,52,.18))}
+@media (max-width:1199.98px){.ulbra-ext .ulbra-vant-pessoa{right:1%;height:118%}}
+@media (max-width:991.98px){
+  .ulbra-ext .ulbra-vantagens{padding:4rem 0 3rem}
+  .ulbra-ext .ulbra-vant-box{padding:2.5rem 1.75rem 300px;background:radial-gradient(70% 50% at 10% 10%,rgba(255,255,255,.95) 0%,rgba(255,255,255,0) 70%),linear-gradient(170deg,#FBF9F4 0%,#EEF3EE 40%,#C9E2D6 65%,#5FA696 100%)}
+  .ulbra-ext .ulbra-vant-conteudo{max-width:none}
+  .ulbra-ext .ulbra-vant-pessoa{left:50%;right:auto;height:300px;transform:translateX(-45%)}
+}
+@media (max-width:575.98px){.ulbra-ext .ulbra-vant-box{padding:2rem 1.25rem 280px}.ulbra-ext .ulbra-vant-pessoa{height:280px}.ulbra-ext .ulbra-vant-lista li{font-size:1rem}}
