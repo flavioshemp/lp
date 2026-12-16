@@ -103,7 +103,7 @@
 .ulbra-ext .ulbra-curso-topo{position:relative;display:flex;align-items:center;min-height:320px;padding:4rem 0 3.25rem;background:linear-gradient(90deg,rgba(248,247,243,.95) 0%,rgba(248,247,243,.88) 36%,rgba(248,247,243,.5) 56%,rgba(248,247,243,0) 74%),url("../img/topo-curso.jpg") right center/cover no-repeat #D6E3DC}
 .ulbra-ext .ulbra-curso-topo>.container{position:relative}
 @media (max-width:767.98px){.ulbra-ext .ulbra-curso-topo{min-height:0;padding:3rem 0 2.5rem;background:linear-gradient(90deg,rgba(248,247,243,.95) 0%,rgba(248,247,243,.85) 55%,rgba(248,247,243,.55) 100%),url("../img/topo-curso.jpg") 75% center/cover no-repeat #D6E3DC}}
-.ulbra-ext .ulbra-curso-sobre{display:inline-block;font-family:var(--ulbra-font-destaque);font-weight:700;font-size:clamp(1.4rem,2.4vw,1.875rem);color:var(--ulbra-verde);margin-bottom:.5rem;text-decoration:none}
+.ulbra-ext .ulbra-curso-sobre{display:inline-block;font-family:var(--ulbra-font-base);font-weight:700;font-size:.85rem;letter-spacing:.14em;color:var(--ulbra-verde);margin-bottom:.75rem;text-decoration:none}
 .ulbra-ext .ulbra-curso-sobre:hover{color:var(--ulbra-verde-escuro);text-decoration:none}
 .ulbra-ext .ulbra-curso-topo h1{font-family:var(--ulbra-font-destaque);font-weight:700;font-size:clamp(2.25rem,5.5vw,3.75rem);line-height:1.05;color:var(--ulbra-verde-escuro);margin:0 0 .75rem;letter-spacing:-.01em;text-shadow:0 1px 18px rgba(248,247,243,.6)}
 .ulbra-ext .ulbra-curso-topo h1::after{content:"";display:block;width:72px;height:3px;background:var(--ulbra-dourado);border-radius:3px;margin-top:.9rem}
