@@ -184,5 +184,7 @@
 @media (min-width:576px){.ulbra-ext .ulbra-vant-painel{grid-template-columns:repeat(2,minmax(0,1fr));padding:1.5rem}}
 @media (min-width:992px){.ulbra-ext .ulbra-vantagens{padding:6rem 0}.ulbra-ext .ulbra-vant-painel{padding:1.5rem}}
 @media (min-width:1200px){.ulbra-ext .ulbra-vant-card{padding:.85rem .95rem}}
+/* foto inteira só em telas largas, onde o rosto fica livre do painel */
+@media (min-width:992px) and (max-width:1399.98px){.ulbra-ext .ulbra-vant-foto{opacity:.35}}
 @media (max-width:991.98px){.ulbra-ext .ulbra-vant-foto{max-width:none;width:60%;height:auto;max-height:420px;opacity:.22}.ulbra-ext .ulbra-vant-arcos{width:80%}}
 @media (max-width:575.98px){.ulbra-ext .ulbra-vant-foto{display:none}.ulbra-ext .ulbra-vant-card{min-height:0}}
