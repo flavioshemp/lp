@@ -15,21 +15,52 @@
 .ulbra-news a:focus-visible,.ulbra-news button:focus-visible{outline:3px solid var(--ulbra-dourado);outline-offset:3px;border-radius:4px}
 
 /* ---------- Header ---------- */
-.ulbra-header{background:var(--ulbra-branco);border-bottom:1px solid rgba(13,54,52,.08);position:sticky;top:0;z-index:1030}
-.ulbra-header .navbar{padding:.75rem 0}
-.ulbra-header .navbar-brand img{height:44px;width:auto}
-.ulbra-header .nav-link{font-weight:500;color:var(--ulbra-verde-escuro)!important;padding:.6rem .9rem!important;font-size:.95rem}
-.ulbra-header .nav-link:hover{color:var(--ulbra-verde)!important}
 .ulbra-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.6rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none!important;transition:background-color .2s,color .2s,transform .2s;border:2px solid transparent}
 .ulbra-btn--primario{background:var(--ulbra-verde);color:var(--ulbra-branco)!important}
 .ulbra-btn--primario:hover{background:var(--ulbra-verde-escuro)}
 .ulbra-btn--contorno{border-color:var(--ulbra-verde);color:var(--ulbra-verde)!important;background:transparent}
 .ulbra-btn--contorno:hover{background:var(--ulbra-verde);color:var(--ulbra-branco)!important}
 .ulbra-btn:active{transform:translateY(1px)}
-.ulbra-toggler{border:0;padding:.5rem;min-width:44px;min-height:44px}
-.ulbra-toggler span{display:block;width:24px;height:2px;background:var(--ulbra-verde-escuro);margin:5px auto;border-radius:2px}
-.ulbra-header__acoes{display:flex;flex-wrap:wrap;align-items:center}
-.ulbra-header__acoes > *{margin:.25rem}
+
+/* ---------- Cabeçalho (padrão do site, verde) ---------- */
+.ulbra-news .ulbra-pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.5rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid transparent;transition:background .2s,color .2s,border-color .2s}
+.ulbra-news .ulbra-pill-ouro{background:var(--ulbra-dourado);color:var(--ulbra-verde-escuro)}
+.ulbra-news .ulbra-pill-ouro:hover{background:var(--ulbra-areia);color:var(--ulbra-verde-escuro);text-decoration:none}
+.ulbra-topo{position:sticky;top:0;z-index:1030;background:linear-gradient(90deg,#0C3A37 0%,#084843 50%,#055850 100%)}
+.ulbra-topo .navbar{padding:.6rem 0;min-height:68px;flex-wrap:nowrap}
+.ulbra-logo{display:flex;align-items:center;text-decoration:none!important}
+.ulbra-logo img{height:48px;width:auto}
+.ulbra-logo-txt{display:none;font-weight:700;font-size:1.6rem;color:var(--ulbra-dourado);line-height:1}
+.ulbra-logo-txt small{display:block;font-size:.8rem;font-weight:500;color:var(--ulbra-dourado)}
+.ulbra-logo.sem-img .ulbra-logo-txt{display:block}
+.ulbra-news .ulbra-topo-link{color:#fff;font-size:.95rem;font-weight:400;padding:.5rem 1rem;display:inline-flex;align-items:center;min-height:44px}
+.ulbra-news .ulbra-topo-link:hover{color:var(--ulbra-areia);text-decoration:none}
+.ulbra-topo-link svg{margin-right:.35rem}
+.ulbra-topo .ulbra-pill{min-height:36px;padding:.25rem 1.5rem}
+.ulbra-news .ulbra-pill-aluno{border-color:var(--ulbra-areia);color:#fff;font-weight:400;background:transparent}
+.ulbra-news .ulbra-pill-aluno:hover{background:rgba(245,206,153,.15);color:#fff;text-decoration:none}
+.ulbra-news .ulbra-topo .ulbra-pill-ouro{color:#fff}
+.ulbra-news .ulbra-topo .ulbra-pill-ouro:hover{color:var(--ulbra-verde-escuro)}
+.ulbra-topo .dropdown-menu{border:0;border-radius:14px;box-shadow:0 18px 40px rgba(13,54,52,.18);padding:.5rem;min-width:260px}
+.ulbra-news .ulbra-topo .dropdown-item{border-radius:8px;padding:.55rem .85rem;font-size:.92rem;color:var(--ulbra-verde-escuro)}
+.ulbra-news .ulbra-topo .dropdown-item:hover,.ulbra-news .ulbra-topo .dropdown-item:focus{background:#eef4f1;color:var(--ulbra-verde)}
+.ulbra-burger{width:44px;height:44px;border:0;border-radius:50%;background:transparent;display:inline-flex;align-items:center;justify-content:center;color:#fff}
+.ulbra-burger:hover{background:rgba(255,255,255,.1)}
+.ulbra-menu{background:var(--ulbra-verde-escuro)}
+.ulbra-news .ulbra-menu a{color:#fff;display:block;padding:.75rem 0;font-weight:500;border-bottom:1px solid rgba(255,255,255,.1)}
+.ulbra-news .ulbra-menu a:hover{color:var(--ulbra-areia);text-decoration:none}
+@media (min-width:768px){.ulbra-menu ul{columns:3;column-gap:2rem}.ulbra-menu li{break-inside:avoid}}
+@media (max-width:575.98px){.ulbra-logo img{height:40px}.ulbra-topo .ulbra-pill{padding:.25rem 1rem}}
+
+/* ---------- Compartilhar ---------- */
+.ulbra-compartilhar{margin-top:1.5rem}
+.ulbra-compartilhar__btn{display:inline-flex;align-items:center;min-height:44px;padding:.5rem 1.25rem;border-radius:999px;border:1px solid rgba(245,206,153,.6);background:rgba(255,255,255,.08);color:#fff;font-weight:600;font-size:.95rem;transition:background .2s,color .2s}
+.ulbra-compartilhar__btn:hover,.ulbra-compartilhar.show .ulbra-compartilhar__btn{background:var(--ulbra-areia);color:var(--ulbra-verde-escuro)}
+.ulbra-compartilhar__btn svg{margin-right:.5rem}
+.ulbra-compartilhar .dropdown-menu{border:0;border-radius:14px;box-shadow:0 18px 40px rgba(13,54,52,.25);padding:.5rem;min-width:220px;margin-top:.5rem}
+.ulbra-news .ulbra-compartilhar .dropdown-item{display:flex;align-items:center;border-radius:8px;padding:.6rem .85rem;font-size:.95rem;font-weight:500;color:var(--ulbra-verde-escuro);min-height:44px}
+.ulbra-news .ulbra-compartilhar .dropdown-item:hover,.ulbra-news .ulbra-compartilhar .dropdown-item:focus{background:#eef4f1;color:var(--ulbra-verde)}
+.ulbra-compartilhar .dropdown-item svg{width:22px;height:22px;margin-right:.85rem;flex-shrink:0}
 
 /* ---------- Hero ---------- */
 .ulbra-hero{position:relative;color:var(--ulbra-branco);padding:2.5rem 0 7rem;
@@ -69,10 +100,6 @@
 .ulbra-artigo a strong{color:inherit}
 .ulbra-artigo a{text-decoration:underline;text-decoration-color:var(--ulbra-dourado);text-decoration-thickness:2px;text-underline-offset:3px;font-weight:600}
 .ulbra-artigo a:hover{color:var(--ulbra-verde-escuro)}
-.ulbra-citacao{position:relative;margin:2.25rem 0 1rem;padding:1.75rem 1.5rem 1.75rem 4.25rem;background:var(--ulbra-areia-suave);border-left:4px solid var(--ulbra-dourado);border-radius:0 12px 12px 0}
-.ulbra-citacao::before{content:"\201C";position:absolute;left:1.1rem;top:.4rem;font-family:var(--ulbra-font-destaque);font-size:4.5rem;line-height:1;color:var(--ulbra-dourado)}
-.ulbra-citacao p{font-family:var(--ulbra-font-destaque);font-style:italic;font-weight:600;font-size:clamp(1.15rem,2.2vw,1.4rem);line-height:1.5;margin:0;color:var(--ulbra-verde-escuro)}
-.ulbra-artigo .ulbra-citacao p:first-of-type::first-letter{all:unset}
 
 /* Galeria */
 .ulbra-titulo-secao{font-family:var(--ulbra-font-destaque);font-weight:700;font-size:clamp(1.5rem,3vw,2rem);color:var(--ulbra-verde-escuro);margin:0 0 1.5rem;display:flex;align-items:center}
@@ -116,7 +143,7 @@
 .ulbra-noticia-mini:hover .ulbra-noticia-mini__titulo{color:var(--ulbra-verde);text-decoration:underline;text-underline-offset:3px}
 
 /* Relacionadas */
-.ulbra-relacionadas{background:var(--ulbra-areia-suave);padding:4rem 0}
+.ulbra-relacionadas{background:rgba(145,186,163,.22);padding:4rem 0}
 .ulbra-card{display:flex;flex-direction:column;height:100%;background:var(--ulbra-branco);border-radius:16px;padding:1.5rem;text-decoration:none!important;color:var(--ulbra-verde-escuro)!important;border:1px solid rgba(13,54,52,.06);transition:transform .25s,box-shadow .25s}
 .ulbra-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(13,54,52,.35)}
 .ulbra-card__topo{display:flex;align-items:center;margin-bottom:1.25rem}
@@ -151,15 +178,11 @@
 @media (min-width:992px){
   .ulbra-hero{padding:3rem 0 9rem}
   .ulbra-corpo{margin-top:-6.5rem}
-  .ulbra-header__acoes{margin-left:1rem}
 }
 @media (max-width:991.98px){
-  .ulbra-header .navbar-collapse{padding:.75rem 0}
   .ulbra-lateral{position:static;margin-top:3rem}
 }
 @media (max-width:575.98px){
-  .ulbra-citacao{padding:1.5rem 1.1rem 1.5rem 3.25rem}
-  .ulbra-citacao::before{left:.7rem;font-size:3.5rem}
   .ulbra-capa{border-radius:12px}
   .ulbra-artigo p:first-of-type::first-letter{font-size:3rem}
 }
