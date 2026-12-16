@@ -6,6 +6,8 @@
   --ulbra-grao:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 .ulbra-ext{font-family:var(--ulbra-font-base);color:var(--ulbra-verde-escuro);font-size:16px;line-height:1.55;overflow-x:hidden;background:#fff}
+/* overflow-x:clip não cria área de rolagem própria, então o topo e o card de inscrição continuam fixos (sticky) */
+@supports (overflow-x:clip){.ulbra-ext{overflow-x:clip}}
 .ulbra-ext a{color:var(--ulbra-verde)}
 .ulbra-ext a:focus-visible,.ulbra-ext button:focus-visible,.ulbra-ext input:focus-visible,.ulbra-ext select:focus-visible,.ulbra-ext textarea:focus-visible{outline:3px solid var(--ulbra-dourado);outline-offset:2px;box-shadow:none}
 .ulbra-ext h1,.ulbra-ext h2,.ulbra-ext h3{font-family:var(--ulbra-font-base);font-weight:700;letter-spacing:-.01em}
@@ -107,7 +109,7 @@
 .ulbra-ext .ulbra-curso-topo h1::after{content:"";display:block;width:72px;height:3px;background:var(--ulbra-dourado);border-radius:3px;margin-top:.9rem}
 .ulbra-ext .ulbra-curso-topo .ulbra-tag-mod{background:#fff}
 
-.ulbra-ext .ulbra-curso-conteudo{padding:2.5rem 0 4.5rem}
+.ulbra-ext .ulbra-curso-conteudo{padding:2.5rem 0 1rem}
 .ulbra-ext .ulbra-curso-texto h2{font-size:1.4rem;color:var(--ulbra-verde-escuro);margin:2rem 0 .75rem}
 .ulbra-ext .ulbra-curso-texto h2:first-child{margin-top:0}
 .ulbra-ext .ulbra-curso-texto p{color:#2d3b39;line-height:1.7;max-width:70ch}
@@ -136,7 +138,7 @@
 .ulbra-ext .ulbra-info-contato a{color:#fff;text-decoration:underline}
 
 /* ===== Mais vantagens para você (banner com lista e pessoa à direita) ===== */
-.ulbra-ext .ulbra-vantagens{padding:7.5rem 0 4.5rem;background:#fff}
+.ulbra-ext .ulbra-vantagens{padding:6.25rem 0 4.5rem;background:#fff}
 .ulbra-ext .ulbra-vant-box{position:relative;padding:3rem 3.5rem;border-radius:24px;
   background:
     radial-gradient(45% 80% at 8% 20%,rgba(255,255,255,.95) 0%,rgba(255,255,255,0) 70%),
