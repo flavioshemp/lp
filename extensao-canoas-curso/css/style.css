@@ -136,7 +136,7 @@
 .ulbra-ext .ulbra-info-contato a{color:#fff;text-decoration:underline}
 
 /* ===== Mais vantagens para você (banner com lista e pessoa à direita) ===== */
-.ulbra-ext .ulbra-vantagens{padding:4.5rem 0;background:#fff}
+.ulbra-ext .ulbra-vantagens{padding:7.5rem 0 4.5rem;background:#fff}
 .ulbra-ext .ulbra-vant-box{position:relative;padding:3rem 3.5rem;border-radius:24px;
   background:
     radial-gradient(45% 80% at 8% 20%,rgba(255,255,255,.95) 0%,rgba(255,255,255,0) 70%),
@@ -155,23 +155,26 @@
 .ulbra-ext .ulbra-vant-btn:hover{background:var(--ulbra-areia);color:var(--ulbra-verde-escuro);text-decoration:none}
 .ulbra-ext .ulbra-vant-btn-forte{background:var(--ulbra-verde);color:#fff}
 .ulbra-ext .ulbra-vant-btn-forte:hover{background:var(--ulbra-verde-escuro);color:#fff}
-/* pessoa: dentro do banner, apoiada na base */
-.ulbra-ext .ulbra-vant-pessoa{position:absolute;right:5%;bottom:0;z-index:1;height:92%;pointer-events:none}
+/* pessoa: ultrapassa o topo do banner */
+.ulbra-ext .ulbra-vant-pessoa{position:absolute;right:4%;bottom:0;z-index:1;height:128%;pointer-events:none}
 .ulbra-ext .ulbra-vant-pessoa img{display:block;width:auto;height:100%;filter:drop-shadow(0 12px 24px rgba(13,54,52,.18))}
-@media (max-width:1199.98px){.ulbra-ext .ulbra-vant-pessoa{right:2%;height:88%}}
+@media (max-width:1199.98px){.ulbra-ext .ulbra-vant-pessoa{right:1%;height:118%}}
 @media (max-width:991.98px){
   .ulbra-ext .ulbra-vantagens{padding:4rem 0 3rem}
+  /* celular/tablet: pessoa da cintura para cima, maior */
+  .ulbra-ext .ulbra-vant-pessoa{overflow:hidden}
+  .ulbra-ext .ulbra-vant-pessoa img{height:138%;object-fit:cover;object-position:top}
   .ulbra-ext .ulbra-vant-box{padding:2.5rem 1.75rem 0;overflow:hidden;background:radial-gradient(70% 50% at 10% 10%,rgba(255,255,255,.95) 0%,rgba(255,255,255,0) 70%),linear-gradient(170deg,#FBF9F4 0%,#EEF3EE 40%,#C9E2D6 68%,#74B3A2 100%)}
   .ulbra-ext .ulbra-vant-conteudo{max-width:none}
   /* botões à esquerda, pessoa ao lado */
   .ulbra-ext .ulbra-vantagens-botoes{flex-direction:column;align-items:flex-start;max-width:56%;min-height:220px;padding-bottom:2rem}
   .ulbra-ext .ulbra-vant-btn{width:100%;margin-right:0}
-  .ulbra-ext .ulbra-vant-pessoa{right:2%;height:240px}
+  .ulbra-ext .ulbra-vant-pessoa{right:0;height:270px}
 }
 @media (max-width:575.98px){
   .ulbra-ext .ulbra-vant-box{padding:2rem 1.25rem 0}
   .ulbra-ext .ulbra-vant-lista li{font-size:1rem}
-  .ulbra-ext .ulbra-vantagens-botoes{max-width:60%;min-height:200px}
-  .ulbra-ext .ulbra-vant-btn{padding:.5rem 1rem;font-size:.9rem}
-  .ulbra-ext .ulbra-vant-pessoa{right:-4%;height:220px}
+  .ulbra-ext .ulbra-vantagens-botoes{max-width:58%;min-height:200px}
+  .ulbra-ext .ulbra-vant-btn{padding:.5rem .8rem;font-size:.86rem;white-space:nowrap}
+  .ulbra-ext .ulbra-vant-pessoa{right:-11%;height:250px}
 }
