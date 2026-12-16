@@ -152,8 +152,8 @@
 .ulbra-ext .ulbra-vantagens h2{margin:0;font-family:var(--ulbra-font-destaque);font-weight:700;font-size:clamp(2.2rem,4.2vw,3.4rem);line-height:1.02;letter-spacing:-.02em;color:var(--ulbra-verde-escuro)}
 .ulbra-ext .ulbra-vantagens h2::after{content:"";display:block;width:72px;height:4px;margin-top:1.4rem;border-radius:2px;background:#B8862E}
 .ulbra-ext .ulbra-vant-lead{max-width:52ch;margin:0;font-size:1.15rem;line-height:1.6;color:#2D3B39}
-.ulbra-ext .ulbra-vantagens-botoes{margin-top:1.25rem}
-.ulbra-ext .ulbra-vantagens-botoes .ulbra-pill{min-height:52px;margin:0 .5rem .5rem 0;font-family:inherit;cursor:pointer}
+.ulbra-ext .ulbra-vantagens-botoes{margin-top:1.75rem}
+.ulbra-ext .ulbra-vantagens-botoes .ulbra-pill{min-height:52px;margin:0 .35rem .6rem;font-family:inherit;cursor:pointer}
 .ulbra-ext .ulbra-vantagens-botoes .ulbra-pill-linha{border-width:2px;background:rgba(255,255,255,.6)}
 /* cards: 3 colunas e os 2 restantes centralizados */
 .ulbra-ext .ulbra-vant-grade{display:flex;flex-wrap:wrap;justify-content:center;margin:0 -.5rem;padding:0}
