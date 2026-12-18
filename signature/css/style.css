@@ -393,7 +393,7 @@
 .ulbra-perfis__item p { margin: 0; font-size: 1.15rem; line-height: 1.5; color: var(--ulbra-verde-escuro); }
 .ulbra-perfis__arrow { flex: none; width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-right: 18px; margin-top: -6px; background: var(--ulbra-creme); color: var(--ulbra-verde); font-size: 1.2rem; transition: background .3s, color .3s, transform .3s var(--ulbra-ease); }
 .ulbra-perfis__item:hover { padding-left: 6px; }
-.ulbra-perfis__item:hover .ulbra-perfis__arrow { background: var(--ulbra-verde); color: var(--ulbra-areia); transform: rotate(-30deg); }
+.ulbra-perfis__item:hover .ulbra-perfis__arrow { background: var(--ulbra-verde); color: var(--ulbra-areia); transform: translateX(4px); }
 
 .ulbra-perfis__photo { position: relative; margin: 56px 0 0; max-width: 440px; }
 .ulbra-perfis__photo::before { content: ""; position: absolute; left: -18px; top: 28px; right: 28px; bottom: -18px; border: 1.5px solid var(--ulbra-dourado); border-radius: 32px; z-index: -1; }
