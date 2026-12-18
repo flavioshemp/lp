@@ -373,14 +373,12 @@
 @media (min-width: 992px) { .ulbra-difs__card { padding: 96px 8vw 104px; min-height: 480px; } }
 .ulbra-difs__card--gold { background: linear-gradient(135deg, rgba(245,206,153,.92) 0%, rgba(204,162,105,.92) 100%), url("../img/gradiente-dourado.webp") center / cover; color: var(--ulbra-verde-escuro); }
 .ulbra-difs__card--green { background: url("../img/gradiente-verde.webp") center / cover, var(--ulbra-verde); color: #fff; }
-.ulbra-difs__icon { position: absolute; right: 8%; top: 48px; width: clamp(120px, 16vw, 200px); height: auto; filter: drop-shadow(0 30px 30px rgba(13,54,52,.3)); transition: transform .8s var(--ulbra-ease); }
+.ulbra-difs__icon { display: block; width: clamp(104px, 9vw, 140px); height: auto; margin: 0 0 28px -6px; filter: drop-shadow(0 20px 24px rgba(13,54,52,.3)); transition: transform .8s var(--ulbra-ease); }
 .ulbra-difs__card:hover .ulbra-difs__icon { transform: translateY(-10px) rotate(-4deg); }
 .ulbra-difs__title { font-family: var(--ulbra-font-destaque); font-weight: 600; font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.05; margin: 0 0 16px; max-width: 12ch; }
 .ulbra-difs__card--green .ulbra-difs__title { color: var(--ulbra-areia); }
 .ulbra-difs__text { font-size: 1.15rem; max-width: 34ch; margin: 0; }
 .ulbra-difs__card--gold .ulbra-difs__text { color: var(--ulbra-verde-escuro); }
-.ulbra-difs__card::before { content: ""; position: absolute; left: 32px; top: 48px; width: 64px; height: 64px; border-radius: 50%; border: 1.5px solid currentColor; opacity: .35; }
-@media (min-width: 992px) { .ulbra-difs__card::before { left: 8vw; top: 96px; } }
 
 /* =========================================================
    7. PARA QUEM É
