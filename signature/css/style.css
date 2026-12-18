@@ -396,7 +396,6 @@
 
 .ulbra-perfis__photo { position: relative; margin: 56px 0 0; max-width: 440px; }
 .ulbra-perfis__photo::before { content: ""; position: absolute; left: -18px; top: 28px; right: 28px; bottom: -18px; border: 1.5px solid var(--ulbra-dourado); border-radius: 32px; z-index: -1; }
-.ulbra-perfis__photo::after { content: ""; position: absolute; right: -26px; bottom: 56px; width: 84px; height: 84px; border-radius: 50%; background: var(--ulbra-grad-ouro); z-index: -1; }
 .ulbra-perfis__photo img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 28px; box-shadow: 0 40px 70px -35px rgba(13,54,52,.6); }
 @media (min-width: 992px) { .ulbra-perfis__photo { margin: 0 auto 0 0; } }
 @media (max-width: 991.98px) { .ulbra-perfis__photo { margin-left: 18px; margin-right: 30px; } }
