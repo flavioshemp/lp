@@ -397,7 +397,6 @@
 .ulbra-perfis { background: #fff; }
 .ulbra-perfis__list { list-style: none; margin: 8px 0 40px; padding: 0; }
 .ulbra-perfis__item { display: flex; align-items: flex-start; padding: 22px 0; border-bottom: 1px solid rgba(13,54,52,.12); transition: padding .3s var(--ulbra-ease); }
-.ulbra-perfis__item:first-child { border-top: 1px solid rgba(13,54,52,.12); }
 .ulbra-perfis__item p { margin: 0; font-size: 1.15rem; line-height: 1.5; color: var(--ulbra-verde-escuro); }
 .ulbra-perfis__arrow { flex: none; width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-right: 18px; margin-top: -6px; background: var(--ulbra-creme); color: var(--ulbra-verde); font-size: 1.2rem; transition: background .3s, color .3s, transform .3s var(--ulbra-ease); }
 .ulbra-perfis__item:hover { padding-left: 6px; }
