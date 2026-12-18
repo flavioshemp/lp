@@ -530,4 +530,5 @@
   .ulbra-faq__head { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
   .ulbra-faq__icon { flex: none; width: 72px; margin: 0; }
   .ulbra-faq__head .ulbra-h2 { margin: 0; }
+  .ulbra-footer__logo { display: block; width: 210px; margin: 0 auto 28px; }
 }
