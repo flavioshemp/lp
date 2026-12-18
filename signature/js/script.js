@@ -105,14 +105,14 @@
       ticking = false;
       var y = window.scrollY, h = hero.offsetHeight;
       if (y > h) return;
-      hero.style.setProperty('--py', (y * 0.22).toFixed(1) + 'px');
-      hero.style.setProperty('--mx', mx.toFixed(1) + 'px');
+      title.style.setProperty('--py', (y * 0.22).toFixed(1) + 'px');
+      title.style.setProperty('--mx', mx.toFixed(1) + 'px');
     }
     function req() { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }
     window.addEventListener('scroll', req, { passive: true });
     hero.addEventListener('mousemove', function (e) {
       if (!mqDesktop.matches) return;
-      mx = ((e.clientX / window.innerWidth) - 0.5) * -24; req();
+      mx = ((e.clientX / window.innerWidth) - 0.5) * -18; req();
     });
     hero.addEventListener('mouseleave', function () { mx = 0; req(); });
   }
