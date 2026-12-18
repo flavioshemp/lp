@@ -518,6 +518,10 @@
 @media (max-width: 767.98px) {
   .ulbra-week { padding-top: 26px; }
   .ulbra-areas { padding-top: 49px; }
+  .ulbra-areas .ulbra-head { margin-bottom: 14px; }
+  .ulbra-areas .ulbra-head .ulbra-h2 { margin-bottom: 14px; }
+  .ulbra-areas .ulbra-head .ulbra-h2::after { margin-top: 10px; }
+  .ulbra-areas .ulbra-lead--light { font-style: italic; font-weight: 400; }
   .ulbra-gold { padding-top: 32px; }
   .ulbra-perfis .ulbra-h2 { font-weight: 700; margin-top: -42px; }
   .ulbra-insc { padding-top: 31px; }
