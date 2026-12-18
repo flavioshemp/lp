@@ -447,6 +447,9 @@
 .ulbra-form .was-validated .form-control:invalid, .ulbra-form .form-control.is-invalid { border-color: #b3261e; }
 .ulbra-form__consent { margin: 8px 0 20px; }
 .ulbra-form__consent .custom-control-label { font-weight: 400; font-size: .875rem; color: var(--ulbra-marrom); line-height: 1.5; }
+.ulbra-form__consultor { display: block; text-align: center; margin-top: 12px; padding: 8px 0; font-size: .8125rem; font-weight: 700; letter-spacing: .06em; color: var(--ulbra-verde) !important; text-decoration: underline; text-underline-offset: 4px; }
+.ulbra-form__consultor:hover { color: var(--ulbra-verde-escuro) !important; }
+.ulbra-insc__intro .ulbra-lead { margin-bottom: 0; }
 .ulbra-form .custom-control-input:checked ~ .custom-control-label::before { background-color: var(--ulbra-verde); border-color: var(--ulbra-verde); }
 
 /* =========================================================
