@@ -517,6 +517,8 @@
   .ulbra-insc .ulbra-lead--light { color: #fff; }
   .ulbra-faq { padding-top: 30px; }
   .ulbra-difs__card { padding-top: 12px; }
+  .ulbra-btns { flex-direction: column; }
+  .ulbra-btns > .ulbra-btn { width: auto; }
   .ulbra-faq__head { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
   .ulbra-faq__icon { flex: none; width: 72px; margin: 0; }
   .ulbra-faq__head .ulbra-h2 { margin: 0; }
