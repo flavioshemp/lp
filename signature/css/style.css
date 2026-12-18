@@ -260,9 +260,12 @@
 .ulbra-week { background: var(--ulbra-creme); padding-top: 72px; overflow: hidden; }
 .ulbra-week::before { content: ""; position: absolute; right: -10%; top: 10%; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(204,162,105,.18), transparent 65%); pointer-events: none; }
 .ulbra-week__track { list-style: none; margin: 0; padding: 0; position: relative; }
+.ulbra-week__h-a { font-family: var(--ulbra-font-base); color: var(--ulbra-verde); }
+.ulbra-week .ulbra-lead { font-size: 1.25rem; color: var(--ulbra-verde-escuro); }
+.ulbra-areas .ulbra-lead--light { color: #fff; }
 @media (min-width: 1200px) { .ulbra-week .ulbra-wrap { max-width: 1380px; } }
 .ulbra-week__card { background: #fff; border-radius: 22px; padding: 26px 24px 28px; border: 1px solid rgba(204,162,105,.3); height: 100%; position: relative; transition: transform .35s var(--ulbra-ease), box-shadow .35s var(--ulbra-ease); }
-.ulbra-week__card:hover { transform: translateY(-6px); box-shadow: 0 26px 40px -24px rgba(13,54,52,.35); }
+.ulbra-week__card:hover { transform: translateY(-10px); box-shadow: 0 28px 44px -22px rgba(13,54,52,.45); border-color: var(--ulbra-dourado); }
 .ulbra-week__title { margin: 0 0 14px; line-height: 1.1; font-family: var(--ulbra-font-base); }
 .ulbra-week__dname { display: block; font-family: var(--ulbra-font-base); font-size: 1.75rem; font-weight: 800; letter-spacing: -.02em; color: var(--ulbra-verde-escuro); margin-bottom: 12px; }
 .ulbra-week__sep { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
@@ -299,10 +302,6 @@
   .ulbra-week__day { flex: 1 1 0; padding: 0 10px; position: relative; }
   .ulbra-week__node { left: 50%; top: -48px; width: 20px; height: 20px; margin-left: -10px; }
   .ulbra-week__day::before { content: ""; position: absolute; left: 50%; top: -28px; height: 28px; width: 1px; background: rgba(145,186,163,.6); }
-  .ulbra-week__day.is-campus { flex-grow: 1.18; }
-  .ulbra-week__day.is-campus .ulbra-week__card { transform: translateY(-22px); padding-top: 34px; padding-bottom: 40px; }
-  .ulbra-week__day.is-campus .ulbra-week__card:hover { transform: translateY(-30px); }
-  .ulbra-week__day.is-campus::before { height: 6px; }
 }
 
 /* =========================================================
