@@ -1,0 +1,175 @@
+/* =========================================================
+   ULBRA SIGNATURE — HOME (Fase 1)
+   Bootstrap 4.3.1 + jQuery 3.3.1 (slim)
+   ========================================================= */
+(function ($) {
+  'use strict';
+
+  var root = document.documentElement;
+  var body = document.body;
+  body.classList.add('ulbra-js');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mqDesktop = window.matchMedia('(min-width: 992px)');
+
+  /* ---------- Entrada do hero ---------- */
+  function loaded() { requestAnimationFrame(function () { body.classList.add('is-loaded'); }); }
+  var heroImg = document.querySelector('.ulbra-hero__model img');
+  if (heroImg && !heroImg.complete) { heroImg.addEventListener('load', loaded); setTimeout(loaded, 1800); } else { loaded(); }
+
+  /* ---------- Cabeçalho: sólido ao rolar ---------- */
+  var header = document.querySelector('.ulbra-header');
+  function onScrollHeader() { header.classList.toggle('is-solid', window.scrollY > 40 || body.classList.contains('ulbra-menu-open')); }
+  onScrollHeader();
+  window.addEventListener('scroll', onScrollHeader, { passive: true });
+
+  /* ---------- Menu mobile ---------- */
+  $('#ulbra-menu')
+    .on('show.bs.collapse', function () { body.classList.add('ulbra-menu-open'); onScrollHeader(); })
+    .on('hidden.bs.collapse', function () { body.classList.remove('ulbra-menu-open'); onScrollHeader(); });
+  function closeMobileMenu() { if (!mqDesktop.matches) { $('#ulbra-menu').collapse('hide'); } }
+
+  /* ---------- Dropdowns: abrem no hover (desktop), clique/teclado em todos ---------- */
+  $('.ulbra-dd').each(function () {
+    var $dd = $(this), $toggle = $dd.children('.dropdown-toggle'), timer;
+    $dd.on('mouseenter', function () {
+      if (!mqDesktop.matches) return;
+      clearTimeout(timer);
+      if (!$dd.hasClass('show')) $toggle.dropdown('toggle');
+    }).on('mouseleave', function () {
+      if (!mqDesktop.matches) return;
+      timer = setTimeout(function () { if ($dd.hasClass('show')) $toggle.dropdown('toggle'); }, 180);
+    });
+  });
+  // No mobile o menu fica estático (sem Popper reposicionando)
+  $('.ulbra-dd .dropdown-toggle').attr('data-display', 'static');
+
+  /* ---------- Destinos da Fase 2 ----------
+     Links com [data-pending] apontam para a URL prevista da página interna.
+     Enquanto a página não existir: usa o destino provisório na Home (data-fallback),
+     pré-seleciona a unidade no formulário (data-unidade) ou avisa que está pendente.
+     Para ativar uma página na Fase 2, basta remover o atributo data-pending do link. */
+  var toast = document.getElementById('ulbra-toast'), toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg; toast.hidden = false;
+    requestAnimationFrame(function () { toast.classList.add('is-on'); });
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('is-on'); setTimeout(function () { toast.hidden = true; }, 300); }, 3200);
+  }
+  function scrollToEl(el) {
+    var y = el.getBoundingClientRect().top + window.scrollY - (header.offsetHeight + 12);
+    window.scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' });
+  }
+
+  $(document).on('click', 'a[data-pending]', function (e) {
+    e.preventDefault();
+    var a = this, fb = a.getAttribute('data-fallback'), unid = a.getAttribute('data-unidade');
+    $('.ulbra-dd.show > .dropdown-toggle').dropdown('toggle');
+    closeMobileMenu();
+
+    if (fb && fb.indexOf('#area-') === 0) {           // área → abre a aba correspondente na Home
+      $('a.ulbra-areas__tab[href="' + fb + '"]').tab('show');
+      scrollToEl(document.getElementById('cursos'));
+      return;
+    }
+    if (fb && document.querySelector(fb)) { scrollToEl(document.querySelector(fb)); return; }
+    if (unid) {                                       // unidade → pré-seleciona no formulário
+      var sel = document.getElementById('f-unidade');
+      for (var i = 0; i < sel.options.length; i++) { if (sel.options[i].text === unid) { sel.selectedIndex = i; } }
+      scrollToEl(document.getElementById('inscricao'));
+      return;
+    }
+    showToast('[FASE 2] Página em desenvolvimento: ' + a.getAttribute('href'));
+    if (window.console) console.info('[Ulbra Signature] Destino pendente (Fase 2):', a.getAttribute('href'));
+  });
+
+  /* ---------- Âncoras internas com compensação do cabeçalho ---------- */
+  $(document).on('click', 'a[href^="#"]:not([data-toggle]):not([data-pending])', function (e) {
+    var id = this.getAttribute('href');
+    if (id.length < 2) return;
+    var el = document.querySelector(id);
+    if (!el) return;
+    e.preventDefault();
+    closeMobileMenu();
+    scrollToEl(el);
+    if (id === '#inscricao' || id === '#form-inscricao') {
+      setTimeout(function () { var f = document.getElementById('f-nome'); if (f) f.focus({ preventScroll: true }); }, reduce ? 0 : 700);
+    }
+  });
+
+  /* ---------- Hero: profundidade (parallax do título atrás da modelo) ---------- */
+  var title = document.querySelector('.ulbra-hero__title');
+  var hero = document.querySelector('.ulbra-hero');
+  if (title && !reduce) {
+    var ticking = false, mx = 0;
+    function paint() {
+      ticking = false;
+      var y = window.scrollY, h = hero.offsetHeight;
+      if (y > h) return;
+      title.style.setProperty('--py', (y * 0.22).toFixed(1) + 'px');
+      title.style.setProperty('--mx', mx.toFixed(1) + 'px');
+    }
+    function req() { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }
+    window.addEventListener('scroll', req, { passive: true });
+    hero.addEventListener('mousemove', function (e) {
+      if (!mqDesktop.matches) return;
+      mx = ((e.clientX / window.innerWidth) - 0.5) * -18; req();
+    });
+    hero.addEventListener('mouseleave', function () { mx = 0; req(); });
+  }
+
+  /* ---------- Faixa de campanha: duplica o texto para o loop ---------- */
+  var track = document.querySelector('.ulbra-faixa__track');
+  if (track) {
+    var item = track.querySelector('.ulbra-faixa__item');
+    var n = Math.max(6, Math.ceil((window.innerWidth * 2) / Math.max(item.offsetWidth, 200)));
+    for (var i = 1; i < n * 2; i++) {
+      var c = item.cloneNode(true); c.setAttribute('aria-hidden', 'true'); track.appendChild(c);
+    }
+  }
+
+  /* ---------- Revelação ao rolar ---------- */
+  var reveals = document.querySelectorAll('[data-reveal], .ulbra-gold__item');
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -10% 0px', threshold: 0.08 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('is-visible'); });
+  }
+
+  /* ---------- Formulário de inscrição ----------
+     Ponto de integração: defina data-endpoint no <form> com a URL do CRM/API da Ulbra. */
+  var form = document.getElementById('form-inscricao');
+  var tel = document.getElementById('f-tel');
+  if (tel) {
+    tel.addEventListener('input', function () {
+      var d = tel.value.replace(/\D/g, '').slice(0, 11), out = d;
+      if (d.length > 2) out = '(' + d.slice(0, 2) + ') ' + d.slice(2);
+      if (d.length > 7) out = '(' + d.slice(0, 2) + ') ' + d.slice(2, d.length - 4) + '-' + d.slice(-4);
+      tel.value = out;
+    });
+  }
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (tel) tel.setCustomValidity(tel.value.replace(/\D/g, '').length >= 10 ? '' : 'invalid');
+      form.classList.add('was-validated');
+      if (!form.checkValidity()) {
+        var first = form.querySelector(':invalid'); if (first) first.focus();
+        return;
+      }
+      var endpoint = form.getAttribute('data-endpoint');
+      var data = new FormData(form);
+      data.append('origem', 'signature-home');
+      if (!endpoint) {
+        showToast('[FASE 2] Integração do formulário pendente (data-endpoint).');
+        if (window.console) console.info('[Ulbra Signature] Lead (sem endpoint):', Object.fromEntries ? Object.fromEntries(data) : data);
+        return;
+      }
+      fetch(endpoint, { method: 'POST', body: data })
+        .then(function (r) { if (!r.ok) throw r; form.reset(); form.classList.remove('was-validated'); showToast('[MENSAGEM DE SUCESSO]'); })
+        .catch(function () { showToast('[MENSAGEM DE ERRO NO ENVIO]'); });
+    });
+  }
+})(jQuery);

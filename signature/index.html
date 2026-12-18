@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Ulbra Signature | O seu tempo importa</title>
+  <meta name="claude:search" content="Home institucional do Ulbra Signature, a graduação híbrida da Ulbra. Hero em camadas com a modelo à frente do título, faixa de campanha, Smart Week, seletor de áreas e cursos, Gold Curriculum, diferenciais, perfis, formulário de inscrição e perguntas frequentes. Visual verde e dourado com Playfair Display e Inter, feito em Bootstrap 4.">
+  <meta name="description" content="No Ulbra Signature, a graduação híbrida da Ulbra, você vai ao campus duas noites por semana para as aulas práticas e estuda de casa nos outros dias.">
+  <meta name="theme-color" content="#0D3634">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ulbra Signature">
+  <meta property="og:description" content="No Ulbra Signature, a graduação híbrida da Ulbra, você vai ao campus duas noites por semana para as aulas práticas e estuda de casa nos outros dias.">
+  <meta property="og:image" content="img/hero-bg.webp">
+  <link rel="icon" type="image/png" href="img/logo-signature.png">
+
+  <link rel="preload" as="image" href="img/hero-bg.webp" media="(min-width: 768px)">
+  <link rel="preload" as="image" href="img/hero-bg-sm.webp" media="(max-width: 767.98px)">
+
+  <!-- Bootstrap 4.3.1 (ambiente Ulbra) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="ulbra-signature">
+<a class="ulbra-skip" href="#conteudo">Ir para o conteúdo</a>
+
+<!-- ================= CABEÇALHO ================= -->
+<header class="ulbra-header" id="topo">
+  <nav class="navbar navbar-expand-lg ulbra-nav" aria-label="Navegação principal">
+    <div class="container-fluid ulbra-wrap">
+      <a class="navbar-brand ulbra-brand" href="./" aria-label="Ulbra Signature — início">
+        <img src="img/logo-signature.png" alt="Ulbra Signature" width="719" height="286">
+      </a>
+
+      <button class="navbar-toggler ulbra-burger collapsed" type="button" data-toggle="collapse" data-target="#ulbra-menu" aria-controls="ulbra-menu" aria-expanded="false" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="collapse navbar-collapse ulbra-menu" id="ulbra-menu">
+        <ul class="navbar-nav ulbra-menu__list">
+          <li class="nav-item dropdown ulbra-dd">
+            <a class="nav-link dropdown-toggle" href="#" id="dd-cursos" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Cursos <svg class="ulbra-ico-chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="dropdown-menu ulbra-mega" aria-labelledby="dd-cursos">
+              <li><a class="dropdown-item ulbra-mega__item" href="cursos/saude/" data-pending data-fallback="#area-saude"><span class="ulbra-mega__name">Saúde</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+              <li><a class="dropdown-item ulbra-mega__item" href="cursos/tecnologia/" data-pending data-fallback="#area-tecnologia"><span class="ulbra-mega__name">Tecnologia</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+              <li><a class="dropdown-item ulbra-mega__item" href="cursos/engenharias-e-arquitetura/" data-pending data-fallback="#area-engenharias-e-arquitetura"><span class="ulbra-mega__name">Engenharias e Arquitetura</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+              <li><a class="dropdown-item ulbra-mega__item" href="cursos/gestao/" data-pending data-fallback="#area-gestao"><span class="ulbra-mega__name">Gestão</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+              <li><a class="dropdown-item ulbra-mega__item" href="cursos/comunicacao/" data-pending data-fallback="#area-comunicacao"><span class="ulbra-mega__name">Comunicação</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+              <li><a class="dropdown-item ulbra-mega__item" href="cursos/educacao/" data-pending data-fallback="#area-educacao"><span class="ulbra-mega__name">Educação</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="metodologia/" data-pending data-fallback="#smart-week">Metodologia</a></li>
+          <li class="nav-item"><a class="nav-link" href="gold-curriculum/" data-pending data-fallback="#gold-curriculum">Gold Curriculum</a></li>
+          <li class="nav-item dropdown ulbra-dd">
+            <a class="nav-link dropdown-toggle" href="#" id="dd-unidades" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Unidades <svg class="ulbra-ico-chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <ul class="dropdown-menu dropdown-menu-right ulbra-units" aria-labelledby="dd-unidades">
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/canoas/" data-pending data-unidade="Canoas (RS)">Canoas <small>RS</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/porto-alegre/" data-pending data-unidade="Porto Alegre (RS)">Porto Alegre <small>RS</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/cachoeira-do-sul/" data-pending data-unidade="Cachoeira do Sul (RS)">Cachoeira do Sul <small>RS</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/carazinho/" data-pending data-unidade="Carazinho (RS)">Carazinho <small>RS</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/gravatai/" data-pending data-unidade="Gravataí (RS)">Gravataí <small>RS</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/guaiba/" data-pending data-unidade="Guaíba (RS)">Guaíba <small>RS</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/santa-maria/" data-pending data-unidade="Santa Maria (RS)">Santa Maria <small>RS</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/sao-jeronimo/" data-pending data-unidade="São Jerônimo (RS)">São Jerônimo <small>RS</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/torres/" data-pending data-unidade="Torres (RS)">Torres <small>RS</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/itumbiara/" data-pending data-unidade="Itumbiara (GO)">Itumbiara <small>GO</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/manaus/" data-pending data-unidade="Manaus (AM)">Manaus <small>AM</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/palmas/" data-pending data-unidade="Palmas (TO)">Palmas <small>TO</small></a></li>
+              <li><a class="dropdown-item ulbra-units__item" href="unidades/santarem/" data-pending data-unidade="Santarém (PA)">Santarém <small>PA</small></a></li>
+            </ul>
+          </li>
+        </ul>
+        <div class="ulbra-menu__cta"><a class="ulbra-btn ulbra-btn--gold" href="#inscricao" data-route-next="inscricao/">INSCREVA-SE</a></div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+  <!-- ================= 1. HERO — composição em camadas (Prancheta 9) =================
+       Camada 1: fotografia original | Camada 2: sombreamento | Camada 3: título
+       Camada 4: recorte da modelo (mesma foto, mesmo enquadramento) | Camada 5: fade -->
+  <section class="ulbra-hero" aria-labelledby="hero-title">
+    <div class="ulbra-hero__stage">
+      <picture class="ulbra-hero__layer ulbra-hero__bg">
+        <source media="(max-width: 767.98px)" srcset="img/hero-bg-sm.webp">
+        <img src="img/hero-bg.webp" alt="" width="2000" height="1125" fetchpriority="high">
+      </picture>
+      <div class="ulbra-hero__shade" aria-hidden="true"></div>
+
+      <h1 class="ulbra-hero__title" id="hero-title">
+        <span class="ulbra-hero__l1">O SEU TEMPO</span>
+        <span class="ulbra-hero__l2">IMPORTA</span>
+      </h1>
+
+      <picture class="ulbra-hero__layer ulbra-hero__model">
+        <source media="(max-width: 767.98px)" srcset="img/hero-modelo-sm.webp">
+        <img src="img/hero-modelo.webp" alt="Estudante de boné e fones de ouvido, de perfil, com a mochila nas costas" width="2000" height="1125">
+      </picture>
+      <div class="ulbra-hero__fade" aria-hidden="true"></div>
+
+      <svg class="ulbra-hero__deco" viewBox="0 0 260 260" aria-hidden="true" focusable="false">
+        <path d="M-40 120 L60 220 Q80 240 80 270 L80 300 L-40 300 Z" fill="url(#ulbra-g-gold)"/>
+        <path d="M-20 40 L150 210 Q170 230 170 260 L170 300" fill="none" stroke="#CCA269" stroke-width="2"/>
+        <defs><linearGradient id="ulbra-g-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5CE99"/><stop offset="1" stop-color="#CCA269"/></linearGradient></defs>
+      </svg>
+    </div>
+
+    <div class="ulbra-hero__copy">
+      <p class="ulbra-hero__text">No Ulbra Signature, a graduação híbrida da Ulbra, você vai ao campus duas noites por semana para as aulas práticas e estuda de casa nos outros dias.</p>
+      <div class="ulbra-btns">
+        <a class="ulbra-btn ulbra-btn--gold" href="#inscricao" data-route-next="inscricao/">INSCREVA-SE</a>
+        <a class="ulbra-btn ulbra-btn--ghost" href="https://www.ulbra.br/whatsapp?origem=signature" target="_blank" rel="noopener">FALE COM UM CONSULTOR</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. FAIXA DE CAMPANHA ================= -->
+  <section class="ulbra-faixa" aria-label="Campanha">
+    <div class="ulbra-faixa__band">
+      <div class="ulbra-faixa__track">
+        <p class="ulbra-faixa__item">CURSOS COM ATÉ 50% DE DESCONTO.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3. SMART WEEK ================= -->
+  <section class="ulbra-section ulbra-week" id="smart-week" aria-labelledby="week-title">
+    <div class="container ulbra-wrap">
+      <div class="ulbra-head ulbra-head--center" data-reveal>
+        <h2 class="ulbra-h2" id="week-title">Duas noites no campus. <em>O resto, no seu ritmo.</em></h2>
+        <p class="ulbra-lead">Conheça a Smart Week.</p>
+      </div>
+
+      <div class="ulbra-week__board">
+        <ol class="ulbra-week__track">
+          <li class="ulbra-week__day is-online" data-reveal style="--i:0">
+            <span class="ulbra-week__node" aria-hidden="true"></span>
+            <article class="ulbra-week__card">
+              <h3 class="ulbra-week__title"><span class="ulbra-week__dname">Segunda</span><span class="ulbra-week__sep" aria-hidden="true"> · </span><span class="ulbra-week__mode">Onde quiser</span></h3>
+              <p class="ulbra-week__text">Aulas gravadas para assistir no celular ou no computador, no horário que for melhor para você.</p>
+            </article>
+          </li>
+          <li class="ulbra-week__day is-campus" data-reveal style="--i:1">
+            <span class="ulbra-week__node" aria-hidden="true"></span>
+            <article class="ulbra-week__card">
+              <h3 class="ulbra-week__title"><span class="ulbra-week__dname">Terça</span><span class="ulbra-week__sep" aria-hidden="true"> · </span><span class="ulbra-week__mode">No campus</span></h3>
+              <p class="ulbra-week__text">Aula com o professor e atividades no laboratório.</p>
+            </article>
+          </li>
+          <li class="ulbra-week__day is-live" data-reveal style="--i:2">
+            <span class="ulbra-week__node" aria-hidden="true"></span>
+            <article class="ulbra-week__card">
+              <h3 class="ulbra-week__title"><span class="ulbra-week__dname">Quarta</span><span class="ulbra-week__sep" aria-hidden="true"> · </span><span class="ulbra-week__mode">Ao vivo</span></h3>
+              <p class="ulbra-week__text">Aula online em horário marcado, com professores e especialistas, para discutir o conteúdo e tirar dúvidas.</p>
+            </article>
+          </li>
+          <li class="ulbra-week__day is-campus" data-reveal style="--i:3">
+            <span class="ulbra-week__node" aria-hidden="true"></span>
+            <article class="ulbra-week__card">
+              <h3 class="ulbra-week__title"><span class="ulbra-week__dname">Quinta</span><span class="ulbra-week__sep" aria-hidden="true"> · </span><span class="ulbra-week__mode">No campus</span></h3>
+              <p class="ulbra-week__text">Prática, simulação e projeto em equipe.</p>
+            </article>
+          </li>
+          <li class="ulbra-week__day is-online" data-reveal style="--i:4">
+            <span class="ulbra-week__node" aria-hidden="true"></span>
+            <article class="ulbra-week__card">
+              <h3 class="ulbra-week__title"><span class="ulbra-week__dname">Sexta</span><span class="ulbra-week__sep" aria-hidden="true"> · </span><span class="ulbra-week__mode">Onde quiser</span></h3>
+              <p class="ulbra-week__text">Mais aulas gravadas, que você pode ver na sexta, no sábado ou quando der.</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+
+      <div class="ulbra-btns ulbra-btns--center" data-reveal>
+        <a class="ulbra-btn ulbra-btn--green" href="metodologia/" data-pending>CONHEÇA A METODOLOGIA</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. ESCOLHA A SUA ÁREA ================= -->
+  <section class="ulbra-section ulbra-areas ulbra-grain" id="cursos" aria-labelledby="areas-title">
+    <div class="container ulbra-wrap">
+      <div class="ulbra-head" data-reveal>
+        <h2 class="ulbra-h2 ulbra-h2--light" id="areas-title">Escolha a sua área</h2>
+        <p class="ulbra-lead ulbra-lead--light">São 32 cursos em seis áreas.</p>
+      </div>
+
+      <div class="row ulbra-areas__row">
+        <div class="col-lg-4">
+          <div class="nav flex-column ulbra-areas__tabs" id="areas-tabs" role="tablist" aria-orientation="vertical">
+            <a class="nav-link ulbra-areas__tab active" id="tab-saude" data-toggle="pill" href="#area-saude" role="tab" aria-controls="area-saude" aria-selected="true">
+              <span class="ulbra-areas__tabname">Saúde</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="nav-link ulbra-areas__tab" id="tab-tecnologia" data-toggle="pill" href="#area-tecnologia" role="tab" aria-controls="area-tecnologia" aria-selected="false">
+              <span class="ulbra-areas__tabname">Tecnologia</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="nav-link ulbra-areas__tab" id="tab-engenharias-e-arquitetura" data-toggle="pill" href="#area-engenharias-e-arquitetura" role="tab" aria-controls="area-engenharias-e-arquitetura" aria-selected="false">
+              <span class="ulbra-areas__tabname">Engenharias e Arquitetura</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="nav-link ulbra-areas__tab" id="tab-gestao" data-toggle="pill" href="#area-gestao" role="tab" aria-controls="area-gestao" aria-selected="false">
+              <span class="ulbra-areas__tabname">Gestão</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="nav-link ulbra-areas__tab" id="tab-comunicacao" data-toggle="pill" href="#area-comunicacao" role="tab" aria-controls="area-comunicacao" aria-selected="false">
+              <span class="ulbra-areas__tabname">Comunicação</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="nav-link ulbra-areas__tab" id="tab-educacao" data-toggle="pill" href="#area-educacao" role="tab" aria-controls="area-educacao" aria-selected="false">
+              <span class="ulbra-areas__tabname">Educação</span><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="tab-content ulbra-areas__content">
+            <div class="tab-pane fade show active" id="area-saude" role="tabpanel" aria-labelledby="tab-saude">
+              <div class="ulbra-areas__pane">
+                <h3 class="ulbra-areas__name">Saúde</h3>
+                <ul class="ulbra-areas__list">
+                <li><a href="cursos/saude/biomedicina/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Biomedicina</span></a></li>
+                <li><a href="cursos/saude/fisioterapia/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Fisioterapia</span></a></li>
+                <li><a href="cursos/saude/educacao-fisica-bacharelado/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Educação Física (bacharelado)</span></a></li>
+                <li><a href="cursos/saude/medicina-veterinaria/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Medicina Veterinária</span></a></li>
+                </ul>
+                <a class="ulbra-btn ulbra-btn--gold" href="cursos/saude/" data-pending>VER OS CURSOS</a>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="area-tecnologia" role="tabpanel" aria-labelledby="tab-tecnologia">
+              <div class="ulbra-areas__pane">
+                <h3 class="ulbra-areas__name">Tecnologia</h3>
+                <ul class="ulbra-areas__list">
+                <li><a href="cursos/tecnologia/inteligencia-artificial/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inteligência Artificial</span></a></li>
+                <li><a href="cursos/tecnologia/inteligencia-artificial-e-ciencia-de-dados/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Inteligência Artificial e Ciência de Dados</span></a></li>
+                <li><a href="cursos/tecnologia/analise-e-desenvolvimento-de-sistemas/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Análise e Desenvolvimento de Sistemas</span></a></li>
+                <li><a href="cursos/tecnologia/engenharia-de-software/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Engenharia de Software</span></a></li>
+                <li><a href="cursos/tecnologia/ciencia-da-computacao/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ciência da Computação</span></a></li>
+                <li><a href="cursos/tecnologia/jogos-digitais/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Jogos Digitais</span></a></li>
+                <li><a href="cursos/tecnologia/sistemas-de-informacao/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sistemas de Informação</span></a></li>
+                </ul>
+                <a class="ulbra-btn ulbra-btn--gold" href="cursos/tecnologia/" data-pending>VER OS CURSOS</a>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="area-engenharias-e-arquitetura" role="tabpanel" aria-labelledby="tab-engenharias-e-arquitetura">
+              <div class="ulbra-areas__pane">
+                <h3 class="ulbra-areas__name">Engenharias e Arquitetura</h3>
+                <ul class="ulbra-areas__list">
+                <li><a href="cursos/engenharias-e-arquitetura/engenharia-civil/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Engenharia Civil</span></a></li>
+                <li><a href="cursos/engenharias-e-arquitetura/engenharia-mecanica/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Engenharia Mecânica</span></a></li>
+                <li><a href="cursos/engenharias-e-arquitetura/engenharia-eletrica/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Engenharia Elétrica</span></a></li>
+                <li><a href="cursos/engenharias-e-arquitetura/engenharia-de-producao/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Engenharia de Produção</span></a></li>
+                <li><a href="cursos/engenharias-e-arquitetura/engenharia-quimica/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Engenharia Química</span></a></li>
+                <li><a href="cursos/engenharias-e-arquitetura/engenharia-ambiental-e-sanitaria/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Engenharia Ambiental e Sanitária</span></a></li>
+                <li><a href="cursos/engenharias-e-arquitetura/arquitetura-e-urbanismo/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Arquitetura e Urbanismo</span></a></li>
+                <li><a href="cursos/engenharias-e-arquitetura/agronomia/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Agronomia</span></a></li>
+                </ul>
+                <a class="ulbra-btn ulbra-btn--gold" href="cursos/engenharias-e-arquitetura/" data-pending>VER OS CURSOS</a>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="area-gestao" role="tabpanel" aria-labelledby="tab-gestao">
+              <div class="ulbra-areas__pane">
+                <h3 class="ulbra-areas__name">Gestão</h3>
+                <ul class="ulbra-areas__list">
+                <li><a href="cursos/gestao/administracao/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Administração</span></a></li>
+                <li><a href="cursos/gestao/ciencias-contabeis/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ciências Contábeis</span></a></li>
+                <li><a href="cursos/gestao/marketing/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Marketing</span></a></li>
+                <li><a href="cursos/gestao/economia/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Economia</span></a></li>
+                <li><a href="cursos/gestao/comercio-exterior/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Comércio Exterior</span></a></li>
+                <li><a href="cursos/gestao/relacoes-internacionais/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Relações Internacionais</span></a></li>
+                </ul>
+                <a class="ulbra-btn ulbra-btn--gold" href="cursos/gestao/" data-pending>VER OS CURSOS</a>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="area-comunicacao" role="tabpanel" aria-labelledby="tab-comunicacao">
+              <div class="ulbra-areas__pane">
+                <h3 class="ulbra-areas__name">Comunicação</h3>
+                <ul class="ulbra-areas__list">
+                <li><a href="cursos/comunicacao/jornalismo/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Jornalismo</span></a></li>
+                <li><a href="cursos/comunicacao/publicidade-e-propaganda/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Publicidade e Propaganda</span></a></li>
+                <li><a href="cursos/comunicacao/design/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Design</span></a></li>
+                <li><a href="cursos/comunicacao/design-grafico/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Design Gráfico</span></a></li>
+                <li><a href="cursos/comunicacao/relacoes-publicas/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Relações Públicas</span></a></li>
+                </ul>
+                <a class="ulbra-btn ulbra-btn--gold" href="cursos/comunicacao/" data-pending>VER OS CURSOS</a>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="area-educacao" role="tabpanel" aria-labelledby="tab-educacao">
+              <div class="ulbra-areas__pane">
+                <h3 class="ulbra-areas__name">Educação</h3>
+                <ul class="ulbra-areas__list">
+                <li><a href="cursos/educacao/pedagogia/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Pedagogia</span></a></li>
+                <li><a href="cursos/educacao/educacao-fisica-licenciatura/" data-pending><svg class="ulbra-ico-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Educação Física (licenciatura)</span></a></li>
+                </ul>
+                <a class="ulbra-btn ulbra-btn--gold" href="cursos/educacao/" data-pending>VER OS CURSOS</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5. GOLD CURRICULUM ================= -->
+  <section class="ulbra-section ulbra-gold" id="gold-curriculum" aria-labelledby="gold-title">
+    <div class="container ulbra-wrap">
+      <div class="row">
+        <div class="col-lg-5">
+          <div class="ulbra-gold__intro" data-reveal>
+            <img class="ulbra-gold__cert" src="img/icone-certificado.webp" alt="" width="308" height="277" loading="lazy">
+            <h2 class="ulbra-h2" id="gold-title">Você sai com o diploma e mais um certificado</h2>
+            <p class="ulbra-gold__lead">Além das disciplinas do seu curso, você faz o Gold Curriculum: seis disciplinas para a vida e a carreira, que valem um certificado exclusivo.</p>
+            <div class="ulbra-btns">
+              <a class="ulbra-btn ulbra-btn--green" href="#inscricao" data-route-next="inscricao/">INSCREVA-SE</a>
+              <a class="ulbra-btn ulbra-btn--outline" href="gold-curriculum/" data-pending>CONHEÇA O GOLD CURRICULUM</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <ol class="ulbra-gold__list">
+            <li class="ulbra-gold__item" data-reveal style="--i:0">
+              <h3 class="ulbra-gold__name">Minha IA</h3>
+              <p>Você aprende a usar inteligência artificial no estudo e no trabalho e a montar agentes que fazem tarefas por você.</p>
+            </li>
+            <li class="ulbra-gold__item" data-reveal style="--i:1">
+              <h3 class="ulbra-gold__name">Minhas Habilidades</h3>
+              <p>Você descobre os seus pontos fortes e monta o seu plano de carreira, junto com o currículo e o portfólio.</p>
+            </li>
+            <li class="ulbra-gold__item" data-reveal style="--i:2">
+              <h3 class="ulbra-gold__name">Minhas Redes Sociais</h3>
+              <p>Você planeja e produz conteúdo para se posicionar na sua profissão e entende como as redes podem virar uma fonte de renda.</p>
+            </li>
+            <li class="ulbra-gold__item" data-reveal style="--i:3">
+              <h3 class="ulbra-gold__name">Meu CNPJ</h3>
+              <p>Você segue o passo a passo para abrir uma empresa e tirar o CNPJ, e desenvolve uma ideia de negócio sua durante a disciplina.</p>
+            </li>
+            <li class="ulbra-gold__item" data-reveal style="--i:4">
+              <h3 class="ulbra-gold__name">Minha Economia</h3>
+              <p>Você aprende a organizar o seu dinheiro e a investir, e também a calcular o preço e o fluxo de caixa de um negócio pequeno.</p>
+            </li>
+            <li class="ulbra-gold__item" data-reveal style="--i:5">
+              <h3 class="ulbra-gold__name">Minha Liderança</h3>
+              <p>Você se prepara para liderar uma equipe, sabendo dar feedback e resolver conflitos no dia a dia.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 6. DIFERENCIAIS ================= -->
+  <section class="ulbra-difs" id="diferenciais" aria-labelledby="difs-title">
+    <h2 class="sr-only" id="difs-title">Diferenciais</h2>
+    <div class="ulbra-difs__grid">
+      <article class="ulbra-difs__card ulbra-difs__card--gold ulbra-grain" data-reveal>
+        <img class="ulbra-difs__icon" src="img/icone-idiomas.webp" alt="" width="176" height="147" loading="lazy">
+        <h3 class="ulbra-difs__title">Ulbra Languages</h3>
+        <p class="ulbra-difs__text">Idiomas, certificações e vivências internacionais em mais de 20 países.</p>
+      </article>
+      <article class="ulbra-difs__card ulbra-difs__card--green ulbra-grain" data-reveal style="--i:1">
+        <img class="ulbra-difs__icon" src="img/icone-carreira.webp" alt="" width="176" height="147" loading="lazy">
+        <h3 class="ulbra-difs__title">Estágio e emprego</h3>
+        <p class="ulbra-difs__text">Você faz projetos práticos durante o curso e tem acesso a vagas no mercado.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= 7. PARA QUEM É ================= -->
+  <section class="ulbra-section ulbra-perfis" id="para-quem" aria-labelledby="perfis-title">
+    <div class="container ulbra-wrap">
+      <div class="row align-items-center">
+        <div class="col-lg-6 order-2 order-lg-1">
+          <figure class="ulbra-perfis__photo" data-reveal>
+            <img src="img/perfil-3.webp" alt="Estudante com mochila nas costas" width="700" height="1050" loading="lazy">
+          </figure>
+        </div>
+        <div class="col-lg-6 order-1 order-lg-2">
+          <h2 class="ulbra-h2" id="perfis-title" data-reveal>Para quem é o Signature</h2>
+          <ul class="ulbra-perfis__list">
+            <li class="ulbra-perfis__item" data-reveal style="--i:0"><span class="ulbra-perfis__arrow" aria-hidden="true">→</span><p>Quem trabalha durante o dia e quer se formar sem ir à faculdade todas as noites.</p></li>
+            <li class="ulbra-perfis__item" data-reveal style="--i:1"><span class="ulbra-perfis__arrow" aria-hidden="true">→</span><p>Quem começou uma graduação, parou no meio e quer voltar com uma rotina que dá para manter.</p></li>
+            <li class="ulbra-perfis__item" data-reveal style="--i:2"><span class="ulbra-perfis__arrow" aria-hidden="true">→</span><p>Quem está terminando o ensino médio e quer trabalhar e estudar desde o primeiro semestre.</p></li>
+            <li class="ulbra-perfis__item" data-reveal style="--i:3"><span class="ulbra-perfis__arrow" aria-hidden="true">→</span><p>Quem já estudou online e sente falta de professor, de colegas e de laboratório.</p></li>
+          </ul>
+          <div class="ulbra-btns" data-reveal>
+            <a class="ulbra-btn ulbra-btn--green" href="#inscricao" data-route-next="inscricao/">INSCREVA-SE</a>
+            <a class="ulbra-btn ulbra-btn--outline" href="https://www.ulbra.br/whatsapp?origem=signature" target="_blank" rel="noopener">FALE COM UM CONSULTOR</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 8. CONVERSÃO / INSCRIÇÃO =================
+       Ponto de integração: preencher data-endpoint com a URL do CRM/API de leads da Ulbra.
+       Na Fase 2, a página Inscrição (inscricao/) pode reutilizar este mesmo bloco. -->
+  <section class="ulbra-section ulbra-insc ulbra-grain" id="inscricao" aria-labelledby="insc-title">
+    <div class="ulbra-insc__photo" aria-hidden="true"></div>
+    <div class="container ulbra-wrap">
+      <div class="row align-items-center">
+        <div class="col-lg-5">
+          <div class="ulbra-insc__intro" data-reveal>
+            <h2 class="ulbra-h2 ulbra-h2--light" id="insc-title">Faça a sua inscrição</h2>
+            <p class="ulbra-lead ulbra-lead--light">Preencha os seus dados ou entre em contato com a equipe da Ulbra.</p>
+            <div class="ulbra-btns">
+              <a class="ulbra-btn ulbra-btn--gold d-lg-none" href="#form-inscricao">INSCREVA-SE</a>
+              <a class="ulbra-btn ulbra-btn--ghost" href="https://www.ulbra.br/whatsapp?origem=signature" target="_blank" rel="noopener">FALE COM UM CONSULTOR</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 offset-lg-1">
+          <form class="ulbra-form" id="form-inscricao" action="#" method="post" novalidate data-endpoint="" data-reveal>
+            <div class="form-group">
+              <label for="f-nome">Nome completo</label>
+              <input class="form-control" id="f-nome" name="nome" type="text" autocomplete="name" required>
+              <div class="invalid-feedback">[MENSAGEM DE ERRO]</div>
+            </div>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="f-email">E-mail</label>
+                <input class="form-control" id="f-email" name="email" type="email" autocomplete="email" required>
+                <div class="invalid-feedback">[MENSAGEM DE ERRO]</div>
+              </div>
+              <div class="form-group col-md-6">
+                <label for="f-tel">Telefone</label>
+                <input class="form-control" id="f-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000" required>
+                <div class="invalid-feedback">[MENSAGEM DE ERRO]</div>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="f-unidade">Unidade</label>
+                <select class="custom-select" id="f-unidade" name="unidade" required>
+                  <option value="">Selecione uma unidade</option>
+                    <option value="canoas-rs">Canoas (RS)</option>
+                    <option value="porto-alegre-rs">Porto Alegre (RS)</option>
+                    <option value="cachoeira-do-sul-rs">Cachoeira do Sul (RS)</option>
+                    <option value="carazinho-rs">Carazinho (RS)</option>
+                    <option value="gravatai-rs">Gravataí (RS)</option>
+                    <option value="guaiba-rs">Guaíba (RS)</option>
+                    <option value="santa-maria-rs">Santa Maria (RS)</option>
+                    <option value="sao-jeronimo-rs">São Jerônimo (RS)</option>
+                    <option value="torres-rs">Torres (RS)</option>
+                    <option value="itumbiara-go">Itumbiara (GO)</option>
+                    <option value="manaus-am">Manaus (AM)</option>
+                    <option value="palmas-to">Palmas (TO)</option>
+                    <option value="santarem-pa">Santarém (PA)</option>
+                </select>
+                <div class="invalid-feedback">[MENSAGEM DE ERRO]</div>
+              </div>
+              <div class="form-group col-md-6">
+                <label for="f-ingresso">Forma de Ingresso</label>
+                <select class="custom-select" id="f-ingresso" name="forma_ingresso" required>
+                  <option value="">Forma de Ingresso</option>
+                  <option value="vestibular">Vestibular</option>
+                  <option value="enem">Enem</option>
+                </select>
+                <div class="invalid-feedback">[MENSAGEM DE ERRO]</div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-curso">Curso</label>
+              <select class="custom-select" id="f-curso" name="curso" required>
+                <option value="">Selecione um curso</option>
+                    <optgroup label="Saúde">
+                      <option value="biomedicina">Biomedicina</option>
+                      <option value="fisioterapia">Fisioterapia</option>
+                      <option value="educacao-fisica-bacharelado">Educação Física (bacharelado)</option>
+                      <option value="medicina-veterinaria">Medicina Veterinária</option>
+                    </optgroup>
+                    <optgroup label="Tecnologia">
+                      <option value="inteligencia-artificial">Inteligência Artificial</option>
+                      <option value="inteligencia-artificial-e-ciencia-de-dados">Inteligência Artificial e Ciência de Dados</option>
+                      <option value="analise-e-desenvolvimento-de-sistemas">Análise e Desenvolvimento de Sistemas</option>
+                      <option value="engenharia-de-software">Engenharia de Software</option>
+                      <option value="ciencia-da-computacao">Ciência da Computação</option>
+                      <option value="jogos-digitais">Jogos Digitais</option>
+                      <option value="sistemas-de-informacao">Sistemas de Informação</option>
+                    </optgroup>
+                    <optgroup label="Engenharias e Arquitetura">
+                      <option value="engenharia-civil">Engenharia Civil</option>
+                      <option value="engenharia-mecanica">Engenharia Mecânica</option>
+                      <option value="engenharia-eletrica">Engenharia Elétrica</option>
+                      <option value="engenharia-de-producao">Engenharia de Produção</option>
+                      <option value="engenharia-quimica">Engenharia Química</option>
+                      <option value="engenharia-ambiental-e-sanitaria">Engenharia Ambiental e Sanitária</option>
+                      <option value="arquitetura-e-urbanismo">Arquitetura e Urbanismo</option>
+                      <option value="agronomia">Agronomia</option>
+                    </optgroup>
+                    <optgroup label="Gestão">
+                      <option value="administracao">Administração</option>
+                      <option value="ciencias-contabeis">Ciências Contábeis</option>
+                      <option value="marketing">Marketing</option>
+                      <option value="economia">Economia</option>
+                      <option value="comercio-exterior">Comércio Exterior</option>
+                      <option value="relacoes-internacionais">Relações Internacionais</option>
+                    </optgroup>
+                    <optgroup label="Comunicação">
+                      <option value="jornalismo">Jornalismo</option>
+                      <option value="publicidade-e-propaganda">Publicidade e Propaganda</option>
+                      <option value="design">Design</option>
+                      <option value="design-grafico">Design Gráfico</option>
+                      <option value="relacoes-publicas">Relações Públicas</option>
+                    </optgroup>
+                    <optgroup label="Educação">
+                      <option value="pedagogia">Pedagogia</option>
+                      <option value="educacao-fisica-licenciatura">Educação Física (licenciatura)</option>
+                    </optgroup>
+              </select>
+              <div class="invalid-feedback">[MENSAGEM DE ERRO]</div>
+            </div>
+            <div class="custom-control custom-checkbox ulbra-form__consent">
+              <input type="checkbox" class="custom-control-input" id="f-consent" name="consentimento" required>
+              <label class="custom-control-label" for="f-consent">Ao enviar, autorizo o uso dos dados para receber informações e ligações comerciais da Ulbra</label>
+            </div>
+            <button class="ulbra-btn ulbra-btn--gold ulbra-btn--block" type="submit">INSCREVA-SE</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 9. PERGUNTAS FREQUENTES ================= -->
+  <section class="ulbra-section ulbra-faq" id="perguntas" aria-labelledby="faq-title">
+    <div class="container ulbra-wrap">
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="ulbra-faq__head" data-reveal>
+            <h2 class="ulbra-h2" id="faq-title">Perguntas frequentes</h2>
+            <img class="ulbra-faq__icon" src="img/icone-conversa.webp" alt="" width="176" height="147" loading="lazy">
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="ulbra-faq__list" id="faq-accordion">
+            <div class="ulbra-faq__item">
+              <h3 class="ulbra-faq__q" id="faq-h0">
+                <button class="ulbra-faq__btn" type="button" data-toggle="collapse" data-target="#faq-0" aria-expanded="true" aria-controls="faq-0">
+                  <span>Vou ter aula presencial?</span><span class="ulbra-faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-0" class="collapse show" aria-labelledby="faq-h0" data-parent="#faq-accordion">
+                <p class="ulbra-faq__a">Sim. Toda semana você tem duas noites fixas no campus, com aula, laboratório e prática com o professor. Nos outros dias, estuda com as aulas ao vivo e gravadas.</p>
+              </div>
+            </div>
+            <div class="ulbra-faq__item">
+              <h3 class="ulbra-faq__q" id="faq-h1">
+                <button class="ulbra-faq__btn collapsed" type="button" data-toggle="collapse" data-target="#faq-1" aria-expanded="false" aria-controls="faq-1">
+                  <span>Preciso ir ao campus todas as noites?</span><span class="ulbra-faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-1" class="collapse" aria-labelledby="faq-h1" data-parent="#faq-accordion">
+                <p class="ulbra-faq__a">Não. São só duas noites por semana, na terça e na quinta. Nos outros dias, você estuda de onde estiver.</p>
+              </div>
+            </div>
+            <div class="ulbra-faq__item">
+              <h3 class="ulbra-faq__q" id="faq-h2">
+                <button class="ulbra-faq__btn collapsed" type="button" data-toggle="collapse" data-target="#faq-2" aria-expanded="false" aria-controls="faq-2">
+                  <span>Como são as aulas ao vivo?</span><span class="ulbra-faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-2" class="collapse" aria-labelledby="faq-h2" data-parent="#faq-accordion">
+                <p class="ulbra-faq__a">São encontros online uma noite por semana, em horário marcado, com professores, convidados e especialistas, para debater o conteúdo e tirar dúvidas.</p>
+              </div>
+            </div>
+            <div class="ulbra-faq__item">
+              <h3 class="ulbra-faq__q" id="faq-h3">
+                <button class="ulbra-faq__btn collapsed" type="button" data-toggle="collapse" data-target="#faq-3" aria-expanded="false" aria-controls="faq-3">
+                  <span>Como são as aulas gravadas?</span><span class="ulbra-faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-3" class="collapse" aria-labelledby="faq-h3" data-parent="#faq-accordion">
+                <p class="ulbra-faq__a">Você assiste pelo ambiente virtual da Ulbra, no celular ou no computador, na hora que quiser.</p>
+              </div>
+            </div>
+            <div class="ulbra-faq__item">
+              <h3 class="ulbra-faq__q" id="faq-h4">
+                <button class="ulbra-faq__btn collapsed" type="button" data-toggle="collapse" data-target="#faq-4" aria-expanded="false" aria-controls="faq-4">
+                  <span>Quanto custa a mensalidade?</span><span class="ulbra-faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-4" class="collapse" aria-labelledby="faq-h4" data-parent="#faq-accordion">
+                <p class="ulbra-faq__a">A mensalidade muda conforme o curso e a unidade, e o desconto pode chegar a 50%. Faça a sua inscrição para a equipe da Ulbra passar o valor pelo WhatsApp.</p>
+              </div>
+            </div>
+            <div class="ulbra-faq__item">
+              <h3 class="ulbra-faq__q" id="faq-h5">
+                <button class="ulbra-faq__btn collapsed" type="button" data-toggle="collapse" data-target="#faq-5" aria-expanded="false" aria-controls="faq-5">
+                  <span>Já comecei uma graduação e parei. Posso aproveitar o que cursei?</span><span class="ulbra-faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-5" class="collapse" aria-labelledby="faq-h5" data-parent="#faq-accordion">
+                <p class="ulbra-faq__a">Pode. A equipe da Ulbra analisa as disciplinas que você já fez para aproveitar o que for possível.</p>
+              </div>
+            </div>
+            <div class="ulbra-faq__item">
+              <h3 class="ulbra-faq__q" id="faq-h6">
+                <button class="ulbra-faq__btn collapsed" type="button" data-toggle="collapse" data-target="#faq-6" aria-expanded="false" aria-controls="faq-6">
+                  <span>O que é o Gold Curriculum?</span><span class="ulbra-faq__sign" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div id="faq-6" class="collapse" aria-labelledby="faq-h6" data-parent="#faq-accordion">
+                <p class="ulbra-faq__a">São seis disciplinas que você faz junto com o seu curso, sobre inteligência artificial, carreira, redes sociais, empreendedorismo, finanças e liderança. Ao final, você recebe um certificado do Gold Curriculum além do diploma.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= RODAPÉ ================= -->
+<footer class="ulbra-footer ulbra-grain">
+  <div class="container ulbra-wrap">
+    <div class="row">
+      <div class="col-lg-4 mb-5 mb-lg-0">
+        <img class="ulbra-footer__logo" src="img/logo-signature.png" alt="Ulbra Signature" width="719" height="286" loading="lazy">
+        <div class="ulbra-btns"><a class="ulbra-btn ulbra-btn--gold" href="#inscricao" data-route-next="inscricao/">INSCREVA-SE</a></div>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <p class="ulbra-footer__h">Cursos</p>
+        <ul class="ulbra-footer__list">
+            <li><a href="cursos/saude/" data-pending data-fallback="#area-saude">Saúde</a></li>
+            <li><a href="cursos/tecnologia/" data-pending data-fallback="#area-tecnologia">Tecnologia</a></li>
+            <li><a href="cursos/engenharias-e-arquitetura/" data-pending data-fallback="#area-engenharias-e-arquitetura">Engenharias e Arquitetura</a></li>
+            <li><a href="cursos/gestao/" data-pending data-fallback="#area-gestao">Gestão</a></li>
+            <li><a href="cursos/comunicacao/" data-pending data-fallback="#area-comunicacao">Comunicação</a></li>
+            <li><a href="cursos/educacao/" data-pending data-fallback="#area-educacao">Educação</a></li>
+        </ul>
+        <ul class="ulbra-footer__list mt-4">
+          <li><a href="metodologia/" data-pending data-fallback="#smart-week">Metodologia</a></li>
+          <li><a href="gold-curriculum/" data-pending data-fallback="#gold-curriculum">Gold Curriculum</a></li>
+          <li><a href="#perguntas">Perguntas frequentes</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-8 col-lg-5">
+        <p class="ulbra-footer__h">Unidades</p>
+        <ul class="ulbra-footer__list ulbra-footer__list--cols">
+            <li><a href="unidades/canoas/" data-pending data-unidade="Canoas (RS)">Canoas (RS)</a></li>
+            <li><a href="unidades/porto-alegre/" data-pending data-unidade="Porto Alegre (RS)">Porto Alegre (RS)</a></li>
+            <li><a href="unidades/cachoeira-do-sul/" data-pending data-unidade="Cachoeira do Sul (RS)">Cachoeira do Sul (RS)</a></li>
+            <li><a href="unidades/carazinho/" data-pending data-unidade="Carazinho (RS)">Carazinho (RS)</a></li>
+            <li><a href="unidades/gravatai/" data-pending data-unidade="Gravataí (RS)">Gravataí (RS)</a></li>
+            <li><a href="unidades/guaiba/" data-pending data-unidade="Guaíba (RS)">Guaíba (RS)</a></li>
+            <li><a href="unidades/santa-maria/" data-pending data-unidade="Santa Maria (RS)">Santa Maria (RS)</a></li>
+            <li><a href="unidades/sao-jeronimo/" data-pending data-unidade="São Jerônimo (RS)">São Jerônimo (RS)</a></li>
+            <li><a href="unidades/torres/" data-pending data-unidade="Torres (RS)">Torres (RS)</a></li>
+            <li><a href="unidades/itumbiara/" data-pending data-unidade="Itumbiara (GO)">Itumbiara (GO)</a></li>
+            <li><a href="unidades/manaus/" data-pending data-unidade="Manaus (AM)">Manaus (AM)</a></li>
+            <li><a href="unidades/palmas/" data-pending data-unidade="Palmas (TO)">Palmas (TO)</a></li>
+            <li><a href="unidades/santarem/" data-pending data-unidade="Santarém (PA)">Santarém (PA)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ulbra-footer__bottom">
+      <p>© Ulbra Signature</p>
+      <a href="https://ulbra.br/politica-de-privacidade" target="_blank" rel="noopener">Política de Privacidade</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Aviso de destino pendente (Fase 2) — remover quando todas as páginas existirem -->
+<div class="ulbra-toast" id="ulbra-toast" role="status" aria-live="polite" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.3.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

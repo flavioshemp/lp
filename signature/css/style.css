@@ -1,0 +1,470 @@
+/* =========================================================
+   ULBRA SIGNATURE — HOME (Fase 1)
+   Base: Bootstrap 4.3.1 · Identidade Ulbra 2026
+   Todas as classes próprias usam o prefixo .ulbra-
+   ========================================================= */
+
+:root {
+  --ulbra-verde-escuro: #0D3634;
+  --ulbra-verde: #045A52;
+  --ulbra-verde-claro: #91BAA3;
+  --ulbra-areia: #F5CE99;
+  --ulbra-dourado: #CCA269;
+  --ulbra-marrom: #66563D;
+  --ulbra-branco: #FFFFFF;
+  --ulbra-creme: #FBF3E7;              /* areia a ~25% sobre branco */
+  --ulbra-font-destaque: 'Playfair Display', Georgia, serif;
+  --ulbra-font-base: 'Inter', Arial, sans-serif;
+  --ulbra-grad-ouro: linear-gradient(135deg, #F5CE99 0%, #CCA269 100%);
+  --ulbra-grad-verde: linear-gradient(140deg, #045A52 0%, #0D3634 70%);
+  --ulbra-ease: cubic-bezier(.22, .61, .36, 1);
+  --ulbra-hdr: 76px;
+}
+
+/* ---------- Base (escopada) ---------- */
+.ulbra-signature { font-family: var(--ulbra-font-base); color: var(--ulbra-verde-escuro); font-size: 1rem; line-height: 1.6; overflow-x: hidden; background: #fff; }
+.ulbra-signature img { max-width: 100%; }
+.ulbra-signature a { color: inherit; }
+.ulbra-signature :focus-visible { outline: 3px solid var(--ulbra-dourado); outline-offset: 3px; }
+.ulbra-wrap { max-width: 1240px; padding-left: 24px; padding-right: 24px; }
+@media (min-width: 992px) { .ulbra-wrap { padding-left: 40px; padding-right: 40px; } }
+.ulbra-header .ulbra-wrap { max-width: 1440px; }
+
+.ulbra-skip { position: absolute; left: 16px; top: -60px; z-index: 2000; background: var(--ulbra-areia); color: var(--ulbra-verde-escuro) !important; padding: 10px 16px; border-radius: 8px; font-weight: 600; transition: top .2s; }
+.ulbra-skip:focus { top: 12px; }
+
+.ulbra-grain { position: relative; isolation: isolate; }
+.ulbra-grain::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .14; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- Tipografia ---------- */
+.ulbra-h2 { font-family: var(--ulbra-font-destaque); font-weight: 600; font-size: clamp(2rem, 4.4vw, 3.4rem); line-height: 1.1; letter-spacing: -.01em; color: var(--ulbra-verde-escuro); margin: 0 0 .5em; }
+.ulbra-h2 em { font-style: italic; color: var(--ulbra-verde); }
+.ulbra-h2--light { color: #fff; }
+.ulbra-h2--light em { color: var(--ulbra-areia); }
+.ulbra-lead { font-size: 1.125rem; color: var(--ulbra-marrom); margin: 0; }
+.ulbra-lead--light { color: var(--ulbra-areia); }
+.ulbra-head { margin-bottom: 48px; max-width: 760px; }
+.ulbra-head--center { text-align: center; margin-left: auto; margin-right: auto; }
+.ulbra-head .ulbra-h2::after { content: ""; display: block; width: 56px; height: 2px; background: var(--ulbra-grad-ouro); margin-top: 24px; }
+.ulbra-head--center .ulbra-h2::after { margin-left: auto; margin-right: auto; }
+.ulbra-head .ulbra-h2 { margin-bottom: 20px; }
+
+.ulbra-section { padding: 88px 0; position: relative; }
+@media (min-width: 992px) { .ulbra-section { padding: 128px 0; } }
+
+/* ---------- Botões ---------- */
+.ulbra-btns { display: flex; flex-wrap: wrap; margin: -6px; }
+.ulbra-btns > * { margin: 6px; }
+.ulbra-btns--center { justify-content: center; margin-top: 48px; }
+.ulbra-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 14px 30px;
+  border-radius: 999px; font-family: var(--ulbra-font-base); font-weight: 700; font-size: .875rem; letter-spacing: .06em;
+  text-decoration: none !important; border: 1.5px solid transparent; cursor: pointer; text-align: center; line-height: 1.2;
+  transition: transform .25s var(--ulbra-ease), box-shadow .25s var(--ulbra-ease), background-color .25s, color .25s, border-color .25s;
+}
+.ulbra-btn:hover { transform: translateY(-2px); }
+.ulbra-btn:active { transform: translateY(0); }
+.ulbra-btn--gold { background: var(--ulbra-grad-ouro); color: var(--ulbra-verde-escuro) !important; box-shadow: 0 8px 24px -10px rgba(204,162,105,.8); }
+.ulbra-btn--gold:hover { box-shadow: 0 14px 30px -10px rgba(204,162,105,.95); }
+.ulbra-btn--ghost { border-color: rgba(245,206,153,.65); color: var(--ulbra-areia) !important; background: rgba(13,54,52,.25); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.ulbra-btn--ghost:hover { background: var(--ulbra-areia); color: var(--ulbra-verde-escuro) !important; border-color: var(--ulbra-areia); }
+.ulbra-btn--green { background: var(--ulbra-verde); color: #fff !important; box-shadow: 0 10px 26px -12px rgba(4,90,82,.8); }
+.ulbra-btn--green:hover { background: var(--ulbra-verde-escuro); }
+.ulbra-btn--outline { border-color: var(--ulbra-verde); color: var(--ulbra-verde) !important; background: transparent; }
+.ulbra-btn--outline:hover { background: var(--ulbra-verde); color: #fff !important; }
+.ulbra-btn--block { width: 100%; margin-top: 8px; }
+
+.ulbra-ico-arrow { width: 18px; height: 18px; flex: none; }
+.ulbra-ico-chev { width: 14px; height: 14px; margin-left: 4px; transition: transform .25s; }
+
+/* =========================================================
+   CABEÇALHO E MENUS
+   ========================================================= */
+.ulbra-header { position: fixed; top: 0; left: 0; right: 0; z-index: 1030; transition: background-color .35s, box-shadow .35s, backdrop-filter .35s; }
+.ulbra-header::before { content: ""; position: absolute; inset: 0 0 -40px 0; background: linear-gradient(180deg, rgba(13,54,52,.55), rgba(13,54,52,0)); pointer-events: none; transition: opacity .35s; }
+.ulbra-header.is-solid { background: rgba(13,54,52,.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 10px 30px -20px rgba(0,0,0,.6); }
+.ulbra-header.is-solid::before { opacity: 0; }
+.ulbra-nav { min-height: var(--ulbra-hdr); padding-top: 10px; padding-bottom: 10px; }
+.ulbra-brand { padding: 0; margin-right: 24px; position: relative; z-index: 2; }
+.ulbra-brand img { height: 52px; width: auto; display: block; transition: height .4s var(--ulbra-ease); filter: drop-shadow(0 4px 18px rgba(0,0,0,.35)); }
+@media (min-width: 992px) { .ulbra-brand img { height: 60px; } }
+@media (min-width: 1200px) { .ulbra-brand img { height: 78px; } }
+.ulbra-header.is-solid .ulbra-brand img { height: 42px; filter: none; }
+
+.ulbra-burger { width: 46px; height: 46px; border: 1px solid rgba(245,206,153,.5); border-radius: 50%; padding: 0; position: relative; z-index: 2; }
+.ulbra-burger span { position: absolute; left: 13px; right: 13px; height: 2px; background: var(--ulbra-areia); border-radius: 2px; transition: transform .3s var(--ulbra-ease), opacity .2s; }
+.ulbra-burger span:nth-child(1) { top: 16px; } .ulbra-burger span:nth-child(2) { top: 22px; } .ulbra-burger span:nth-child(3) { top: 28px; }
+.ulbra-burger:not(.collapsed) span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.ulbra-burger:not(.collapsed) span:nth-child(2) { opacity: 0; }
+.ulbra-burger:not(.collapsed) span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+.ulbra-menu__list .nav-link { color: #fff !important; font-weight: 500; font-size: .95rem; padding: 10px 16px !important; display: inline-flex; align-items: center; position: relative; }
+.ulbra-menu__list .nav-link::after { border: 0; margin: 0; }
+.ulbra-menu__list .nav-link:focus { outline: none; }
+.ulbra-menu__list .nav-link:focus-visible { outline: 2px solid var(--ulbra-dourado); outline-offset: 2px; border-radius: 8px; } /* remove caret padrão do BS4 */
+.ulbra-menu__list > .nav-item > .nav-link::before { content: ""; position: absolute; left: 16px; right: 16px; bottom: 4px; height: 1.5px; background: var(--ulbra-areia); transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ulbra-ease); }
+.ulbra-menu__list > .nav-item > .nav-link:hover::before,
+.ulbra-menu__list > .nav-item > .nav-link:focus-visible::before,
+.ulbra-dd.show > .nav-link::before { transform: scaleX(1); }
+.ulbra-menu__list .nav-link:hover, .ulbra-dd.show > .nav-link { color: var(--ulbra-areia) !important; }
+.ulbra-dd.show .ulbra-ico-chev { transform: rotate(180deg); }
+
+.ulbra-signature .dropdown-menu { border: 1px solid rgba(204,162,105,.35); border-radius: 18px; padding: 12px; background: rgba(13,54,52,.97); box-shadow: 0 30px 60px -20px rgba(0,0,0,.55); }
+.ulbra-signature .dropdown-item { color: #fff; border-radius: 10px; padding: 10px 14px; font-size: .95rem; white-space: normal; transition: background-color .2s, color .2s, padding .25s; }
+.ulbra-signature .dropdown-item:hover, .ulbra-signature .dropdown-item:focus { background: rgba(245,206,153,.1); color: var(--ulbra-areia); }
+.ulbra-mega { list-style: none; min-width: 340px; }
+.ulbra-mega__item { display: flex !important; align-items: center; }
+.ulbra-mega__num { font-family: var(--ulbra-font-destaque); font-style: italic; color: var(--ulbra-dourado); font-size: .9rem; width: 34px; flex: none; }
+.ulbra-mega__name { flex: 1; }
+.ulbra-mega__item .ulbra-ico-arrow { opacity: 0; transform: translateX(-6px); transition: .25s var(--ulbra-ease); color: var(--ulbra-areia); }
+.ulbra-mega__item:hover .ulbra-ico-arrow, .ulbra-mega__item:focus .ulbra-ico-arrow { opacity: 1; transform: none; }
+.ulbra-units { list-style: none; }
+.ulbra-units__item small { color: var(--ulbra-dourado); font-weight: 600; letter-spacing: .05em; margin-left: 4px; }
+
+@media (min-width: 992px) {
+  .ulbra-menu { justify-content: flex-end; }
+  .ulbra-menu__list { margin-right: 20px; }
+  .ulbra-menu__cta .ulbra-btn { min-height: 44px; padding: 10px 22px; }
+  .ulbra-signature .dropdown-menu { margin-top: 14px; }
+  .ulbra-signature .dropdown-menu.show { animation: ulbraDrop .28s var(--ulbra-ease); }
+  .ulbra-dd .dropdown-menu::before { content: ""; position: absolute; top: -16px; left: 0; right: 0; height: 16px; } /* ponte de hover */
+  .ulbra-units { width: 520px; display: none; }
+  .ulbra-units.show { display: grid; grid-template-columns: repeat(3, 1fr); }
+}
+@keyframes ulbraDrop { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 991.98px) {
+  .ulbra-menu { position: fixed; top: 0; left: 0; right: 0; height: 100vh !important; overflow-y: auto; background: var(--ulbra-verde-escuro); padding: calc(var(--ulbra-hdr) + 16px) 24px 40px; z-index: 1; }
+  .ulbra-menu.collapsing { transition: opacity .3s; height: 100vh !important; opacity: 0; }
+  .ulbra-menu.show { opacity: 1; }
+  .ulbra-menu__list .nav-item { border-bottom: 1px solid rgba(245,206,153,.15); }
+  .ulbra-menu__list .nav-link { font-family: var(--ulbra-font-destaque); font-size: 1.6rem; padding: 16px 0 !important; width: 100%; justify-content: space-between; }
+  .ulbra-menu__list > .nav-item > .nav-link::before { display: none; }
+  .ulbra-ico-chev { width: 20px; height: 20px; }
+  .ulbra-signature .dropdown-menu { position: static !important; transform: none !important; float: none; background: transparent; border: 0; box-shadow: none; padding: 0 0 16px; margin: 0; }
+  .ulbra-units.show { display: grid; grid-template-columns: 1fr 1fr; }
+  .ulbra-menu__cta { margin-top: 32px; }
+  .ulbra-menu__cta .ulbra-btn { width: 100%; }
+  body.ulbra-menu-open { overflow: hidden; }
+}
+
+/* =========================================================
+   1. HERO — profundidade em camadas
+   Variáveis de composição por breakpoint (em vw, para manter
+   o registro exato entre foto, título e recorte)
+   ========================================================= */
+.ulbra-hero {
+  --stage-h: 135vw; --pos-x: 62%;
+  --l1-size: 7.6vw; --l1-top: 23.7vw;
+  --l2-size: 20vw;  --l2-top: 29.3vw;
+  position: relative; background: var(--ulbra-verde-escuro); color: #fff;
+}
+@media (min-width: 768px) {
+  .ulbra-hero { --stage-h: 80vw; --pos-x: 60%; --l1-size: 4.6vw; --l1-top: 13.2vw; --l2-size: 16vw; --l2-top: 16.3vw; }
+}
+@media (min-width: 992px) {
+  .ulbra-hero { --stage-h: 56.27vw; --pos-x: 50%; --l1-size: 3.4vw; --l1-top: 7.9vw; --l2-size: 15vw; --l2-top: 10.2vw; }
+}
+
+.ulbra-hero__stage { position: relative; height: var(--stage-h); overflow: hidden; background: #24261a; }
+.ulbra-hero__layer, .ulbra-hero__layer img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.ulbra-hero__layer img { object-fit: cover; object-position: var(--pos-x) 50%; display: block; }
+.ulbra-hero__bg { z-index: 1; transform: scale(1.0); }
+.ulbra-hero__shade {
+  position: absolute; inset: 0; z-index: 2;
+  background:
+    linear-gradient(180deg, rgba(13,54,52,.55) 0%, rgba(13,54,52,.1) 34%, rgba(13,54,52,0) 50%),
+    radial-gradient(ellipse 60% 70% at 50% 18%, rgba(18,22,12,.35), transparent 70%);
+}
+.ulbra-hero__title {
+  position: absolute; left: 0; right: 0; top: 0; z-index: 3; margin: 0; text-align: center; pointer-events: none;
+  font-family: var(--ulbra-font-base); font-weight: 800; letter-spacing: -.02em; line-height: 1;
+  transform: translate3d(var(--mx, 0px), var(--py, 0px), 0); will-change: transform;
+}
+.ulbra-hero__l1, .ulbra-hero__l2 { position: absolute; left: 0; right: 0; display: block; white-space: nowrap; }
+.ulbra-hero__l1 { top: var(--l1-top); font-size: var(--l1-size); font-weight: 600; letter-spacing: .01em; color: #fff; text-shadow: 0 2px 20px rgba(0,0,0,.25); }
+.ulbra-hero__l2 {
+  top: var(--l2-top); font-size: var(--l2-size);
+  background: linear-gradient(180deg, #F8DDB5 0%, #F5CE99 35%, #CCA269 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: var(--ulbra-areia);
+  filter: drop-shadow(0 10px 30px rgba(0,0,0,.25));
+}
+.ulbra-hero__model { z-index: 4; }
+.ulbra-hero__fade { position: absolute; left: 0; right: 0; bottom: 0; height: 34%; z-index: 5; background: linear-gradient(180deg, rgba(13,54,52,0) 0%, rgba(13,54,52,.75) 65%, #0D3634 100%); }
+.ulbra-hero__deco { position: absolute; left: 0; bottom: 40px; width: clamp(110px, 16vw, 250px); height: auto; z-index: 6; }
+@media (max-width: 1199.98px) { .ulbra-hero__deco { display: none; } }
+
+/* Entrada: o título sobe por trás da modelo */
+.ulbra-js .ulbra-hero__l1, .ulbra-js .ulbra-hero__l2 { opacity: 0; transform: translateY(4vw); transition: opacity 1s var(--ulbra-ease), transform 1.2s var(--ulbra-ease); }
+.ulbra-js .ulbra-hero__l2 { transition-delay: .15s; }
+.ulbra-js.is-loaded .ulbra-hero__l1, .ulbra-js.is-loaded .ulbra-hero__l2 { opacity: 1; transform: none; }
+.ulbra-js .ulbra-hero__copy > * { opacity: 0; transform: translateY(20px); transition: opacity .8s var(--ulbra-ease) .55s, transform .8s var(--ulbra-ease) .55s; }
+.ulbra-js .ulbra-hero__copy > .ulbra-btns { transition-delay: .7s; }
+.ulbra-js.is-loaded .ulbra-hero__copy > * { opacity: 1; transform: none; }
+
+.ulbra-hero__copy { position: relative; z-index: 7; padding: 0 24px 72px; margin-top: -14vw; max-width: 640px; }
+.ulbra-hero__text { font-size: 1.125rem; line-height: 1.6; color: #fff; margin-bottom: 28px; }
+@media (min-width: 768px) { .ulbra-hero__copy { padding: 0 40px 88px; margin-top: -10vw; } .ulbra-hero__text { font-size: 1.25rem; } }
+@media (min-width: 992px) and (max-width: 1199.98px) { .ulbra-hero__copy { margin-top: -6vw; margin-left: auto; margin-right: 6vw; max-width: 520px; } }
+@media (min-width: 1200px) {
+  .ulbra-hero__copy { position: absolute; right: 4.5vw; bottom: 7.5vw; width: 31vw; max-width: 500px; padding: 0; margin: 0; }
+  .ulbra-hero__copy::before { content: ""; position: absolute; left: -32px; top: 4px; bottom: 70px; width: 2px; background: var(--ulbra-grad-ouro); }
+  .ulbra-hero__shade {
+    background:
+      linear-gradient(180deg, rgba(13,54,52,.55) 0%, rgba(13,54,52,.1) 30%, rgba(13,54,52,0) 46%),
+      radial-gradient(ellipse 42% 55% at 90% 85%, rgba(13,54,52,.85), rgba(13,54,52,0) 75%);
+  }
+  .ulbra-hero__fade { height: 22%; }
+  .ulbra-hero__text { font-size: clamp(1.125rem, 1.35vw, 1.4rem); }
+}
+
+/* =========================================================
+   2. FAIXA DE CAMPANHA
+   ========================================================= */
+.ulbra-faixa { position: relative; z-index: 8; margin-top: -40px; padding: 40px 0 36px; overflow: hidden; background: linear-gradient(180deg, var(--ulbra-verde-escuro) 50%, var(--ulbra-creme) 50%); }
+.ulbra-faixa__band { transform: rotate(-2deg); margin: 0 -40px; background: linear-gradient(90deg, #CCA269 0%, #F5CE99 30%, #F8DDB5 50%, #F5CE99 70%, #CCA269 100%); box-shadow: 0 20px 40px -18px rgba(13,54,52,.55); border-top: 1px solid rgba(255,255,255,.5); border-bottom: 1px solid rgba(102,86,61,.25); overflow: hidden; }
+.ulbra-faixa__track { display: flex; width: max-content; animation: ulbraTicker 38s linear infinite; }
+.ulbra-faixa__item { margin: 0; padding: 18px 0; font-weight: 800; font-size: clamp(1.05rem, 2vw, 1.6rem); letter-spacing: .04em; color: var(--ulbra-verde-escuro); white-space: nowrap; display: flex; align-items: center; }
+.ulbra-faixa__item::after { content: "✦"; color: var(--ulbra-verde); font-size: .7em; margin: 0 2.2rem; }
+@keyframes ulbraTicker { to { transform: translateX(-50%); } }
+.ulbra-faixa__band:hover .ulbra-faixa__track { animation-play-state: paused; }
+
+/* =========================================================
+   3. SMART WEEK
+   ========================================================= */
+.ulbra-week { background: var(--ulbra-creme); padding-top: 72px; overflow: hidden; }
+.ulbra-week::before { content: ""; position: absolute; right: -10%; top: 10%; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(204,162,105,.18), transparent 65%); pointer-events: none; }
+.ulbra-week__track { list-style: none; margin: 0; padding: 0; position: relative; }
+@media (min-width: 1200px) { .ulbra-week .ulbra-wrap { max-width: 1380px; } }
+.ulbra-week__card { background: #fff; border-radius: 22px; padding: 26px 24px 28px; border: 1px solid rgba(204,162,105,.3); height: 100%; position: relative; transition: transform .35s var(--ulbra-ease), box-shadow .35s var(--ulbra-ease); }
+.ulbra-week__card:hover { transform: translateY(-6px); box-shadow: 0 26px 40px -24px rgba(13,54,52,.35); }
+.ulbra-week__title { margin: 0 0 14px; line-height: 1.1; font-family: var(--ulbra-font-base); }
+.ulbra-week__dname { display: block; font-family: var(--ulbra-font-base); font-size: 1.75rem; font-weight: 800; letter-spacing: -.02em; color: var(--ulbra-verde-escuro); margin-bottom: 12px; }
+.ulbra-week__sep { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.ulbra-week__mode { display: inline-block; font-family: var(--ulbra-font-base); font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ulbra-verde); background: rgba(145,186,163,.22); border-radius: 999px; padding: 6px 12px; }
+.ulbra-week__day.is-live .ulbra-week__mode { background: var(--ulbra-verde); color: #fff; }
+.ulbra-week__text { margin: 0; font-size: 1rem; color: #3a4a47; }
+.ulbra-week__node { position: absolute; border-radius: 50%; background: #fff; border: 2px solid var(--ulbra-verde-claro); z-index: 2; }
+
+.ulbra-week__day.is-campus .ulbra-week__card { background: var(--ulbra-grad-verde); border-color: transparent; color: #fff; box-shadow: 0 30px 50px -28px rgba(13,54,52,.8); }
+.ulbra-week__day.is-campus .ulbra-week__card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; background: var(--ulbra-grad-ouro); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+.ulbra-week__day.is-campus .ulbra-week__dname { color: var(--ulbra-areia); }
+.ulbra-week__day.is-campus .ulbra-week__mode { color: var(--ulbra-verde-escuro); background: var(--ulbra-grad-ouro); }
+.ulbra-week__day.is-campus .ulbra-week__text { color: rgba(255,255,255,.88); }
+.ulbra-week__day.is-campus .ulbra-week__node { background: var(--ulbra-dourado); border-color: var(--ulbra-areia); box-shadow: 0 0 0 6px rgba(204,162,105,.25); }
+.ulbra-week__day.is-live .ulbra-week__node { background: var(--ulbra-verde); border-color: var(--ulbra-verde); animation: ulbraPulse 2.2s ease-out infinite; }
+.ulbra-week__day.is-live .ulbra-week__card { border-color: var(--ulbra-verde-claro); }
+@keyframes ulbraPulse { 0% { box-shadow: 0 0 0 0 rgba(4,90,82,.45); } 100% { box-shadow: 0 0 0 14px rgba(4,90,82,0); } }
+
+/* Mobile: linha do tempo vertical */
+@media (max-width: 991.98px) {
+  .ulbra-week__track { padding-left: 34px; }
+  .ulbra-week__track::before { content: ""; position: absolute; left: 9px; top: 12px; bottom: 12px; width: 2px; background: linear-gradient(180deg, var(--ulbra-verde-claro), var(--ulbra-dourado), var(--ulbra-verde-claro)); }
+  .ulbra-week__day { position: relative; margin-bottom: 16px; }
+  .ulbra-week__node { left: -34px; top: 28px; width: 20px; height: 20px; }
+  .ulbra-week__card { padding: 22px 22px 24px; }
+  .ulbra-week__title { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+  .ulbra-week__dname { margin: 0 12px 0 0; font-size: 1.5rem; }
+}
+/* Desktop: semana em linha, noites de campus elevadas */
+@media (min-width: 992px) {
+  .ulbra-week__board { padding-top: 24px; }
+  .ulbra-week__track { display: flex; align-items: stretch; margin: 0 -10px; padding-top: 48px; }
+  .ulbra-week__track::before { content: ""; position: absolute; left: 10%; right: 10%; top: 9px; height: 2px; background: repeating-linear-gradient(90deg, var(--ulbra-verde-claro) 0 8px, transparent 8px 14px); }
+  .ulbra-week__day { flex: 1 1 0; padding: 0 10px; position: relative; }
+  .ulbra-week__node { left: 50%; top: -48px; width: 20px; height: 20px; margin-left: -10px; }
+  .ulbra-week__day::before { content: ""; position: absolute; left: 50%; top: -28px; height: 28px; width: 1px; background: rgba(145,186,163,.6); }
+  .ulbra-week__day.is-campus { flex-grow: 1.18; }
+  .ulbra-week__day.is-campus .ulbra-week__card { transform: translateY(-22px); padding-top: 34px; padding-bottom: 40px; }
+  .ulbra-week__day.is-campus .ulbra-week__card:hover { transform: translateY(-30px); }
+  .ulbra-week__day.is-campus::before { height: 6px; }
+}
+
+/* =========================================================
+   4. ESCOLHA A SUA ÁREA
+   ========================================================= */
+.ulbra-areas { background: radial-gradient(ellipse 70% 60% at 12% 0%, rgba(145,186,163,.22) 0%, rgba(145,186,163,0) 60%), radial-gradient(ellipse 60% 70% at 100% 100%, rgba(204,162,105,.16) 0%, rgba(204,162,105,0) 60%), linear-gradient(150deg, #06695F 0%, #045A52 30%, #0B4441 65%, #0D3634 100%); color: #fff; overflow: hidden; }
+.ulbra-areas::before { content: ""; position: absolute; left: -200px; bottom: -200px; width: 600px; height: 600px; border-radius: 50%; border: 1px solid rgba(204,162,105,.18); box-shadow: 0 0 0 80px rgba(204,162,105,.03); pointer-events: none; }
+.ulbra-areas__tabs { position: relative; }
+.ulbra-areas__tab { display: flex !important; align-items: center; gap: 0; color: rgba(255,255,255,.75) !important; padding: 18px 8px 18px 0 !important; border-bottom: 1px solid rgba(245,206,153,.16); border-radius: 0 !important; background: none !important; font-size: 1.125rem; font-weight: 500; transition: color .25s, padding .3s var(--ulbra-ease); }
+.ulbra-areas__tabnum { font-family: var(--ulbra-font-destaque); font-style: italic; font-size: .95rem; color: var(--ulbra-dourado); width: 44px; flex: none; }
+.ulbra-areas__tabname { flex: 1; }
+.ulbra-areas__tab .ulbra-ico-arrow { opacity: 0; transform: translateX(-10px); transition: .3s var(--ulbra-ease); color: var(--ulbra-areia); }
+.ulbra-areas__tab:hover { color: #fff !important; padding-left: 6px !important; }
+.ulbra-areas__tab.active { color: var(--ulbra-areia) !important; font-weight: 600; padding-left: 10px !important; }
+.ulbra-areas__tab.active .ulbra-ico-arrow, .ulbra-areas__tab:hover .ulbra-ico-arrow { opacity: 1; transform: none; }
+.ulbra-areas__tab.active::before { content: ""; position: absolute; left: -16px; width: 3px; height: 28px; border-radius: 3px; background: var(--ulbra-grad-ouro); }
+.ulbra-areas__tab { position: relative; }
+
+.ulbra-areas__pane { position: relative; background: rgba(255,255,255,.06); border: 1px solid rgba(204,162,105,.35); border-radius: 28px; padding: 40px 28px 36px; overflow: hidden; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); min-height: 100%; }
+.ulbra-areas__bignum { position: absolute; right: 20px; top: -30px; font-family: var(--ulbra-font-destaque); font-style: italic; font-weight: 600; font-size: 11rem; line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(245,206,153,.28); pointer-events: none; }
+.ulbra-areas__name { font-family: var(--ulbra-font-destaque); font-weight: 600; font-size: clamp(1.9rem, 3.4vw, 2.75rem); color: var(--ulbra-areia); margin: 0 0 28px; position: relative; max-width: 80%; }
+.ulbra-areas__list { list-style: none; margin: 0 0 32px; padding: 0; columns: 1; column-gap: 32px; }
+@media (min-width: 768px) { .ulbra-areas__list { columns: 2; } .ulbra-areas__pane { padding: 48px 44px 44px; } }
+.ulbra-areas__list li { break-inside: avoid; border-bottom: 1px solid rgba(255,255,255,.1); }
+.ulbra-areas__list a { display: flex; align-items: flex-start; padding: 13px 0; color: #fff; text-decoration: none; font-weight: 500; transition: color .2s, transform .25s var(--ulbra-ease); }
+.ulbra-areas__list a .ulbra-ico-arrow { color: var(--ulbra-dourado); margin: 3px 12px 0 0; }
+.ulbra-areas__list a:hover { color: var(--ulbra-areia); transform: translateX(4px); }
+.ulbra-areas__content .tab-pane.fade { transition: opacity .35s ease; }
+
+@media (max-width: 991.98px) {
+  .ulbra-areas__tabs { flex-direction: row !important; flex-wrap: nowrap; overflow-x: auto; margin: 0 -24px 24px; padding: 0 24px 6px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .ulbra-areas__tabs::-webkit-scrollbar { display: none; }
+  .ulbra-areas__tab { flex: none; scroll-snap-align: start; border: 1px solid rgba(245,206,153,.3); border-radius: 999px !important; padding: 10px 18px !important; margin-right: 8px; font-size: 1rem; white-space: nowrap; }
+  .ulbra-areas__tab:hover { padding-left: 18px !important; }
+  .ulbra-areas__tab.active { background: var(--ulbra-grad-ouro) !important; color: var(--ulbra-verde-escuro) !important; padding-left: 18px !important; border-color: transparent; }
+  .ulbra-areas__tab.active::before, .ulbra-areas__tab .ulbra-ico-arrow { display: none; }
+  .ulbra-areas__tabnum { width: auto; margin-right: 8px; }
+  .ulbra-areas__tab.active .ulbra-areas__tabnum { color: var(--ulbra-verde); }
+  .ulbra-areas__bignum { font-size: 7rem; top: -16px; }
+}
+
+/* =========================================================
+   5. GOLD CURRICULUM
+   ========================================================= */
+.ulbra-gold { background: #fff; overflow: hidden; }
+.ulbra-gold::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 42%; background: var(--ulbra-creme); border-radius: 0 0 220px 0; pointer-events: none; }
+@media (max-width: 991.98px) { .ulbra-gold::before { width: 100%; bottom: auto; height: 520px; border-radius: 0 0 120px 0; } }
+.ulbra-gold .container { position: relative; }
+.ulbra-gold__intro { position: relative; margin-bottom: 56px; }
+@media (min-width: 992px) { .ulbra-gold__intro { position: sticky; top: calc(var(--ulbra-hdr) + 40px); margin-bottom: 0; padding-right: 24px; } }
+.ulbra-gold__cert { width: 150px; height: auto; margin: 0 0 24px -8px; transform: rotate(-6deg); filter: drop-shadow(0 22px 26px rgba(13,54,52,.25)); }
+.ulbra-gold__lead { font-size: 1.125rem; color: var(--ulbra-marrom); margin-bottom: 32px; }
+.ulbra-gold__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; row-gap: 0; column-gap: 40px; counter-reset: g; }
+@media (min-width: 768px) { .ulbra-gold__list { grid-template-columns: 1fr 1fr; } }
+.ulbra-gold__item { position: relative; padding: 30px 0 30px; border-top: 1px solid rgba(204,162,105,.45); }
+.ulbra-gold__item::before { content: ""; position: absolute; top: -1px; left: 0; width: 0; height: 2px; background: var(--ulbra-grad-ouro); transition: width .6s var(--ulbra-ease); }
+.ulbra-gold__item:hover::before, .ulbra-gold__item.is-visible::before { width: 72px; }
+.ulbra-gold__item { padding-top: 26px; }
+.ulbra-gold__num { display: block; font-family: var(--ulbra-font-destaque); font-style: italic; font-size: 2.6rem; line-height: 1; color: var(--ulbra-dourado); margin-bottom: 14px; }
+.ulbra-gold__name { font-size: 1.3rem; font-weight: 700; color: var(--ulbra-verde-escuro); margin: 0 0 8px; }
+.ulbra-gold__item p { margin: 0; color: #3a4a47; }
+
+/* =========================================================
+   6. DIFERENCIAIS
+   ========================================================= */
+.ulbra-difs { background: #fff; padding: 0 0 0; }
+.ulbra-difs__grid { display: grid; grid-template-columns: 1fr; }
+@media (min-width: 768px) { .ulbra-difs__grid { grid-template-columns: 1fr 1fr; } }
+.ulbra-difs__card { position: relative; padding: 72px 32px 80px; min-height: 380px; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
+@media (min-width: 992px) { .ulbra-difs__card { padding: 96px 8vw 104px; min-height: 480px; } }
+.ulbra-difs__card--gold { background: linear-gradient(135deg, rgba(245,206,153,.92) 0%, rgba(204,162,105,.92) 100%), url("../img/gradiente-dourado.webp") center / cover; color: var(--ulbra-verde-escuro); }
+.ulbra-difs__card--green { background: url("../img/gradiente-verde.webp") center / cover, var(--ulbra-verde); color: #fff; }
+.ulbra-difs__icon { position: absolute; right: 8%; top: 48px; width: clamp(120px, 16vw, 200px); height: auto; filter: drop-shadow(0 30px 30px rgba(13,54,52,.3)); transition: transform .8s var(--ulbra-ease); }
+.ulbra-difs__card:hover .ulbra-difs__icon { transform: translateY(-10px) rotate(-4deg); }
+.ulbra-difs__title { font-family: var(--ulbra-font-destaque); font-weight: 600; font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.05; margin: 0 0 16px; max-width: 12ch; }
+.ulbra-difs__card--green .ulbra-difs__title { color: var(--ulbra-areia); }
+.ulbra-difs__text { font-size: 1.15rem; max-width: 34ch; margin: 0; }
+.ulbra-difs__card--gold .ulbra-difs__text { color: var(--ulbra-verde-escuro); }
+.ulbra-difs__card::before { content: ""; position: absolute; left: 32px; top: 48px; width: 64px; height: 64px; border-radius: 50%; border: 1.5px solid currentColor; opacity: .35; }
+@media (min-width: 992px) { .ulbra-difs__card::before { left: 8vw; top: 96px; } }
+
+/* =========================================================
+   7. PARA QUEM É
+   ========================================================= */
+.ulbra-perfis { background: #fff; }
+.ulbra-perfis__list { list-style: none; margin: 8px 0 40px; padding: 0; }
+.ulbra-perfis__item { display: flex; align-items: flex-start; padding: 22px 0; border-bottom: 1px solid rgba(13,54,52,.12); transition: padding .3s var(--ulbra-ease); }
+.ulbra-perfis__item:first-child { border-top: 1px solid rgba(13,54,52,.12); }
+.ulbra-perfis__item p { margin: 0; font-size: 1.15rem; line-height: 1.5; color: var(--ulbra-verde-escuro); }
+.ulbra-perfis__arrow { flex: none; width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-right: 18px; margin-top: -6px; background: var(--ulbra-creme); color: var(--ulbra-verde); font-size: 1.2rem; transition: background .3s, color .3s, transform .3s var(--ulbra-ease); }
+.ulbra-perfis__item:hover { padding-left: 6px; }
+.ulbra-perfis__item:hover .ulbra-perfis__arrow { background: var(--ulbra-verde); color: var(--ulbra-areia); transform: rotate(-30deg); }
+
+.ulbra-perfis__photo { position: relative; margin: 56px 0 0; max-width: 440px; }
+.ulbra-perfis__photo::before { content: ""; position: absolute; left: -18px; top: 28px; right: 28px; bottom: -18px; border: 1.5px solid var(--ulbra-dourado); border-radius: 32px; z-index: -1; }
+.ulbra-perfis__photo::after { content: ""; position: absolute; right: -26px; bottom: 56px; width: 84px; height: 84px; border-radius: 50%; background: var(--ulbra-grad-ouro); z-index: -1; }
+.ulbra-perfis__photo img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 28px; box-shadow: 0 40px 70px -35px rgba(13,54,52,.6); }
+@media (min-width: 992px) { .ulbra-perfis__photo { margin: 0 auto 0 0; } }
+@media (max-width: 991.98px) { .ulbra-perfis__photo { margin-left: 18px; margin-right: 30px; } }
+.ulbra-perfis { isolation: isolate; }
+.ulbra-perfis__mosaic { position: relative; height: 520px; margin-top: 56px; }
+@media (min-width: 992px) { .ulbra-perfis__mosaic { height: 640px; margin: 0 24px 0 0; } }
+.ulbra-perfis__ph { position: absolute; object-fit: cover; border-radius: 26px; box-shadow: 0 30px 60px -30px rgba(13,54,52,.55); }
+.ulbra-perfis__ph--a { left: 0; top: 0; width: 56%; height: 74%; }
+.ulbra-perfis__ph--b { right: 0; top: 14%; width: 40%; height: 40%; border-radius: 999px 999px 26px 26px; }
+.ulbra-perfis__ph--c { right: 6%; bottom: 0; width: 58%; height: 36%; object-position: 30% 50%; border: 6px solid #fff; }
+.ulbra-perfis__ring { position: absolute; left: 40%; top: 66%; width: 120px; height: 120px; border-radius: 50%; border: 1.5px solid var(--ulbra-dourado); z-index: -1; }
+.ulbra-perfis__ring::after { content: ""; position: absolute; inset: 22px; border-radius: 50%; background: var(--ulbra-grad-ouro); opacity: .9; }
+
+/* =========================================================
+   8. INSCRIÇÃO
+   ========================================================= */
+.ulbra-insc { background: var(--ulbra-grad-verde); color: #fff; overflow: hidden; }
+.ulbra-insc__photo { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: url("../img/inscricao.webp") 30% 20% / cover no-repeat; opacity: .28; z-index: -1;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 55%); mask-image: linear-gradient(180deg, #000 0%, transparent 55%); }
+@media (min-width: 992px) {
+  .ulbra-insc__photo { width: 50%; opacity: .55; -webkit-mask-image: linear-gradient(90deg, #000 30%, transparent 100%); mask-image: linear-gradient(90deg, #000 30%, transparent 100%); }
+}
+.ulbra-insc__intro { margin-bottom: 40px; }
+.ulbra-insc__intro .ulbra-lead { font-size: 1.25rem; margin-bottom: 32px; max-width: 30ch; }
+.ulbra-insc__intro .ulbra-h2::after { content: ""; display: block; width: 56px; height: 2px; background: var(--ulbra-grad-ouro); margin-top: 24px; }
+
+.ulbra-form { background: #fff; color: var(--ulbra-verde-escuro); border-radius: 28px; padding: 32px 24px; box-shadow: 0 40px 80px -40px rgba(0,0,0,.6); position: relative; }
+@media (min-width: 768px) { .ulbra-form { padding: 44px 40px; } }
+.ulbra-form::before { content: ""; position: absolute; left: 40px; right: 40px; top: 0; height: 3px; background: var(--ulbra-grad-ouro); border-radius: 0 0 3px 3px; }
+.ulbra-form label { font-weight: 600; font-size: .9rem; margin-bottom: 6px; color: var(--ulbra-verde-escuro); }
+.ulbra-form .form-control, .ulbra-form .custom-select { height: 50px; border-radius: 12px; border: 1px solid rgba(13,54,52,.22); font-size: 1rem; color: var(--ulbra-verde-escuro); background-color: #fff; }
+.ulbra-form .form-control:focus, .ulbra-form .custom-select:focus { border-color: var(--ulbra-verde); box-shadow: 0 0 0 .2rem rgba(4,90,82,.18); }
+.ulbra-form .form-control::placeholder { color: #7b8a87; }
+.ulbra-form .was-validated .form-control:invalid, .ulbra-form .form-control.is-invalid { border-color: #b3261e; }
+.ulbra-form__consent { margin: 8px 0 20px; }
+.ulbra-form__consent .custom-control-label { font-weight: 400; font-size: .875rem; color: var(--ulbra-marrom); line-height: 1.5; }
+.ulbra-form .custom-control-input:checked ~ .custom-control-label::before { background-color: var(--ulbra-verde); border-color: var(--ulbra-verde); }
+
+/* =========================================================
+   9. FAQ
+   ========================================================= */
+.ulbra-faq { background: var(--ulbra-creme); }
+.ulbra-faq__head { margin-bottom: 40px; }
+@media (min-width: 992px) { .ulbra-faq__head { position: sticky; top: calc(var(--ulbra-hdr) + 40px); } }
+.ulbra-faq__icon { width: 120px; height: auto; margin-top: 16px; filter: drop-shadow(0 18px 20px rgba(13,54,52,.2)); }
+.ulbra-faq__item { background: #fff; border-radius: 20px; margin-bottom: 12px; border: 1px solid rgba(204,162,105,.25); transition: box-shadow .3s, border-color .3s; }
+.ulbra-faq__item:hover { border-color: rgba(204,162,105,.6); }
+.ulbra-faq__q { margin: 0; }
+.ulbra-faq__btn { width: 100%; display: flex; align-items: center; justify-content: space-between; text-align: left; background: none; border: 0; padding: 22px 24px; font-family: var(--ulbra-font-base); font-size: 1.1rem; font-weight: 600; color: var(--ulbra-verde-escuro); cursor: pointer; border-radius: 20px; }
+.ulbra-faq__btn:focus { outline: none; }
+.ulbra-faq__btn:focus-visible { outline: 3px solid var(--ulbra-dourado); outline-offset: -3px; }
+.ulbra-faq__sign { flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--ulbra-verde); position: relative; margin-left: 16px; transition: transform .35s var(--ulbra-ease), background-color .3s; }
+.ulbra-faq__sign::before, .ulbra-faq__sign::after { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px; margin: -1px 0 0 -7px; background: #fff; border-radius: 2px; transition: transform .35s var(--ulbra-ease); }
+.ulbra-faq__sign::after { transform: rotate(90deg); }
+.ulbra-faq__btn:not(.collapsed) .ulbra-faq__sign { background: var(--ulbra-dourado); transform: rotate(180deg); }
+.ulbra-faq__btn:not(.collapsed) .ulbra-faq__sign::after { transform: rotate(0); }
+.ulbra-faq__item:has(.ulbra-faq__btn:not(.collapsed)) { box-shadow: 0 20px 40px -28px rgba(13,54,52,.4); border-color: rgba(204,162,105,.6); }
+.ulbra-faq__a { margin: 0; padding: 0 24px 24px; color: #3a4a47; max-width: 68ch; }
+
+/* =========================================================
+   RODAPÉ
+   ========================================================= */
+.ulbra-footer { background: var(--ulbra-verde-escuro); color: rgba(255,255,255,.8); padding: 80px 0 32px; }
+.ulbra-footer__logo { width: 180px; height: auto; margin-bottom: 28px; }
+.ulbra-footer__h { font-family: var(--ulbra-font-destaque); font-size: 1.25rem; color: var(--ulbra-areia); margin-bottom: 16px; }
+.ulbra-footer__list { list-style: none; padding: 0; margin: 0; }
+.ulbra-footer__list li { margin-bottom: 8px; }
+.ulbra-footer__list a { color: rgba(255,255,255,.8); text-decoration: none; font-size: .95rem; transition: color .2s; }
+.ulbra-footer__list a:hover { color: var(--ulbra-areia); }
+@media (min-width: 768px) { .ulbra-footer__list--cols { columns: 2; } }
+.ulbra-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid rgba(245,206,153,.18); margin-top: 56px; padding-top: 24px; font-size: .875rem; }
+.ulbra-footer__bottom p { margin: 0 24px 8px 0; }
+.ulbra-footer__bottom a { color: var(--ulbra-areia); }
+
+/* ---------- Aviso de página pendente ---------- */
+.ulbra-toast { position: fixed; left: 50%; bottom: 24px; z-index: 2000; transform: translate(-50%, 20px); opacity: 0; background: var(--ulbra-verde-escuro); color: var(--ulbra-areia); border: 1px solid rgba(204,162,105,.5); padding: 14px 22px; border-radius: 14px; font-size: .95rem; box-shadow: 0 20px 40px -20px rgba(0,0,0,.6); transition: opacity .3s, transform .3s var(--ulbra-ease); max-width: calc(100% - 32px); }
+.ulbra-toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+
+/* ---------- Revelação ao rolar ---------- */
+.ulbra-js [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .8s var(--ulbra-ease), transform .8s var(--ulbra-ease); transition-delay: calc(var(--i, 0) * 90ms); }
+.ulbra-js [data-reveal].is-visible { opacity: 1; transform: none; }
+@media (min-width: 992px) {
+  .ulbra-js .ulbra-week__day.is-campus[data-reveal].is-visible { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ulbra-signature *, .ulbra-signature *::before, .ulbra-signature *::after { animation: none !important; transition: none !important; }
+  .ulbra-js [data-reveal], .ulbra-js .ulbra-hero__l1, .ulbra-js .ulbra-hero__l2, .ulbra-js .ulbra-hero__copy > * { opacity: 1 !important; transform: none !important; }
+  .ulbra-hero__title { transform: none !important; }
+  .ulbra-faixa__track { animation: none; }
+}
