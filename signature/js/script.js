@@ -7,14 +7,20 @@
 
   var root = document.documentElement;
   var body = document.body;
-  body.classList.add('ulbra-js');
+  root.classList.add('ulbra-js');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var mqDesktop = window.matchMedia('(min-width: 992px)');
 
   /* ---------- Entrada do hero ---------- */
-  function loaded() { requestAnimationFrame(function () { body.classList.add('is-loaded'); }); }
-  var heroImg = document.querySelector('.ulbra-hero__model img');
-  if (heroImg && !heroImg.complete) { heroImg.addEventListener('load', loaded); setTimeout(loaded, 1800); } else { loaded(); }
+  // Espera a foto, o recorte e o fundo da entrada carregarem para iniciar a animação
+  var started = false;
+  function loaded() { if (started) return; started = true; requestAnimationFrame(function () { requestAnimationFrame(function () { root.classList.add('is-loaded'); }); }); }
+  var introImgs = [].slice.call(document.querySelectorAll('.ulbra-hero__layer img'));
+  var pending = introImgs.filter(function (im) { return !im.complete; }).length;
+  if (!pending) { loaded(); } else {
+    introImgs.forEach(function (im) { if (!im.complete) { im.addEventListener('load', function () { if (--pending <= 0) loaded(); }); im.addEventListener('error', loaded); } });
+    setTimeout(loaded, 2500);
+  }
 
   /* ---------- Cabeçalho: sólido ao rolar ---------- */
   var header = document.querySelector('.ulbra-header');

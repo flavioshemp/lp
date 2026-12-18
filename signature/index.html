@@ -22,6 +22,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <!-- Animação de entrada do hero: roda na primeira abertura da sessão -->
+  <script>(function(d){d.classList.add('ulbra-js');try{if(sessionStorage.getItem('ulbraIntro'))d.classList.add('ulbra-intro-skip');else sessionStorage.setItem('ulbraIntro','1')}catch(e){}setTimeout(function(){d.classList.add('is-loaded')},4000)})(document.documentElement)</script>
 </head>
 <body class="ulbra-signature">
 <a class="ulbra-skip" href="#conteudo">Ir para o conteúdo</a>
@@ -88,6 +90,11 @@
       <picture class="ulbra-hero__layer ulbra-hero__bg">
         <source media="(max-width: 767.98px)" srcset="img/hero-bg-sm.webp">
         <img src="img/hero-bg.webp" alt="" width="2000" height="1125" fetchpriority="high">
+      </picture>
+      <!-- Fundo sem a modelo: aparece só durante a entrada dela e some ao final -->
+      <picture class="ulbra-hero__layer ulbra-hero__plate" aria-hidden="true">
+        <source media="(max-width: 767.98px)" srcset="img/hero-fundo-sm.webp">
+        <img src="img/hero-fundo.webp" alt="" width="2000" height="1125">
       </picture>
       <div class="ulbra-hero__shade" aria-hidden="true"></div>
 

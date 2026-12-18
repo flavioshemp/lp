@@ -193,16 +193,38 @@
   filter: drop-shadow(0 10px 30px rgba(0,0,0,.25));
 }
 .ulbra-hero__model { z-index: 4; }
+.ulbra-hero__plate { z-index: 1; opacity: 0; }
+
+/* ---------- Entrada: a modelo desliza da esquerda para a direita ---------- */
+.ulbra-js .ulbra-hero__plate { opacity: 1; }
+.ulbra-js .ulbra-hero__model { opacity: 0; transform: translate3d(-12vw, 0, 0); filter: blur(6px); }
+.ulbra-js.is-loaded .ulbra-hero__model {
+  opacity: 1; transform: none; filter: none;
+  transition: transform 1.7s cubic-bezier(.16, 1, .3, 1), opacity .7s ease-out, filter 1.1s ease-out;
+}
+.ulbra-js.is-loaded .ulbra-hero__plate { opacity: 0; transition: opacity .6s ease 1.55s; }
+@media (max-width: 767.98px) { .ulbra-js .ulbra-hero__model { transform: translate3d(-18vw, 0, 0); } }
+/* Visitas seguintes na mesma sessão: sem a entrada da modelo */
+.ulbra-intro-skip .ulbra-hero__plate { display: none; }
+.ulbra-intro-skip.ulbra-js .ulbra-hero__model { opacity: 1; transform: none; filter: none; transition: none; }
 .ulbra-hero__fade { position: absolute; left: 0; right: 0; bottom: 0; height: 34%; z-index: 5; background: linear-gradient(180deg, rgba(13,54,52,0) 0%, rgba(13,54,52,.75) 65%, #0D3634 100%); }
 .ulbra-hero__deco { position: absolute; left: 0; bottom: 40px; width: clamp(110px, 16vw, 250px); height: auto; z-index: 6; }
 @media (max-width: 1199.98px) { .ulbra-hero__deco { display: none; } }
 
 /* Entrada: o título sobe por trás da modelo */
-.ulbra-js .ulbra-hero__l1, .ulbra-js .ulbra-hero__l2 { opacity: 0; transform: translateY(4vw); transition: opacity 1s var(--ulbra-ease), transform 1.2s var(--ulbra-ease); }
-.ulbra-js .ulbra-hero__l2 { transition-delay: .15s; }
+.ulbra-js .ulbra-hero__l1, .ulbra-js .ulbra-hero__l2 { opacity: 0; transform: translateY(5vw); filter: blur(8px); transition: opacity 1.1s var(--ulbra-ease) 1.05s, transform 1.4s cubic-bezier(.16, 1, .3, 1) 1.05s, filter 1.1s var(--ulbra-ease) 1.05s; }
+.ulbra-js .ulbra-hero__l2 { transition-delay: 1.25s; }
+.ulbra-js.is-loaded .ulbra-hero__l1 { filter: none; }
+.ulbra-js.is-loaded .ulbra-hero__l2 { filter: drop-shadow(0 10px 30px rgba(0,0,0,.25)); }
+.ulbra-intro-skip.ulbra-js .ulbra-hero__l1, .ulbra-intro-skip.ulbra-js .ulbra-hero__l2 { transition-delay: .1s; }
+.ulbra-intro-skip.ulbra-js .ulbra-hero__l2 { transition-delay: .25s; }
 .ulbra-js.is-loaded .ulbra-hero__l1, .ulbra-js.is-loaded .ulbra-hero__l2 { opacity: 1; transform: none; }
-.ulbra-js .ulbra-hero__copy > * { opacity: 0; transform: translateY(20px); transition: opacity .8s var(--ulbra-ease) .55s, transform .8s var(--ulbra-ease) .55s; }
-.ulbra-js .ulbra-hero__copy > .ulbra-btns { transition-delay: .7s; }
+.ulbra-js .ulbra-hero__copy > * { opacity: 0; transform: translateY(20px); transition: opacity .8s var(--ulbra-ease) 1.7s, transform .8s var(--ulbra-ease) 1.7s; }
+.ulbra-js .ulbra-hero__copy > .ulbra-btns { transition-delay: 1.9s; }
+.ulbra-intro-skip.ulbra-js .ulbra-hero__copy > * { transition-delay: .5s; }
+.ulbra-js .ulbra-hero__copy::before { opacity: 0; transform: scaleY(0); transform-origin: top; transition: opacity .6s ease 1.7s, transform 1s var(--ulbra-ease) 1.7s; }
+.ulbra-js.is-loaded .ulbra-hero__copy::before { opacity: 1; transform: none; }
+.ulbra-intro-skip.ulbra-js .ulbra-hero__copy::before { transition-delay: .5s; }
 .ulbra-js.is-loaded .ulbra-hero__copy > * { opacity: 1; transform: none; }
 
 .ulbra-hero__copy { position: relative; z-index: 7; padding: 0 24px 72px; margin-top: -14vw; max-width: 640px; }
@@ -464,7 +486,8 @@
 
 @media (prefers-reduced-motion: reduce) {
   .ulbra-signature *, .ulbra-signature *::before, .ulbra-signature *::after { animation: none !important; transition: none !important; }
-  .ulbra-js [data-reveal], .ulbra-js .ulbra-hero__l1, .ulbra-js .ulbra-hero__l2, .ulbra-js .ulbra-hero__copy > * { opacity: 1 !important; transform: none !important; }
+  .ulbra-js [data-reveal], .ulbra-js .ulbra-hero__l1, .ulbra-js .ulbra-hero__l2, .ulbra-js .ulbra-hero__copy > *, .ulbra-js .ulbra-hero__model { opacity: 1 !important; transform: none !important; filter: none !important; }
+  .ulbra-hero__plate { display: none !important; }
   .ulbra-hero__title { transform: none !important; }
   .ulbra-faixa__track { animation: none; }
 }
