@@ -488,8 +488,13 @@
 .ulbra-footer__list a { color: rgba(255,255,255,.8); text-decoration: none; font-size: .95rem; transition: color .2s; }
 .ulbra-footer__list a:hover { color: var(--ulbra-areia); }
 @media (min-width: 768px) { .ulbra-footer__list--cols { columns: 2; } }
-.ulbra-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid rgba(245,206,153,.18); margin-top: 56px; padding-top: 24px; font-size: .875rem; }
-.ulbra-footer__bottom p { margin: 0 24px 8px 0; }
+.ulbra-footer__bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; border-top: 1px solid rgba(245,206,153,.18); margin-top: 56px; padding-top: 24px; font-size: .875rem; }
+.ulbra-footer__bottom p { margin: 0 24px 0 0; }
+.ulbra-footer__ulbra { height: 40px; width: auto; margin-right: auto; }
+@media (max-width: 767.98px) {
+  .ulbra-footer__bottom { row-gap: 12px; }
+  .ulbra-footer__ulbra { flex: 0 0 100%; object-fit: contain; object-position: left center; margin-bottom: 8px; }
+}
 .ulbra-footer__bottom a { color: var(--ulbra-areia); }
 
 /* ---------- Aviso de página pendente ---------- */
