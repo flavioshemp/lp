@@ -89,7 +89,7 @@
 .ulbra-header.is-solid::before { opacity: 0; }
 .ulbra-nav { min-height: var(--ulbra-hdr); padding-top: 10px; padding-bottom: 10px; }
 .ulbra-brand { padding: 0; margin-right: 24px; position: relative; z-index: 2; }
-.ulbra-brand img { height: 60px; width: auto; display: block; transition: height .4s var(--ulbra-ease); filter: drop-shadow(0 4px 18px rgba(0,0,0,.35)); }
+.ulbra-brand img { height: 76px; width: auto; display: block; transition: height .4s var(--ulbra-ease); filter: drop-shadow(0 4px 18px rgba(0,0,0,.35)); }
 @media (min-width: 992px) { .ulbra-brand img { height: 72px; } }
 @media (min-width: 1200px) { .ulbra-brand img { height: 100px; } }
 .ulbra-header.is-solid .ulbra-brand img { height: 48px; filter: none; }
