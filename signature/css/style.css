@@ -409,8 +409,8 @@
 @media (max-width: 991.98px) {
   .ulbra-perfis { padding-top: 0; }
   .ulbra-perfis__photo { margin: 0 -39px 4px; max-width: none; height: 340px; overflow: hidden; }
-  .ulbra-perfis__photo::before { content: ""; left: 0; right: 0; top: auto; bottom: -1px; height: 50%; border: 0; border-radius: 0; z-index: 1; background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.85) 70%, #fff 100%); }
-  .ulbra-perfis__photo img { height: 100%; aspect-ratio: auto; object-position: 50% 22%; border-radius: 0; box-shadow: none; }
+  .ulbra-perfis__photo::before { display: none; }
+  .ulbra-perfis__photo img { height: 100%; aspect-ratio: auto; object-position: 50% 22%; border-radius: 0; box-shadow: none; -webkit-mask-image: linear-gradient(180deg, #000 45%, transparent 100%); mask-image: linear-gradient(180deg, #000 45%, transparent 100%); }
   .ulbra-perfis .ulbra-h2 { position: relative; z-index: 2; margin-top: -36px; }
 }
 .ulbra-perfis { isolation: isolate; }
@@ -446,7 +446,7 @@
 .ulbra-form .was-validated .form-control:invalid, .ulbra-form .form-control.is-invalid { border-color: #b3261e; }
 .ulbra-form__consent { margin: 8px 0 20px; }
 .ulbra-form__consent .custom-control-label { font-weight: 400; font-size: .875rem; color: var(--ulbra-marrom); line-height: 1.5; }
-.ulbra-form__consultor { display: block; text-align: center; margin-top: 12px; padding: 8px 0; font-size: .8125rem; font-weight: 700; letter-spacing: .06em; color: var(--ulbra-verde) !important; text-decoration: underline; text-underline-offset: 4px; }
+.ulbra-form__consultor { display: block; text-align: center; margin-top: 12px; padding: 8px 0; font-size: .8125rem; font-weight: 500; letter-spacing: .06em; color: var(--ulbra-marrom) !important; text-decoration: underline; text-underline-offset: 4px; }
 .ulbra-form__consultor:hover { color: var(--ulbra-verde-escuro) !important; }
 .ulbra-insc__intro .ulbra-lead { margin-bottom: 0; }
 .ulbra-form .custom-control-input:checked ~ .custom-control-label::before { background-color: var(--ulbra-verde); border-color: var(--ulbra-verde); }
