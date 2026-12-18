@@ -89,10 +89,10 @@
 .ulbra-header.is-solid::before { opacity: 0; }
 .ulbra-nav { min-height: var(--ulbra-hdr); padding-top: 10px; padding-bottom: 10px; }
 .ulbra-brand { padding: 0; margin-right: 24px; position: relative; z-index: 2; }
-.ulbra-brand img { height: 52px; width: auto; display: block; transition: height .4s var(--ulbra-ease); filter: drop-shadow(0 4px 18px rgba(0,0,0,.35)); }
-@media (min-width: 992px) { .ulbra-brand img { height: 60px; } }
-@media (min-width: 1200px) { .ulbra-brand img { height: 78px; } }
-.ulbra-header.is-solid .ulbra-brand img { height: 42px; filter: none; }
+.ulbra-brand img { height: 60px; width: auto; display: block; transition: height .4s var(--ulbra-ease); filter: drop-shadow(0 4px 18px rgba(0,0,0,.35)); }
+@media (min-width: 992px) { .ulbra-brand img { height: 72px; } }
+@media (min-width: 1200px) { .ulbra-brand img { height: 100px; } }
+.ulbra-header.is-solid .ulbra-brand img { height: 48px; filter: none; }
 
 .ulbra-burger { width: 46px; height: 46px; border: 1px solid rgba(245,206,153,.5); border-radius: 50%; padding: 0; position: relative; z-index: 2; }
 .ulbra-burger span { position: absolute; left: 13px; right: 13px; height: 2px; background: var(--ulbra-areia); border-radius: 2px; transition: transform .3s var(--ulbra-ease), opacity .2s; }
@@ -158,15 +158,15 @@
    ========================================================= */
 .ulbra-hero {
   --stage-h: 135vw; --pos-x: 62%;
-  --l1-size: 7.6vw; --l1-top: 23.7vw;
-  --l2-size: 20vw;  --l2-top: 29.3vw;
+  --l1-size: 6.8vw; --l1-top: 26.4vw;
+  --l2-size: 17.5vw; --l2-top: 31.3vw;
   position: relative; background: var(--ulbra-verde-escuro); color: #fff;
 }
 @media (min-width: 768px) {
-  .ulbra-hero { --stage-h: 80vw; --pos-x: 60%; --l1-size: 4.6vw; --l1-top: 13.2vw; --l2-size: 16vw; --l2-top: 16.3vw; }
+  .ulbra-hero { --stage-h: 80vw; --pos-x: 60%; --l1-size: 4.2vw; --l1-top: 14.7vw; --l2-size: 14vw; --l2-top: 17.5vw; }
 }
 @media (min-width: 992px) {
-  .ulbra-hero { --stage-h: 56.27vw; --pos-x: 50%; --l1-size: 3.4vw; --l1-top: 7.9vw; --l2-size: 15vw; --l2-top: 10.2vw; }
+  .ulbra-hero { --stage-h: 56.27vw; --pos-x: 50%; --l1-size: 3.2vw; --l1-top: 8.85vw; --l2-size: 12.5vw; --l2-top: 11.2vw; }
 }
 
 .ulbra-hero__stage { position: relative; height: var(--stage-h); overflow: hidden; background: #24261a; }
