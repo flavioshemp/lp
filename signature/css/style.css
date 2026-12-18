@@ -184,13 +184,26 @@
   font-family: var(--ulbra-font-base); font-weight: 800; letter-spacing: -.02em; line-height: 1;
   transform: translate3d(var(--mx, 0px), var(--py, 0px), 0); will-change: transform;
 }
+/* Eco do título: plano mais ao fundo, move mais que o título (parallax em 3 planos) */
+.ulbra-hero__ghost {
+  position: absolute; left: 0; right: 0; display: block; white-space: nowrap;
+  top: calc(var(--l2-top) - var(--l2-size) * .42); font-size: calc(var(--l2-size) * 1.45); letter-spacing: -.01em;
+  color: transparent; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.5px rgba(245,206,153,.5);
+  transform: translate3d(calc(var(--mx, 0px) * 2.2), calc(var(--py, 0px) * .5), 0); filter: blur(2.5px); opacity: .35;
+}
+.ulbra-js .ulbra-hero__ghost { opacity: 0; transition: opacity 1.6s var(--ulbra-ease) .6s; }
+.ulbra-js.is-loaded .ulbra-hero__ghost { opacity: .35; }
 .ulbra-hero__l1, .ulbra-hero__l2 { position: absolute; left: 0; right: 0; display: block; white-space: nowrap; }
 .ulbra-hero__l1 { top: var(--l1-top); font-size: var(--l1-size); font-weight: 600; letter-spacing: .01em; color: #fff; text-shadow: 0 2px 20px rgba(0,0,0,.25); }
+/* Letras com a sombra da modelo projetada (só dentro das letras) + relevo dourado */
 .ulbra-hero__l2 {
   top: var(--l2-top); font-size: var(--l2-size);
-  background: linear-gradient(180deg, #F8DDB5 0%, #F5CE99 35%, #CCA269 100%);
+  background-image: url("../img/hero-sombra.webp"), linear-gradient(180deg, #FBE4C2 0%, #F5CE99 38%, #CCA269 100%);
+  background-repeat: no-repeat, no-repeat;
+  background-size: auto var(--stage-h), 100% 100%;
+  background-position: calc(var(--pos-x) - var(--mx, 0px)) calc(-1 * (var(--l2-top) + var(--py, 0px))), 0 0;
   -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: var(--ulbra-areia);
-  filter: drop-shadow(0 10px 30px rgba(0,0,0,.25));
+  filter: drop-shadow(0 1px 0 #E9BE84) drop-shadow(0 3px 0 #A97F47) drop-shadow(0 22px 28px rgba(8,22,18,.45));
 }
 .ulbra-hero__model { z-index: 4; }
 .ulbra-hero__fade { position: absolute; left: 0; right: 0; bottom: 0; height: 34%; z-index: 5; background: linear-gradient(180deg, rgba(13,54,52,0) 0%, rgba(13,54,52,.75) 65%, #0D3634 100%); }
