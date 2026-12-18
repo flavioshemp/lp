@@ -374,7 +374,9 @@
 .ulbra-difs__card--gold { background: linear-gradient(135deg, rgba(245,206,153,.92) 0%, rgba(204,162,105,.92) 100%), url("../img/gradiente-dourado.webp") center / cover; color: var(--ulbra-verde-escuro); }
 .ulbra-difs__card--green { background: url("../img/gradiente-verde.webp") center / cover, var(--ulbra-verde); color: #fff; }
 .ulbra-difs__icon { display: block; width: clamp(104px, 9vw, 140px); height: auto; margin: 0 0 28px -6px; filter: drop-shadow(0 20px 24px rgba(13,54,52,.3)); transition: transform .8s var(--ulbra-ease); }
-.ulbra-difs__card:hover .ulbra-difs__icon { transform: translateY(-10px) rotate(-4deg); }
+.ulbra-difs__icon { animation: ulbraFloat 5.5s ease-in-out infinite; will-change: transform; }
+.ulbra-difs__card--green .ulbra-difs__icon { animation-duration: 6.5s; animation-delay: -2s; }
+@keyframes ulbraFloat { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-12px) rotate(-3deg); } }
 .ulbra-difs__title { font-family: var(--ulbra-font-destaque); font-weight: 600; font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.05; margin: 0 0 16px; max-width: 12ch; }
 .ulbra-difs__card--green .ulbra-difs__title { color: var(--ulbra-areia); }
 .ulbra-difs__text { font-size: 1.15rem; max-width: 34ch; margin: 0; }
