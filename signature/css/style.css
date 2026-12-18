@@ -505,3 +505,15 @@
   .ulbra-hero__title { transform: none !important; }
   .ulbra-faixa__track { animation: none; }
 }
+
+/* ---------- Ajustes de celular vindos do canvas ---------- */
+@media (max-width: 767.98px) {
+  .ulbra-week { padding-top: 26px; }
+  .ulbra-areas { padding-top: 49px; }
+  .ulbra-gold { padding-top: 32px; }
+  .ulbra-perfis .ulbra-h2 { font-weight: 700; margin-top: -69px; }
+  .ulbra-insc { padding-top: 31px; }
+  .ulbra-insc .ulbra-h2 { font-weight: 800; }
+  .ulbra-insc .ulbra-lead--light { color: #fff; }
+  .ulbra-faq { padding-top: 30px; }
+}
