@@ -937,3 +937,4 @@
 .ulbra-veja__card:focus-within { outline: 2px solid var(--ulbra-dourado); outline-offset: 3px; }
 /* Página de curso: título da seção "No campus" um pouco menor */
 .ulbra-page-curso .ulbra-cs2 .ulbra-h2 { font-size: clamp(1.9rem, 3.4vw, 2.75rem); line-height: 1.12; }
+.ulbra-areas__list { margin-bottom: 0; }
