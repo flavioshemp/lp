@@ -556,11 +556,13 @@
   -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%); mask-image: linear-gradient(180deg, #000 55%, transparent 100%); }
 .ulbra-chero__wrap { position: relative; z-index: 2; }
 .ulbra-chero__copy { position: relative; margin-top: -72px; padding-bottom: 64px; }
-.ulbra-chero__title { display: inline-block; padding-right: .08em; max-width: 100%; margin: 0 0 20px; font-weight: 800; letter-spacing: -.02em; line-height: 1; font-size: clamp(3rem, 9vw, 6.5rem);
+.ulbra-chero__title { display: inline-block; padding-right: .08em; max-width: 100%; margin: 0 0 18px; font-family: var(--ulbra-font-destaque); font-weight: 700; letter-spacing: -.01em; line-height: 1.02; font-size: clamp(3.25rem, 10vw, 6.5rem);
   background: linear-gradient(180deg, #F8DDB5 0%, var(--ulbra-areia) 35%, var(--ulbra-dourado) 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: var(--ulbra-areia); }
-.ulbra-chero__info { list-style: none; margin: 0 0 32px; padding: 0; display: flex; flex-wrap: wrap; }
-.ulbra-chero__info li { margin: 0 8px 8px 0; padding: 8px 16px; border: 1px solid rgba(245,206,153,.45); border-radius: 999px; font-size: .95rem; font-weight: 500; color: #fff; background: rgba(13,54,52,.35); }
-.ulbra-chero__info li:first-child { background: var(--ulbra-grad-ouro); color: var(--ulbra-verde-escuro); border-color: transparent; font-weight: 700; }
+.ulbra-chero__info { margin: 0 0 32px; }
+.ulbra-chero__meta { margin: 0 0 22px; font-size: .9rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--ulbra-verde-claro); display: flex; flex-wrap: wrap; align-items: center; }
+.ulbra-chero__sep { margin: 0 .7em; color: var(--ulbra-dourado); letter-spacing: 0; }
+.ulbra-chero__destaque { margin: 0; display: flex; align-items: center; font-family: var(--ulbra-font-destaque); font-style: italic; font-weight: 500; font-size: clamp(1.35rem, 2.4vw, 1.9rem); line-height: 1.2; color: #fff; }
+.ulbra-chero__dbar { flex: none; width: 44px; height: 2px; margin-right: 16px; background: var(--ulbra-grad-ouro); border-radius: 2px; }
 @media (min-width: 992px) {
   .ulbra-chero { min-height: 640px; display: flex; align-items: center; padding: 120px 0 80px; }
   .ulbra-chero__photo { position: absolute; top: 0; right: 0; bottom: 0; width: 60%; height: auto; }
@@ -568,7 +570,6 @@
   .ulbra-chero__wrap { width: 100%; }
   .ulbra-chero__copy { margin-top: 0; padding: 0; max-width: 680px; }
   .ulbra-chero__title { font-size: clamp(4rem, 6.6vw, 6rem); }
-  .ulbra-chero__info { max-width: 520px; }
 }
 
 /* 2. No campus */
