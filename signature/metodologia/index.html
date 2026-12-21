@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=1797882014">
+  <link rel="stylesheet" href="../css/style.css?v=1797882136">
   <!-- Animação de entrada do hero: roda na primeira abertura da sessão -->
   <script>(function(d){d.classList.add('ulbra-js');try{if(sessionStorage.getItem('ulbraIntro'))d.classList.add('ulbra-intro-skip');else sessionStorage.setItem('ulbraIntro','1')}catch(e){}setTimeout(function(){d.classList.add('is-loaded')},4000)})(document.documentElement)</script>
 </head>
@@ -102,14 +102,23 @@
         <div class="col-lg-6 offset-lg-1">
           <h2 class="ulbra-h2" id="met2-title" data-reveal><span class="ulbra-week__h-a">Duas noites no campus.</span><br><em>O resto, no seu ritmo.</em></h2>
           <ul class="ulbra-modos"><li class="ulbra-modo is-casa" data-reveal style="--i:0">
-            <h3 class="ulbra-modo__title"><span class="ulbra-modo__name">Aulas gravadas</span> <span class="ulbra-modo__sep" aria-hidden="true">·</span> <span class="ulbra-modo__days">segunda e sexta</span></h3>
-            <p class="ulbra-modo__text">Você assiste pelo ambiente virtual da Ulbra, no celular ou no computador, no horário que for melhor para você.</p>
+            <span class="ulbra-modo__node" aria-hidden="true"></span>
+            <div class="ulbra-modo__card">
+              <h3 class="ulbra-modo__title">Aulas gravadas<span class="sr-only"> · </span> <span class="ulbra-modo__chip">segunda e sexta</span></h3>
+              <p class="ulbra-modo__text">Você assiste pelo ambiente virtual da Ulbra, no celular ou no computador, no horário que for melhor para você.</p>
+            </div>
           </li><li class="ulbra-modo is-vivo" data-reveal style="--i:1">
-            <h3 class="ulbra-modo__title"><span class="ulbra-modo__name">Aula ao vivo</span> <span class="ulbra-modo__sep" aria-hidden="true">·</span> <span class="ulbra-modo__days">quarta</span></h3>
-            <p class="ulbra-modo__text">Aula online em horário marcado, com professores e especialistas, para discutir o conteúdo e tirar dúvidas.</p>
+            <span class="ulbra-modo__node" aria-hidden="true"></span>
+            <div class="ulbra-modo__card">
+              <h3 class="ulbra-modo__title">Aula ao vivo<span class="sr-only"> · </span> <span class="ulbra-modo__chip">quarta</span></h3>
+              <p class="ulbra-modo__text">Aula online em horário marcado, com professores e especialistas, para discutir o conteúdo e tirar dúvidas.</p>
+            </div>
           </li><li class="ulbra-modo is-campus" data-reveal style="--i:2">
-            <h3 class="ulbra-modo__title"><span class="ulbra-modo__name">Prática no campus</span> <span class="ulbra-modo__sep" aria-hidden="true">·</span> <span class="ulbra-modo__days">terça e quinta</span></h3>
-            <p class="ulbra-modo__text">Aula com o professor, atividades no laboratório, simulação e projeto em equipe.</p>
+            <span class="ulbra-modo__node" aria-hidden="true"></span>
+            <div class="ulbra-modo__card">
+              <h3 class="ulbra-modo__title">Prática no campus<span class="sr-only"> · </span> <span class="ulbra-modo__chip">terça e quinta</span></h3>
+              <p class="ulbra-modo__text">Aula com o professor, atividades no laboratório, simulação e projeto em equipe.</p>
+            </div>
           </li></ul>
         </div>
       </div>
@@ -243,6 +252,6 @@
 <div class="ulbra-toast" id="ulbra-toast" role="status" aria-live="polite" hidden></div>
 <script src="https://cdn.jsdelivr.net/npm/jquery@3.3.1/dist/jquery.slim.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/js/bootstrap.bundle.min.js"></script>
-<script src="../js/script.js?v=1797882014"></script>
+<script src="../js/script.js?v=1797882136"></script>
 </body>
 </html>

@@ -1101,3 +1101,38 @@
 /* Hero das páginas: trecho em branco e espaço para as descendentes (g, p) não cortarem */
 .ulbra-chero--page .ulbra-chero__title { padding-bottom: .14em; margin-bottom: 8px; }
 .ulbra-chero__white { color: #fff; -webkit-text-fill-color: #fff; background: none; }
+/* Metodologia · Duas noites no campus — linha do tempo no estilo da semana da Home */
+.ulbra-modos { position: relative; padding-left: 44px; }
+.ulbra-modos::before { content: ""; position: absolute; left: 13px; top: 30px; bottom: 30px; border-left: 2px dashed rgba(145,186,163,.9); }
+.ulbra-modo, .ulbra-modo:hover { position: relative; background: none; border: 0; padding: 0; margin: 0 0 18px; box-shadow: none; overflow: visible; transform: none; }
+.ulbra-modo::before { display: none; }
+.ulbra-modo__node { position: absolute; left: -44px; top: 28px; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.ulbra-modo__node::after { content: ""; width: 14px; height: 14px; border-radius: 50%; }
+.ulbra-modo.is-casa .ulbra-modo__node { background: #fff; border: 2px solid var(--ulbra-verde-claro); }
+.ulbra-modo.is-casa .ulbra-modo__node::after { display: none; }
+.ulbra-modo.is-vivo .ulbra-modo__node { background: rgba(4,90,82,.18); }
+.ulbra-modo.is-vivo .ulbra-modo__node::after { background: var(--ulbra-verde); }
+.ulbra-modo.is-campus .ulbra-modo__node { background: rgba(204,162,105,.28); }
+.ulbra-modo.is-campus .ulbra-modo__node::after { background: var(--ulbra-grad-ouro); }
+.ulbra-modo__card { background: #fff; border-radius: 22px; padding: 24px 28px 26px; border: 1px solid rgba(204,162,105,.45); box-shadow: 0 22px 40px -32px rgba(13,54,52,.5);
+  transform: translateZ(0); backface-visibility: hidden; -webkit-font-smoothing: antialiased; transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s; }
+.ulbra-modo.is-vivo .ulbra-modo__card { border-color: rgba(4,90,82,.25); }
+.ulbra-modo.is-campus .ulbra-modo__card { background: var(--ulbra-grad-verde); border-color: rgba(204,162,105,.7); box-shadow: 0 28px 46px -26px rgba(13,54,52,.75); }
+.ulbra-modo:hover .ulbra-modo__card { transform: translateZ(0) scale(1.03); box-shadow: 0 30px 50px -28px rgba(13,54,52,.6); }
+.ulbra-modo__title { display: flex; flex-wrap: wrap; align-items: center; margin: 0 0 12px; font-family: var(--ulbra-font-base); font-weight: 800; font-size: 1.45rem; letter-spacing: -.01em; color: var(--ulbra-verde-escuro); }
+.ulbra-modo.is-campus .ulbra-modo__title { color: var(--ulbra-areia); }
+.ulbra-modo__chip { display: inline-block; margin-left: 12px; padding: 6px 14px; border-radius: 999px; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; line-height: 1.2; }
+.ulbra-modo.is-casa .ulbra-modo__chip { background: rgba(145,186,163,.28); color: var(--ulbra-verde-escuro); }
+.ulbra-modo.is-vivo .ulbra-modo__chip { background: var(--ulbra-verde); color: #fff; }
+.ulbra-modo.is-campus .ulbra-modo__chip { background: var(--ulbra-grad-ouro); color: var(--ulbra-verde-escuro); }
+.ulbra-modo .ulbra-modo__text { margin: 0; font-size: 1.02rem; line-height: 1.6; color: #3a4a47; }
+.ulbra-modo.is-campus .ulbra-modo__text { color: #fff; }
+@media (max-width: 575.98px) {
+  .ulbra-modos { padding-left: 36px; }
+  .ulbra-modos::before { left: 10px; }
+  .ulbra-modo__node { left: -36px; width: 24px; height: 24px; }
+  .ulbra-modo__card { padding: 20px 20px 22px; }
+  .ulbra-modo__title { font-size: 1.25rem; }
+  .ulbra-modo__chip { margin: 8px 0 0; }
+}
+@media (max-width: 575.98px) { .ulbra-modo__title { flex-direction: column; align-items: flex-start; } .ulbra-modo__chip { margin: 10px 0 0; } }
