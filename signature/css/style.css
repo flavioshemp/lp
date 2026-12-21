@@ -1332,3 +1332,18 @@
   .ulbra-gflips--home { gap: 16px; align-self: center; }
   .ulbra-gold .row { align-items: center; }
 }
+/* Home · Gold: duas colunas também no celular */
+@media (max-width: 575.98px) {
+  .ulbra-gflips--home { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .ulbra-gflip--home { height: 214px; border-radius: 20px; }
+  .ulbra-gflip--home .ulbra-gflip__front { padding: 14px 10px 30px; }
+  .ulbra-gflip--home .ulbra-gflip__icon { width: 54px; height: 54px; margin-bottom: 10px; }
+  .ulbra-gflip--home .ulbra-gflip__icon svg { width: 26px; height: 26px; }
+  .ulbra-gflip--home .ulbra-gflip__title { font-size: .98rem; line-height: 1.25; }
+  .ulbra-gflip--home .ulbra-gflip__more { bottom: 14px; font-size: .6rem; letter-spacing: .12em; }
+  .ulbra-gflip--home .ulbra-gflip__back { padding: 14px 14px; justify-content: flex-start; }
+  .ulbra-gflip--home .ulbra-gflip__btitle { font-size: .92rem; margin-bottom: 6px; }
+  .ulbra-gflip--home .ulbra-gflip__text { font-size: .8rem; line-height: 1.45; }
+}
+@media (max-width: 379.98px) { .ulbra-gflip--home { height: 248px; } .ulbra-gflip--home .ulbra-gflip__text { font-size: .78rem; } .ulbra-gflip--home .ulbra-gflip__back { padding: 12px 12px; } }
+@media (max-width: 339.98px) { .ulbra-gflip--home { height: 280px; } }
