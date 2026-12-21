@@ -757,3 +757,9 @@
 .ulbra-sem__track .ulbra-sem__card:hover .ulbra-sem__title--num::after { background: rgba(245,206,153,.45); }
 .ulbra-sem__track .ulbra-sem__card:hover .ulbra-sem__list li { color: #fff; border-color: rgba(255,255,255,.14); }
 .ulbra-sem__track .ulbra-sem__card:hover .ulbra-sem__gold { color: var(--ulbra-areia); }
+/* carrossel: título em linha única com traço dourado; hover no verde intermediário */
+.ulbra-sem__track .ulbra-sem__title--bar { font-family: var(--ulbra-font-base); font-weight: 800; font-size: 1.3rem; letter-spacing: -.01em; color: var(--ulbra-verde); border: 0; padding: 0 0 12px; margin: 0 0 6px; transition: color .3s; }
+.ulbra-sem__track .ulbra-sem__title--bar::before { content: ""; display: block; width: 32px; height: 3px; border-radius: 3px; margin-bottom: 14px; background: var(--ulbra-grad-ouro); }
+.ulbra-sem__track .ulbra-sem__card:hover { background: var(--ulbra-verde); box-shadow: 0 30px 50px -28px rgba(4,90,82,.6); }
+.ulbra-sem__track .ulbra-sem__card:hover .ulbra-sem__title--bar { color: #fff; }
+.ulbra-sem__track .ulbra-sem__card:hover .ulbra-sem__list li { border-color: rgba(255,255,255,.18); }
