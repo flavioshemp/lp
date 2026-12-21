@@ -1136,3 +1136,10 @@
   .ulbra-modo__chip { margin: 8px 0 0; }
 }
 @media (max-width: 575.98px) { .ulbra-modo__title { flex-direction: column; align-items: flex-start; } .ulbra-modo__chip { margin: 10px 0 0; } }
+/* Metodologia · Projetos em equipe com foto */
+.ulbra-proj { background: radial-gradient(ellipse 70% 80% at 90% 0%, rgba(204,162,105,.18), transparent 60%), var(--ulbra-grad-verde); color: #fff; }
+.ulbra-proj__photo { margin-bottom: 48px; }
+.ulbra-proj__photo img { aspect-ratio: 3 / 2; object-position: 50% 40%; box-shadow: 0 40px 70px -30px rgba(0,0,0,.6); }
+.ulbra-proj__photo::before { border-color: rgba(245,206,153,.75); }
+.ulbra-proj .ulbra-lead { color: #fff; margin-bottom: 0; }
+@media (min-width: 992px) { .ulbra-proj__photo { margin-bottom: 0; } }
