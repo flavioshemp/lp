@@ -1400,3 +1400,7 @@
   color: var(--ulbra-areia) !important; font-size: .875rem; letter-spacing: .06em; text-decoration: none !important; transition: background .25s, color .25s, transform .25s var(--ulbra-ease); }
 .ulbra-btn--outline-areia:hover, .ulbra-btn--outline-areia:focus-visible { background: var(--ulbra-areia); color: var(--ulbra-verde-escuro) !important; transform: translateY(-2px); }
 @media (max-width: 991.98px) { .ulbra-btn--outline-areia { margin-bottom: 24px; } }
+/* Home · inscrição: "SAIBA MAIS SOBRE OS CURSOS" menor e mais discreto */
+.ulbra-btn--outline-areia { min-height: 42px; margin-top: 4px; padding: 9px 20px; font-size: .72rem; font-weight: 600; letter-spacing: .08em; border-width: 1px; border-color: rgba(245,206,153,.5); color: rgba(245,206,153,.85) !important; }
+.ulbra-btn--outline-areia:hover, .ulbra-btn--outline-areia:focus-visible { border-color: var(--ulbra-areia); }
+.ulbra-btn--outline-areia { margin-top: 12px; }
