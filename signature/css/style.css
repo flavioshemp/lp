@@ -919,3 +919,8 @@
   .ulbra-chero__copy { padding-bottom: 40px; }
   .ulbra-page-curso .ulbra-cs2 { padding-top: 40px; }
 }
+/* Veja também: botão menor, fundo branco e borda dourada */
+.ulbra-veja .ulbra-veja__body .ulbra-btn, .ulbra-veja .ulbra-veja__body .ulbra-btn.ulbra-btn--outline { background: #fff; border: 1.5px solid var(--ulbra-dourado); color: var(--ulbra-verde-escuro); box-shadow: none; padding: 9px 20px; min-height: 40px; font-size: .78rem; letter-spacing: .08em; }
+.ulbra-veja .ulbra-veja__body .ulbra-btn:hover, .ulbra-veja .ulbra-veja__body .ulbra-btn.ulbra-btn--outline:hover,
+.ulbra-veja .ulbra-veja__body .ulbra-btn:focus-visible { background: var(--ulbra-verde-escuro); border-color: var(--ulbra-verde-escuro); color: var(--ulbra-areia); }
+@media (max-width: 767.98px) { .ulbra-veja__body .ulbra-btn { width: auto; } }
