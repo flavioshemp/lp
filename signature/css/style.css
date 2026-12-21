@@ -1318,3 +1318,17 @@
 /* Home · Gold: medalha dourada no lugar do certificado */
 .ulbra-gold__medal { width: 120px; height: auto; transform: none; filter: drop-shadow(0 14px 18px rgba(102,86,61,.3)); }
 @media (max-width: 991.98px) { .ulbra-gold__medal { width: 96px; } }
+/* Home · Gold: cartões mais baixos no desktop para as 6 opções caberem numa tela */
+@media (min-width: 992px) {
+  .ulbra-gflip--home { height: 186px; }
+  .ulbra-gflip--home .ulbra-gflip__front { padding: 18px 20px 30px; }
+  .ulbra-gflip--home .ulbra-gflip__icon { width: 58px; height: 58px; margin-bottom: 10px; }
+  .ulbra-gflip--home .ulbra-gflip__icon svg { width: 28px; height: 28px; }
+  .ulbra-gflip--home .ulbra-gflip__title { font-size: 1.08rem; }
+  .ulbra-gflip--home .ulbra-gflip__more { bottom: 14px; font-size: .64rem; }
+  .ulbra-gflip--home .ulbra-gflip__back { padding: 16px 22px; }
+  .ulbra-gflip--home .ulbra-gflip__btitle { font-size: 1.02rem; margin-bottom: 6px; }
+  .ulbra-gflip--home .ulbra-gflip__text { font-size: .88rem; line-height: 1.5; }
+  .ulbra-gflips--home { gap: 16px; align-self: center; }
+  .ulbra-gold .row { align-items: center; }
+}
