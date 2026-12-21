@@ -744,3 +744,16 @@
 .ulbra-sem__track .ulbra-sem__list li { padding: 11px 0; border-bottom: 1px solid rgba(13,54,52,.12); color: var(--ulbra-verde-escuro); }
 .ulbra-sem__track .ulbra-sem__list li:last-child { border-bottom: 0; }
 .ulbra-sem__track .ulbra-sem__list li::before { display: none; }
+/* carrossel: título com número em destaque + hover verde-escuro */
+.ulbra-sem__track .ulbra-sem__title--num { display: flex; align-items: center; border: 0; padding-bottom: 10px; margin-bottom: 6px; }
+.ulbra-sem__num { font-family: var(--ulbra-font-destaque); font-weight: 700; font-size: 3.2rem; line-height: .9; color: var(--ulbra-verde); letter-spacing: -.02em; transition: color .3s; }
+.ulbra-sem__lbl { font-size: .78rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ulbra-marrom); margin-left: 12px; white-space: nowrap; transition: color .3s; }
+.ulbra-sem__title--num::after { content: ""; flex: 1; height: 1px; margin-left: 14px; background: rgba(13,54,52,.25); transition: background .3s; }
+.ulbra-sem__track .ulbra-sem__card { transition: transform .35s var(--ulbra-ease), box-shadow .35s, background .35s, border-color .35s, color .35s; }
+.ulbra-sem__track .ulbra-sem__list li { transition: color .3s, border-color .3s; }
+.ulbra-sem__track .ulbra-sem__card:hover { background: var(--ulbra-grad-verde); border-color: transparent; box-shadow: 0 30px 50px -28px rgba(13,54,52,.7); }
+.ulbra-sem__track .ulbra-sem__card:hover .ulbra-sem__num { color: var(--ulbra-areia); }
+.ulbra-sem__track .ulbra-sem__card:hover .ulbra-sem__lbl { color: var(--ulbra-verde-claro); }
+.ulbra-sem__track .ulbra-sem__card:hover .ulbra-sem__title--num::after { background: rgba(245,206,153,.45); }
+.ulbra-sem__track .ulbra-sem__card:hover .ulbra-sem__list li { color: #fff; border-color: rgba(255,255,255,.14); }
+.ulbra-sem__track .ulbra-sem__card:hover .ulbra-sem__gold { color: var(--ulbra-areia); }
