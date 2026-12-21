@@ -1237,3 +1237,6 @@
 .ulbra-gflip__back { background: radial-gradient(ellipse 80% 70% at 100% 0%, rgba(255,255,255,.28), transparent 60%), var(--ulbra-grad-ouro); color: var(--ulbra-verde-escuro); }
 .ulbra-gflip__btitle { font-family: var(--ulbra-font-base); font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; color: var(--ulbra-verde-escuro); }
 .ulbra-gflip__text { color: var(--ulbra-verde-escuro); }
+/* Título em duas partes: frase em Inter + "Gold Curriculum" em Playfair dourado escuro */
+.ulbra-h2__inter { display: block; font-family: var(--ulbra-font-base); font-weight: 600; font-size: .5em; letter-spacing: -.01em; line-height: 1.3; color: var(--ulbra-verde-escuro); margin-bottom: .15em; }
+.ulbra-h2__gold { display: inline-block; padding-bottom: .08em; background: linear-gradient(180deg, #CCA269 0%, #A88850 55%, #66563D 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: #8C7346; }
