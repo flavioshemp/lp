@@ -813,3 +813,13 @@
   .ulbra-page-curso .ulbra-insc__photo { opacity: .9; background-position: 70% 35%; }
   .ulbra-page-curso .ulbra-insc::before { background: linear-gradient(90deg, rgba(13,54,52,.94) 0%, rgba(13,54,52,.82) 30%, rgba(13,54,52,.4) 55%, rgba(13,54,52,.15) 75%, rgba(13,54,52,.35) 100%); }
 }
+/* Inscrição (curso, desktop): foto visível na metade esquerda, texto embaixo */
+@media (min-width: 992px) {
+  .ulbra-page-curso .ulbra-insc__photo { width: 58%; opacity: 1; background-position: 40% 15%; filter: none;
+    -webkit-mask-image: linear-gradient(90deg, #000 70%, transparent 100%); mask-image: linear-gradient(90deg, #000 70%, transparent 100%); }
+  .ulbra-page-curso .ulbra-insc::before { background:
+      linear-gradient(0deg, rgba(13,54,52,.96) 0%, rgba(13,54,52,.9) 38%, rgba(13,54,52,.45) 62%, rgba(13,54,52,.08) 85%, rgba(13,54,52,0) 100%); }
+  .ulbra-page-curso .ulbra-insc .row { align-items: flex-end !important; }
+  .ulbra-page-curso .ulbra-insc__intro { padding-top: 300px; }
+  .ulbra-page-curso .ulbra-insc .col-lg-6 { align-self: center; }
+}
