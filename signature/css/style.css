@@ -799,3 +799,10 @@
 .ulbra-faq__sign::before, .ulbra-faq__sign::after { width: 16px; height: 2px; margin: -1px 0 0 -8px; background: var(--ulbra-verde); }
 .ulbra-faq__btn:not(.collapsed) .ulbra-faq__sign { background: none; }
 .ulbra-faq__btn:not(.collapsed) .ulbra-faq__sign::before, .ulbra-faq__btn:not(.collapsed) .ulbra-faq__sign::after { background: var(--ulbra-dourado); }
+/* Inscrição (página de curso): mais contraste no título e texto em branco */
+.ulbra-page-curso .ulbra-insc .ulbra-lead { color: #fff; }
+.ulbra-page-curso .ulbra-insc__title { color: #fff; }
+.ulbra-insc__curso { display: block; font-style: italic; font-weight: 700; color: var(--ulbra-areia); font-size: 1.12em; margin-top: 4px; }
+.ulbra-page-curso .ulbra-insc::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: linear-gradient(90deg, rgba(13,54,52,.85) 0%, rgba(13,54,52,.55) 45%, rgba(13,54,52,0) 75%); }
+@media (max-width: 991.98px) { .ulbra-page-curso .ulbra-insc::before { background: linear-gradient(180deg, rgba(13,54,52,.85) 0%, rgba(13,54,52,.4) 50%, rgba(13,54,52,0) 80%); } }
+.ulbra-page-curso .ulbra-insc > .container { position: relative; z-index: 1; }
