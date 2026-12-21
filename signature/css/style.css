@@ -1258,3 +1258,14 @@
   .ulbra-quando__media .ulbra-quando__icon { width: 116px; }
   .ulbra-quando__text .ulbra-btn { width: 100%; }
 }
+/* Gold · Quando você faz — sem cartão, integrado à seção anterior */
+.ulbra-gold-dis { background: linear-gradient(180deg, #fff 0%, #FAF9F7 30%, #F3F0EB 100%); }
+.ulbra-quando { background: linear-gradient(180deg, #F3F0EB 0%, #F8F5F0 45%, #FDFBF8 100%); padding-top: 24px; }
+.ulbra-quando::before { display: none; }
+.ulbra-quando__box { max-width: 860px; background: none; border: 0; box-shadow: none; border-radius: 0; padding: 0; overflow: visible; }
+.ulbra-quando__box::after { display: none; }
+.ulbra-quando__box > .ulbra-quando__icon { flex: none; width: 170px; margin: 0 56px 0 0; filter: none; animation: ulbraFloat 6s ease-in-out infinite; }
+@media (max-width: 767.98px) {
+  .ulbra-quando__box { padding: 0; }
+  .ulbra-quando__box > .ulbra-quando__icon { width: 120px; margin: 0 0 22px; }
+}
