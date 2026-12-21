@@ -1301,3 +1301,4 @@
   .ulbra-quando__a { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 2px solid var(--ulbra-dourado); }
   .ulbra-quando__b { border-left: 0; }
 }
+.ulbra-quando__b { font-size: .82em; line-height: 1.55; }
