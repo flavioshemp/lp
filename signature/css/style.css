@@ -1404,3 +1404,6 @@
 .ulbra-btn--outline-areia { min-height: 42px; margin-top: 4px; padding: 9px 20px; font-size: .72rem; font-weight: 600; letter-spacing: .08em; border-width: 1px; border-color: rgba(245,206,153,.5); color: rgba(245,206,153,.85) !important; }
 .ulbra-btn--outline-areia:hover, .ulbra-btn--outline-areia:focus-visible { border-color: var(--ulbra-areia); }
 .ulbra-btn--outline-areia { margin-top: 12px; }
+/* Biomedicina · selo Gold alinhado ao topo do título */
+.ulbra-cgold__box { align-items: flex-start; }
+.ulbra-cgold__icon { margin-top: 4px; }
