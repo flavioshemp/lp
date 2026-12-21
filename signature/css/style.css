@@ -1395,3 +1395,8 @@
 .ulbra-menu__list > .nav-item > .nav-link.is-current { font-weight: 700; }
 .ulbra-menu__list > .nav-item > .nav-link.is-current::before { transform: scaleX(1); height: 2px; }
 @media (max-width: 991.98px) { .ulbra-menu__list > .nav-item > .nav-link.is-current { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; } }
+/* Home · inscrição: botão outline amarelo "SAIBA MAIS SOBRE OS CURSOS" */
+.ulbra-btn--outline-areia { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 8px; padding: 14px 30px; border-radius: 999px; border: 1.5px solid var(--ulbra-areia); background: transparent; box-shadow: none;
+  color: var(--ulbra-areia) !important; font-size: .875rem; letter-spacing: .06em; text-decoration: none !important; transition: background .25s, color .25s, transform .25s var(--ulbra-ease); }
+.ulbra-btn--outline-areia:hover, .ulbra-btn--outline-areia:focus-visible { background: var(--ulbra-areia); color: var(--ulbra-verde-escuro) !important; transform: translateY(-2px); }
+@media (max-width: 991.98px) { .ulbra-btn--outline-areia { margin-bottom: 24px; } }
