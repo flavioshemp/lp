@@ -640,36 +640,43 @@
 }
 @media (min-width: 576px) and (max-width: 991.98px) { .ulbra-chero__photo { height: 440px; } .ulbra-chero__photo img { object-position: 60% 20%; } }
 
-/* 4. O que você vai estudar — semestres em abas (BS4 nav-pills) */
-.ulbra-page-curso .ulbra-sem { background: radial-gradient(ellipse 60% 60% at 100% 0%, rgba(145,186,163,.35), transparent 70%), linear-gradient(180deg, rgba(145,186,163,.30) 0%, rgba(145,186,163,.14) 100%), #fff; }
+/* 4. O que você vai estudar — semestres em abas (BS4 nav-pills), estilo linha */
+.ulbra-page-curso .ulbra-sem { background: #fff; }
 .ulbra-sem__tabs { display: flex; flex-direction: column; }
-.ulbra-sem__nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 16px; }
-.ulbra-sem__tab { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 64px; padding: 10px 6px; border-radius: 16px; background: #fff; border: 1px solid rgba(4,90,82,.14); color: var(--ulbra-verde-escuro); text-decoration: none; transition: background .25s, color .25s, transform .25s var(--ulbra-ease), box-shadow .25s; }
-.ulbra-sem__tab:hover { color: var(--ulbra-verde-escuro); text-decoration: none; transform: translateY(-2px); box-shadow: 0 14px 24px -18px rgba(13,54,52,.5); }
-.ulbra-sem__tab:focus-visible { outline: 3px solid var(--ulbra-dourado); outline-offset: 2px; }
-.ulbra-sem__tn { font-family: var(--ulbra-font-destaque); font-weight: 700; font-size: 1.5rem; line-height: 1; }
-.ulbra-sem__tl { font-size: .72rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; margin-top: 4px; color: var(--ulbra-marrom); }
-.ulbra-sem__tab.active { background: var(--ulbra-grad-verde); border-color: transparent; color: var(--ulbra-areia); box-shadow: 0 18px 30px -18px rgba(13,54,52,.7); }
-.ulbra-sem__tab.active .ulbra-sem__tl { color: var(--ulbra-verde-claro); }
-.ulbra-sem__content { flex: 1; min-width: 0; background: #fff; border-radius: 24px; padding: 26px 22px; box-shadow: 0 30px 60px -40px rgba(13,54,52,.45); border: 1px solid rgba(204,162,105,.25); }
+.ulbra-sem__nav { display: flex; justify-content: space-between; border-bottom: 1px solid rgba(13,54,52,.15); margin-bottom: 28px; }
+.ulbra-sem__tab { position: relative; display: flex; align-items: baseline; padding: 10px 4px 12px; color: rgba(13,54,52,.45); text-decoration: none; transition: color .25s; }
+.ulbra-sem__tab::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; border-radius: 3px; background: var(--ulbra-grad-ouro); transform: scaleX(0); transition: transform .35s var(--ulbra-ease); }
+.ulbra-sem__tab:hover { color: var(--ulbra-verde); text-decoration: none; }
+.ulbra-sem__tab:focus-visible { outline: 2px solid var(--ulbra-dourado); outline-offset: 2px; border-radius: 4px; }
+.ulbra-sem__tab.active { color: var(--ulbra-verde-escuro); }
+.ulbra-sem__tab.active::after { transform: scaleX(1); }
+.ulbra-sem__tn { font-family: var(--ulbra-font-destaque); font-weight: 700; font-size: 1.4rem; line-height: 1; }
+.ulbra-sem__tl { display: none; font-size: .95rem; font-weight: 500; margin-left: 8px; }
+.ulbra-sem__content { flex: 1; min-width: 0; }
 .ulbra-sem__content .tab-pane.active { animation: ulbraSemIn .45s var(--ulbra-ease); }
-@keyframes ulbraSemIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-.ulbra-sem__content .ulbra-sem__title { font-family: var(--ulbra-font-destaque); font-size: 1.7rem; font-weight: 700; color: var(--ulbra-verde-escuro); margin: 0 0 14px; padding-bottom: 12px; }
-.ulbra-sem__content .ulbra-sem__list li { padding: 12px 0 12px 22px; font-size: 1rem; color: var(--ulbra-verde-escuro); border-bottom: 1px solid rgba(13,54,52,.08); }
-.ulbra-sem__content .ulbra-sem__list li::before { top: 21px; width: 8px; height: 8px; background: var(--ulbra-verde); }
+@keyframes ulbraSemIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.ulbra-sem__content .ulbra-sem__title { font-family: var(--ulbra-font-destaque); font-size: 1.7rem; font-weight: 700; color: var(--ulbra-verde-escuro); margin: 0 0 10px; padding: 0; border: 0; }
+.ulbra-sem__content .ulbra-sem__list li { padding: 13px 0 13px 22px; font-size: 1rem; color: var(--ulbra-verde-escuro); border-bottom: 1px solid rgba(13,54,52,.08); }
+.ulbra-sem__content .ulbra-sem__list li::before { top: 22px; width: 7px; height: 7px; background: var(--ulbra-verde-claro); }
 .ulbra-sem__content .ulbra-sem__list li.is-gold::before { background: var(--ulbra-dourado); }
 @media (min-width: 768px) {
-  .ulbra-sem__content { padding: 36px 40px; }
-  .ulbra-sem__content .ulbra-sem__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+  .ulbra-sem__content .ulbra-sem__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; }
 }
 @media (min-width: 992px) {
   .ulbra-sem__tabs { flex-direction: row; align-items: flex-start; }
-  .ulbra-sem__nav { display: flex; flex-direction: column; width: 230px; flex: none; margin: 0 32px 0 0; gap: 8px; }
-  .ulbra-sem__tab { flex-direction: row; justify-content: flex-start; align-items: baseline; min-height: 0; padding: 14px 20px; }
-  .ulbra-sem__tab:hover { transform: translateX(4px); }
-  .ulbra-sem__tn { font-size: 1.6rem; min-width: 46px; }
-  .ulbra-sem__tl { font-size: .85rem; margin: 0 0 0 6px; }
-  .ulbra-sem__content { padding: 44px 48px; min-height: 100%; align-self: stretch; }
-  .ulbra-sem__content .ulbra-sem__title { font-size: 2.2rem; }
+  .ulbra-sem__nav { flex-direction: column; justify-content: flex-start; width: 210px; flex: none; margin: 0 64px 0 0; border-bottom: 0; border-left: 1px solid rgba(13,54,52,.15); }
+  .ulbra-sem__tab { padding: 11px 0 11px 26px; transition: color .25s, transform .25s var(--ulbra-ease); }
+  .ulbra-sem__tab:hover { transform: translateX(3px); }
+  .ulbra-sem__tab::after { left: -2px; right: auto; top: 0; bottom: 0; width: 3px; height: auto; transform: scaleY(0); }
+  .ulbra-sem__tab.active::after { transform: scaleY(1); }
+  .ulbra-sem__tn { font-size: 1.5rem; min-width: 38px; }
+  .ulbra-sem__tl { display: inline; }
+  .ulbra-sem__content .ulbra-sem__title { font-size: 2.2rem; margin-bottom: 14px; }
+  .ulbra-sem__content .ulbra-sem__list li { font-size: 1.05rem; padding: 15px 0 15px 22px; }
+  .ulbra-sem__content .ulbra-sem__list li::before { top: 24px; }
 }
-@media (min-width: 992px) { .ulbra-sem__content .ulbra-sem__list li { font-size: 1.05rem; padding: 15px 0 15px 22px; } .ulbra-sem__content .ulbra-sem__list li::before { top: 24px; } }
+.ulbra-sem__nav .ulbra-sem__tab, .ulbra-sem__nav .ulbra-sem__tab .ulbra-sem__tl { color: rgba(13,54,52,.42); }
+.ulbra-sem__nav .ulbra-sem__tab:hover, .ulbra-sem__nav .ulbra-sem__tab:hover .ulbra-sem__tl { color: var(--ulbra-verde); }
+.ulbra-sem__nav .ulbra-sem__tab.active, .ulbra-sem__nav .ulbra-sem__tab.active .ulbra-sem__tl { color: var(--ulbra-verde-escuro); }
+.ulbra-sem__nav .ulbra-sem__tab.active .ulbra-sem__tl { font-weight: 700; }
+.ulbra-sem__nav .ulbra-sem__tab.active { transform: none; }
