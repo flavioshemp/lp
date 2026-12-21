@@ -1412,3 +1412,39 @@
   font-size: .8125rem; font-weight: 500; letter-spacing: .06em; color: var(--ulbra-marrom) !important; text-decoration: none !important; transition: border-color .25s, color .25s, background .25s; }
 .ulbra-form__consultor:hover, .ulbra-form__consultor:focus-visible { border-color: var(--ulbra-verde-escuro); color: var(--ulbra-verde-escuro) !important; background: rgba(13,54,52,.04); }
 @media (max-width: 767.98px) { .ulbra-form__consultor { font-size: .75rem; } }
+/* Metodologia · tabela comparativa v2: cada tipo de aula com a mesma cor e ícone nas duas colunas; coluna Signature destacada de leve */
+.ulbra-cmp--v2 .ulbra-cmp__box { max-width: 860px; background: #fff; border: 1px solid rgba(13,54,52,.1); border-radius: 24px; padding: 8px 8px 8px; box-shadow: 0 30px 60px -40px rgba(13,54,52,.45); }
+.ulbra-cmp--v2 .ulbra-cmp__table { table-layout: fixed; }
+.ulbra-cmp--v2 .ulbra-cmp__table thead th:first-child { width: 24%; }
+.ulbra-cmp--v2 .ulbra-cmp__table th, .ulbra-cmp--v2 .ulbra-cmp__table td { padding: 14px 22px; border-bottom: 1px solid rgba(13,54,52,.08); }
+.ulbra-cmp--v2 .ulbra-cmp__table tbody tr:last-child th, .ulbra-cmp--v2 .ulbra-cmp__table tbody tr:last-child td { border-bottom: 0; }
+.ulbra-cmp--v2 .ulbra-cmp__table thead th { padding-top: 18px; padding-bottom: 16px; color: var(--ulbra-marrom); border-bottom: 1px solid rgba(13,54,52,.12); }
+.ulbra-cmp--v2 .ulbra-cmp__table thead th.is-sig { background: #FBF3E6; color: var(--ulbra-verde-escuro); border-radius: 16px 16px 0 0; border-bottom: 2px solid var(--ulbra-dourado); }
+.ulbra-cmp--v2 .ulbra-cmp__table td.is-sig { background: #FBF3E6; border-bottom-color: rgba(204,162,105,.22); }
+.ulbra-cmp--v2 .ulbra-cmp__table tbody tr:last-child td.is-sig { border-radius: 0 0 16px 16px; }
+.ulbra-cmp--v2 .ulbra-cmp__table tbody th { color: var(--ulbra-verde-escuro); font-weight: 600; }
+/* chips: mesma aparência em qualquer coluna */
+.ulbra-cmp--v2 .ulbra-cmp__chip, .ulbra-cmp--v2 .ulbra-cmp__table td .ulbra-cmp__chip { display: inline-flex; align-items: center; gap: 0; padding: 7px 14px 7px 10px; border: 1px solid transparent; border-radius: 999px; font-size: .88rem; font-weight: 600; line-height: 1.2; }
+.ulbra-cmp--v2 .ulbra-cmp__ico { flex: none; width: 16px; height: 16px; margin-right: 7px; }
+.ulbra-cmp--v2 .ulbra-cmp__table td .ulbra-cmp__chip.is-campus { background: var(--ulbra-verde-escuro); color: #fff; border-color: var(--ulbra-verde-escuro); }
+.ulbra-cmp--v2 .ulbra-cmp__table td .ulbra-cmp__chip.is-campus .ulbra-cmp__ico { color: var(--ulbra-areia); }
+.ulbra-cmp--v2 .ulbra-cmp__table td .ulbra-cmp__chip.is-vivo { background: var(--ulbra-areia); color: var(--ulbra-verde-escuro); border-color: var(--ulbra-areia); }
+.ulbra-cmp--v2 .ulbra-cmp__table td .ulbra-cmp__chip.is-vivo .ulbra-cmp__ico { color: var(--ulbra-verde); }
+.ulbra-cmp--v2 .ulbra-cmp__table td .ulbra-cmp__chip.is-casa { background: #fff; color: var(--ulbra-verde-escuro); border-color: rgba(4,90,82,.35); }
+.ulbra-cmp--v2 .ulbra-cmp__table td .ulbra-cmp__chip.is-casa .ulbra-cmp__ico { color: var(--ulbra-verde); }
+@media (max-width: 575.98px) {
+  .ulbra-cmp--v2 .ulbra-cmp__box { padding: 4px; border-radius: 18px; }
+  .ulbra-cmp--v2 .ulbra-cmp__table thead th:first-child { width: 25%; }
+  .ulbra-cmp--v2 .ulbra-cmp__table th, .ulbra-cmp--v2 .ulbra-cmp__table td { padding: 11px 6px; }
+  .ulbra-cmp--v2 .ulbra-cmp__table thead th { font-size: .62rem; letter-spacing: .05em; }
+  .ulbra-cmp--v2 .ulbra-cmp__table tbody th { font-size: .85rem; padding-left: 10px; }
+  .ulbra-cmp--v2 .ulbra-cmp__chip, .ulbra-cmp--v2 .ulbra-cmp__table td .ulbra-cmp__chip { padding: 5px 8px 5px 6px; font-size: .72rem; white-space: nowrap; }
+  .ulbra-cmp--v2 .ulbra-cmp__ico { width: 13px; height: 13px; margin-right: 4px; }
+}
+@media (max-width: 379.98px) {
+  .ulbra-cmp--v2 .ulbra-cmp__table th, .ulbra-cmp--v2 .ulbra-cmp__table td { padding-left: 4px; padding-right: 4px; }
+  .ulbra-cmp--v2 .ulbra-cmp__table tbody th { padding-left: 8px; font-size: .8rem; }
+  .ulbra-cmp--v2 .ulbra-cmp__chip, .ulbra-cmp--v2 .ulbra-cmp__table td .ulbra-cmp__chip { padding: 4px 7px 4px 5px; font-size: .68rem; }
+  .ulbra-cmp--v2 .ulbra-cmp__ico { width: 12px; height: 12px; margin-right: 3px; }
+}
+@media (max-width: 339.98px) { .ulbra-cmp--v2 .ulbra-cmp__box { padding: 2px; } .ulbra-cmp--v2 .ulbra-cmp__table thead th { font-size: .58rem; } }
