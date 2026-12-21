@@ -938,3 +938,8 @@
 /* Página de curso: título da seção "No campus" um pouco menor */
 .ulbra-page-curso .ulbra-cs2 .ulbra-h2 { font-size: clamp(1.9rem, 3.4vw, 2.75rem); line-height: 1.12; }
 .ulbra-areas__list { margin-bottom: 0; }
+/* Onde o biomédico trabalha: moldura dourada deslocada, igual à foto do "Para quem" na Home */
+.ulbra-trab__photo { position: relative; overflow: visible; isolation: isolate; border-radius: 0; box-shadow: none; }
+.ulbra-trab__photo::before { content: ""; position: absolute; left: -18px; top: 28px; right: 28px; bottom: -18px; border: 1.5px solid var(--ulbra-dourado); border-radius: 32px; z-index: -1; }
+.ulbra-trab__photo img { border-radius: 28px; box-shadow: 0 40px 70px -35px rgba(13,54,52,.6); }
+@media (max-width: 991.98px) { .ulbra-trab__photo { margin-left: 12px; } .ulbra-trab__photo::before { left: -12px; top: 18px; right: 18px; bottom: -12px; border-radius: 28px; } }
