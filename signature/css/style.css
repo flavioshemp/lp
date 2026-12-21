@@ -924,3 +924,16 @@
 .ulbra-veja .ulbra-veja__body .ulbra-btn:hover, .ulbra-veja .ulbra-veja__body .ulbra-btn.ulbra-btn--outline:hover,
 .ulbra-veja .ulbra-veja__body .ulbra-btn:focus-visible { background: var(--ulbra-verde-escuro); border-color: var(--ulbra-verde-escuro); color: var(--ulbra-areia); }
 @media (max-width: 767.98px) { .ulbra-veja__body .ulbra-btn { width: auto; } }
+/* Veja também: letra do botão igual ao nome do curso; cartão inteiro clicável */
+.ulbra-veja .ulbra-veja__body .ulbra-btn.ulbra-btn--outline { color: var(--ulbra-verde-escuro) !important; }
+.ulbra-veja__card { position: relative; cursor: pointer; }
+.ulbra-veja__body .ulbra-btn.stretched-link { position: static; }
+.ulbra-veja__body .ulbra-btn.stretched-link::after { z-index: 2; border-radius: 24px; }
+.ulbra-veja .ulbra-veja__card:hover .ulbra-btn.ulbra-btn--outline,
+.ulbra-veja .ulbra-veja__body .ulbra-btn.ulbra-btn--outline:hover,
+.ulbra-veja .ulbra-veja__body .ulbra-btn.ulbra-btn--outline:focus-visible { background: var(--ulbra-verde-escuro); border-color: var(--ulbra-verde-escuro); color: var(--ulbra-areia) !important; }
+.ulbra-veja__card:hover .ulbra-veja__name { color: var(--ulbra-verde); }
+.ulbra-veja__name { transition: color .3s; }
+.ulbra-veja__card:focus-within { outline: 2px solid var(--ulbra-dourado); outline-offset: 3px; }
+/* Página de curso: título da seção "No campus" um pouco menor */
+.ulbra-page-curso .ulbra-cs2 .ulbra-h2 { font-size: clamp(1.9rem, 3.4vw, 2.75rem); line-height: 1.12; }
