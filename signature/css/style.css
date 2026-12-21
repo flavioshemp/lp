@@ -539,3 +539,99 @@
   .ulbra-faq__head .ulbra-h2 { margin: 0; }
   .ulbra-footer__logo { display: block; width: 210px; margin: 0 auto 28px; }
 }
+
+/* =========================================================
+   PÁGINAS DE CURSO (Fase 2) — .ulbra-page-curso
+   ========================================================= */
+.ulbra-page-curso .ulbra-header { background: rgba(13,54,52,.96); box-shadow: 0 10px 30px -20px rgba(0,0,0,.6); }
+.ulbra-page-curso .ulbra-header::before { display: none; }
+.ulbra-page-curso .ulbra-brand img { height: 56px; filter: none; }
+@media (min-width: 992px) { .ulbra-page-curso .ulbra-brand img { height: 64px; } }
+.ulbra-page-curso .ulbra-header.is-solid .ulbra-brand img { height: 48px; }
+
+/* 1. Hero do curso */
+.ulbra-chero { position: relative; background: var(--ulbra-verde-escuro); color: #fff; overflow: hidden; padding-top: 88px; }
+.ulbra-chero__photo { position: relative; height: 320px; }
+.ulbra-chero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 30%; display: block;
+  -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%); mask-image: linear-gradient(180deg, #000 55%, transparent 100%); }
+.ulbra-chero__wrap { position: relative; z-index: 2; }
+.ulbra-chero__copy { position: relative; margin-top: -72px; padding-bottom: 64px; }
+.ulbra-chero__title { display: inline-block; padding-right: .08em; max-width: 100%; margin: 0 0 20px; font-weight: 800; letter-spacing: -.02em; line-height: 1; font-size: clamp(3rem, 9vw, 6.5rem);
+  background: linear-gradient(180deg, #F8DDB5 0%, var(--ulbra-areia) 35%, var(--ulbra-dourado) 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: var(--ulbra-areia); }
+.ulbra-chero__info { list-style: none; margin: 0 0 32px; padding: 0; display: flex; flex-wrap: wrap; }
+.ulbra-chero__info li { margin: 0 8px 8px 0; padding: 8px 16px; border: 1px solid rgba(245,206,153,.45); border-radius: 999px; font-size: .95rem; font-weight: 500; color: #fff; background: rgba(13,54,52,.35); }
+.ulbra-chero__info li:first-child { background: var(--ulbra-grad-ouro); color: var(--ulbra-verde-escuro); border-color: transparent; font-weight: 700; }
+@media (min-width: 992px) {
+  .ulbra-chero { min-height: 640px; display: flex; align-items: center; padding: 120px 0 80px; }
+  .ulbra-chero__photo { position: absolute; top: 0; right: 0; bottom: 0; width: 60%; height: auto; }
+  .ulbra-chero__photo img { -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 38%); mask-image: linear-gradient(90deg, transparent 0%, #000 38%); object-position: 50% 30%; }
+  .ulbra-chero__wrap { width: 100%; }
+  .ulbra-chero__copy { margin-top: 0; padding: 0; max-width: 680px; }
+  .ulbra-chero__title { font-size: clamp(4rem, 6.6vw, 6rem); }
+  .ulbra-chero__info { max-width: 520px; }
+}
+
+/* 2. No campus */
+.ulbra-cs2 { background: #fff; }
+.ulbra-cs2__list { list-style: none; margin: 0; padding: 0; }
+.ulbra-cs2__item { display: flex; align-items: flex-start; padding: 24px 26px; margin-bottom: 14px; background: var(--ulbra-creme); border-radius: 20px; border: 1px solid rgba(204,162,105,.3); transition: transform .3s var(--ulbra-ease), box-shadow .3s; }
+.ulbra-cs2__item:hover { transform: translateX(6px); box-shadow: 0 20px 34px -24px rgba(13,54,52,.4); }
+.ulbra-cs2__item p { margin: 0; font-size: 1.1rem; color: var(--ulbra-verde-escuro); }
+.ulbra-cs2__chev { flex: none; width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-right: 16px; margin-top: -4px; background: var(--ulbra-verde); color: var(--ulbra-areia); }
+@media (min-width: 992px) { .ulbra-cs2 .ulbra-head { position: sticky; top: calc(var(--ulbra-hdr) + 40px); } }
+
+/* 4. O que você vai estudar */
+.ulbra-sem { background: var(--ulbra-creme); }
+.ulbra-sem__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 768px) { .ulbra-sem__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1200px) { .ulbra-sem__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.ulbra-sem__card { background: #fff; border-radius: 22px; padding: 26px 24px 24px; border: 1px solid rgba(204,162,105,.3); position: relative; transition: transform .35s var(--ulbra-ease), box-shadow .35s, border-color .35s; }
+.ulbra-sem__card:hover { transform: translateY(-8px); box-shadow: 0 26px 40px -24px rgba(13,54,52,.4); border-color: var(--ulbra-dourado); }
+.ulbra-sem__title { font-size: 1.35rem; font-weight: 800; letter-spacing: -.01em; color: var(--ulbra-verde); margin: 0 0 14px; padding-bottom: 12px; border-bottom: 2px solid transparent; border-image: var(--ulbra-grad-ouro) 1; }
+.ulbra-sem__list { list-style: none; margin: 0; padding: 0; }
+.ulbra-sem__list li { position: relative; padding: 6px 0 6px 16px; font-size: .95rem; line-height: 1.45; color: #3a4a47; }
+.ulbra-sem__list li::before { content: ""; position: absolute; left: 0; top: 14px; width: 6px; height: 6px; border-radius: 50%; background: var(--ulbra-verde-claro); }
+.ulbra-sem__gold { color: var(--ulbra-marrom); font-weight: 700; }
+.ulbra-sem__list li:has(.ulbra-sem__gold)::before { background: var(--ulbra-dourado); }
+
+/* 5. Gold Curriculum (faixa escura) */
+.ulbra-cgold { background: radial-gradient(ellipse 70% 80% at 90% 0%, rgba(204,162,105,.18), transparent 60%), var(--ulbra-grad-verde); color: #fff; }
+.ulbra-cgold__box { display: flex; flex-wrap: wrap; align-items: center; }
+.ulbra-cgold__icon { width: 140px; height: auto; margin: 0 40px 24px 0; transform: rotate(-6deg); filter: drop-shadow(0 24px 28px rgba(0,0,0,.35)); animation: ulbraFloat 6s ease-in-out infinite; }
+.ulbra-cgold__text { flex: 1 1 480px; min-width: 0; }
+.ulbra-cgold .ulbra-h2 { margin-bottom: 16px; }
+.ulbra-cgold .ulbra-lead { color: #fff; margin-bottom: 28px; max-width: 60ch; }
+.ulbra-cgold__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
+.ulbra-cgold__list li { margin: 0 10px 10px 0; padding: 10px 18px; border-radius: 999px; background: var(--ulbra-grad-ouro); color: var(--ulbra-verde-escuro); font-weight: 700; font-size: .95rem; }
+
+/* 6. Onde trabalha */
+.ulbra-trab { background: #fff; }
+.ulbra-trab__photo { margin: 0 0 40px; border-radius: 28px; overflow: hidden; box-shadow: 0 40px 70px -35px rgba(13,54,52,.6); }
+.ulbra-trab__photo img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 55% 50%; }
+@media (max-width: 991.98px) { .ulbra-trab__photo img { aspect-ratio: 16 / 10; } }
+.ulbra-trab__list { list-style: none; margin: 24px 0 0; padding: 0; }
+.ulbra-trab__list li { display: flex; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid rgba(13,54,52,.1); font-size: 1.05rem; color: var(--ulbra-verde-escuro); }
+.ulbra-trab__chev { flex: none; color: var(--ulbra-dourado); margin: 2px 12px 0 0; display: inline-flex; }
+
+/* 8. Inscrição (foto do curso) */
+.ulbra-insc__photo--curso { background-image: url("../img/cursos/biomedicina-1.webp"); }
+
+/* 9. Veja também */
+.ulbra-veja { background: var(--ulbra-creme); }
+.ulbra-veja .ulbra-h2 { margin-bottom: 40px; }
+.ulbra-veja__grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+@media (min-width: 768px) { .ulbra-veja__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ulbra-veja__card { background: #fff; border-radius: 24px; overflow: hidden; border: 1px solid rgba(204,162,105,.3); display: flex; flex-direction: column; transition: transform .35s var(--ulbra-ease), box-shadow .35s; }
+.ulbra-veja__card:hover { transform: translateY(-8px); box-shadow: 0 30px 46px -26px rgba(13,54,52,.45); }
+.ulbra-veja__img { aspect-ratio: 3 / 2; overflow: hidden; }
+.ulbra-veja__img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s var(--ulbra-ease); }
+.ulbra-veja__card:hover .ulbra-veja__img img { transform: scale(1.05); }
+.ulbra-veja__body { padding: 24px; display: flex; flex-direction: column; align-items: flex-start; flex: 1; }
+.ulbra-veja__name { font-family: var(--ulbra-font-destaque); font-weight: 600; font-size: 1.75rem; color: var(--ulbra-verde-escuro); margin: 0 0 18px; }
+.ulbra-veja__body .ulbra-btn { margin-top: auto; }
+@media (max-width: 767.98px) {
+  .ulbra-chero__copy .ulbra-btns { flex-direction: column; }
+  .ulbra-veja__body .ulbra-btn { width: 100%; }
+  .ulbra-cgold__icon { width: 96px; margin-right: 0; }
+}
+@media (min-width: 576px) and (max-width: 991.98px) { .ulbra-chero__photo { height: 440px; } .ulbra-chero__photo img { object-position: 60% 20%; } }

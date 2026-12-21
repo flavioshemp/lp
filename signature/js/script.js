@@ -72,12 +72,14 @@
     $('.ulbra-dd.show > .dropdown-toggle').dropdown('toggle');
     closeMobileMenu();
 
-    if (fb && fb.indexOf('#area-') === 0) {           // área → abre a aba correspondente na Home
+    if (fb && fb.indexOf('#area-') === 0 && document.getElementById('cursos')) {           // área → abre a aba correspondente na Home
       $('a.ulbra-areas__tab[href="' + fb + '"]').tab('show');
       scrollToEl(document.getElementById('cursos'));
       return;
     }
     if (fb && document.querySelector(fb)) { scrollToEl(document.querySelector(fb)); return; }
+    var base = body.getAttribute('data-base');
+    if (fb && base) { window.location.href = base + fb; return; }   // página interna: destino provisório na Home
     if (unid) {                                       // unidade → pré-seleciona no formulário
       var sel = document.getElementById('f-unidade');
       for (var i = 0; i < sel.options.length; i++) { if (sel.options[i].text === unid) { sel.selectedIndex = i; } }
@@ -87,6 +89,12 @@
     showToast('[FASE 2] Página em desenvolvimento: ' + a.getAttribute('href'));
     if (window.console) console.info('[Ulbra Signature] Destino pendente (Fase 2):', a.getAttribute('href'));
   });
+
+  /* ---------- Home aberta com #area-… (vindo de uma página interna) ---------- */
+  if (/^#area-/.test(location.hash) && document.getElementById('cursos')) {
+    $('a.ulbra-areas__tab[href="' + location.hash + '"]').tab('show');
+    setTimeout(function () { scrollToEl(document.getElementById('cursos')); }, 300);
+  }
 
   /* ---------- Âncoras internas com compensação do cabeçalho ---------- */
   $(document).on('click', 'a[href^="#"]:not([data-toggle]):not([data-pending])', function (e) {
