@@ -1177,3 +1177,14 @@
 .ulbra-cmp__chip.is-campus { background: rgba(255,255,255,.75); }
 .ulbra-cmp__chip.is-casa { background: rgba(255,255,255,.95); }
 .ulbra-cmp__table td.is-sig .ulbra-cmp__chip.is-casa { background: rgba(145,186,163,.4); }
+/* Comparação: presencial só com contorno; coluna Signature escura para dar ênfase */
+.ulbra-cmp__table td:not(.is-sig) .ulbra-cmp__chip.is-campus { background: transparent; border: 1.5px solid rgba(13,54,52,.35); padding: 4.5px 12.5px; }
+.ulbra-cmp__table td.is-sig { background: var(--ulbra-verde-escuro); border-bottom-color: rgba(255,255,255,.08); }
+.ulbra-cmp__table thead th.is-sig { background: var(--ulbra-verde-escuro); }
+.ulbra-cmp__table td.is-sig .ulbra-cmp__chip.is-campus { background: var(--ulbra-grad-ouro); color: var(--ulbra-verde-escuro); }
+.ulbra-cmp__table td.is-sig .ulbra-cmp__chip.is-casa { background: rgba(145,186,163,.22); color: #fff; }
+.ulbra-cmp__table td.is-sig .ulbra-cmp__chip.is-vivo { background: transparent; border: 1.5px solid var(--ulbra-areia); color: var(--ulbra-areia); padding: 4.5px 12.5px; }
+.ulbra-cmp__box { padding-bottom: 10px; }
+@media (max-width: 575.98px) {
+  .ulbra-cmp__table td:not(.is-sig) .ulbra-cmp__chip.is-campus, .ulbra-cmp__table td.is-sig .ulbra-cmp__chip.is-vivo { padding: 3.5px 7.5px; }
+}
