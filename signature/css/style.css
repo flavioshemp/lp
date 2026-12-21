@@ -904,3 +904,9 @@
   filter: blur(24px); animation: ulbraVejaFlow 30s ease-in-out infinite alternate; }
 @media (prefers-reduced-motion: reduce) { .ulbra-page-curso .ulbra-sem::before { animation: none; } }
 .ulbra-sem__track--v2 .ulbra-sem__card { box-shadow: 0 22px 44px -28px rgba(13,54,52,.5); }
+/* O que você vai estudar — fundo neutro quente (tons do marrom/areia da marca bem diluídos) */
+.ulbra-page-curso .ulbra-sem { background: linear-gradient(180deg, #fff 0%, #FAF9F7 22%, #F1EEE9 58%, #E6E1D8 100%); }
+.ulbra-page-curso .ulbra-sem::before { background:
+    radial-gradient(34% 34% at 88% 22%, rgba(245,206,153,.28), transparent 70%),
+    radial-gradient(40% 40% at 10% 75%, rgba(145,186,163,.18), transparent 70%),
+    radial-gradient(42% 38% at 70% 96%, rgba(102,86,61,.12), transparent 70%); }
