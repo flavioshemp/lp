@@ -943,3 +943,10 @@
 .ulbra-trab__photo::before { content: ""; position: absolute; left: -18px; top: 28px; right: 28px; bottom: -18px; border: 1.5px solid var(--ulbra-dourado); border-radius: 32px; z-index: -1; }
 .ulbra-trab__photo img { border-radius: 28px; box-shadow: 0 40px 70px -35px rgba(13,54,52,.6); }
 @media (max-width: 991.98px) { .ulbra-trab__photo { margin-left: 12px; } .ulbra-trab__photo::before { left: -12px; top: 18px; right: 18px; bottom: -12px; border-radius: 28px; } }
+/* Onde o biomédico trabalha: itens no mesmo estilo da lista "Para quem" da Home */
+.ulbra-trab__list li { align-items: center; padding: 18px 0; border-bottom: 1px solid rgba(13,54,52,.12); font-size: 1.1rem; line-height: 1.5; transition: padding .3s var(--ulbra-ease); }
+.ulbra-trab__chev { width: 44px; height: 44px; border-radius: 50%; align-items: center; justify-content: center; margin: 0 18px 0 0; background: var(--ulbra-creme); color: var(--ulbra-verde); transition: background .3s, color .3s, transform .3s var(--ulbra-ease); }
+.ulbra-trab__chev .ulbra-ico-arrow { width: 18px; height: 18px; }
+.ulbra-trab__list li:hover { padding-left: 6px; }
+.ulbra-trab__list li:hover .ulbra-trab__chev { background: var(--ulbra-verde); color: var(--ulbra-areia); transform: translateX(4px); }
+@media (max-width: 767.98px) { .ulbra-trab__list li { font-size: 1.02rem; padding: 16px 0; } .ulbra-trab__chev { width: 40px; height: 40px; margin-right: 14px; } }
