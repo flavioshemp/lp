@@ -1143,3 +1143,20 @@
 .ulbra-proj__photo::before { border-color: rgba(245,206,153,.75); }
 .ulbra-proj .ulbra-lead { color: #fff; margin-bottom: 0; }
 @media (min-width: 992px) { .ulbra-proj__photo { margin-bottom: 0; } }
+/* Metodologia · Projetos em equipe com a foto de fundo */
+.ulbra-proj--bg { position: relative; overflow: hidden; background: var(--ulbra-verde-escuro); min-height: 620px; display: flex; align-items: center; }
+.ulbra-proj__bg, .ulbra-proj__bg img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ulbra-proj__bg img { object-fit: cover; object-position: 30% 35%; }
+.ulbra-proj--bg::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(270deg, rgba(13,54,52,.96) 0%, rgba(13,54,52,.88) 30%, rgba(13,54,52,.45) 55%, rgba(13,54,52,.1) 78%, rgba(13,54,52,.2) 100%); }
+.ulbra-proj__wrap { position: relative; z-index: 1; width: 100%; padding-top: 96px; padding-bottom: 96px; }
+.ulbra-proj--bg .ulbra-lead { color: #fff; margin-bottom: 0; }
+@media (min-width: 1400px) { .ulbra-proj--bg { min-height: 680px; } }
+@media (max-width: 991.98px) {
+  .ulbra-proj--bg { min-height: 0; display: block; }
+  .ulbra-proj__bg { height: 62%; }
+  .ulbra-proj__bg img { object-position: 40% 30%; }
+  .ulbra-proj--bg::after { background: linear-gradient(0deg, var(--ulbra-verde-escuro) 0%, var(--ulbra-verde-escuro) 42%, rgba(13,54,52,.55) 58%, rgba(13,54,52,0) 78%); }
+  .ulbra-proj__wrap { padding-top: 300px; padding-bottom: 64px; }
+}
+@media (max-width: 575.98px) { .ulbra-proj__bg { height: 360px; } .ulbra-proj__wrap { padding-top: 250px; } .ulbra-proj--bg::after { background: linear-gradient(0deg, var(--ulbra-verde-escuro) 0%, var(--ulbra-verde-escuro) calc(100% - 330px), rgba(13,54,52,.5) calc(100% - 200px), rgba(13,54,52,0) calc(100% - 90px)); } }
