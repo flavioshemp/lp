@@ -1168,3 +1168,12 @@
   .ulbra-proj__bg img { object-position: 35% 40%; }
   .ulbra-proj--bg::after { background: linear-gradient(270deg, rgba(13,54,52,.9) 0%, rgba(13,54,52,.7) 30%, rgba(13,54,52,.25) 50%, rgba(13,54,52,0) 68%); }
 }
+/* Comparação: fundo branco e tabela em verde-sálvia claro */
+.ulbra-cmp { background: #fff; }
+.ulbra-cmp::before { display: none; }
+.ulbra-cmp__box { background: linear-gradient(180deg, rgba(145,186,163,.28), rgba(145,186,163,.18)); border: 1px solid rgba(4,90,82,.12); box-shadow: 0 30px 60px -40px rgba(13,54,52,.45); }
+.ulbra-cmp__table th, .ulbra-cmp__table td { border-bottom-color: rgba(13,54,52,.1); }
+.ulbra-cmp__table td.is-sig { background: rgba(255,255,255,.7); }
+.ulbra-cmp__chip.is-campus { background: rgba(255,255,255,.75); }
+.ulbra-cmp__chip.is-casa { background: rgba(255,255,255,.95); }
+.ulbra-cmp__table td.is-sig .ulbra-cmp__chip.is-casa { background: rgba(145,186,163,.4); }
