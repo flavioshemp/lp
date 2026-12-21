@@ -1160,3 +1160,11 @@
   .ulbra-proj__wrap { padding-top: 300px; padding-bottom: 64px; }
 }
 @media (max-width: 575.98px) { .ulbra-proj__bg { height: 360px; } .ulbra-proj__wrap { padding-top: 250px; } .ulbra-proj--bg::after { background: linear-gradient(0deg, var(--ulbra-verde-escuro) 0%, var(--ulbra-verde-escuro) calc(100% - 330px), rgba(13,54,52,.5) calc(100% - 200px), rgba(13,54,52,0) calc(100% - 90px)); } }
+/* Duas noites (sem foto): título à esquerda, linha do tempo à direita */
+@media (min-width: 992px) { .ulbra-met2__title { position: sticky; top: calc(var(--ulbra-hdr, 80px) + 40px); margin-top: 18px; } .ulbra-modos { margin-top: 0; } }
+/* Projetos em equipe: foto menos ampliada (ocupa a parte esquerda e funde no verde) */
+@media (min-width: 992px) {
+  .ulbra-proj__bg { width: 70%; right: auto; -webkit-mask-image: linear-gradient(90deg, #000 62%, transparent 100%); mask-image: linear-gradient(90deg, #000 62%, transparent 100%); }
+  .ulbra-proj__bg img { object-position: 35% 40%; }
+  .ulbra-proj--bg::after { background: linear-gradient(270deg, rgba(13,54,52,.9) 0%, rgba(13,54,52,.7) 30%, rgba(13,54,52,.25) 50%, rgba(13,54,52,0) 68%); }
+}
