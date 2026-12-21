@@ -1362,3 +1362,11 @@
 }
 @media (max-width: 379.98px) { .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) { height: 340px; } }
 @media (max-width: 339.98px) { .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) { height: 390px; } }
+/* Página Gold no celular: mesma altura da Home; o cartão aberto cresce para mostrar todo o texto */
+@media (max-width: 767.98px) {
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) { height: 214px; align-self: start; }
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home).is-open { height: auto; min-height: 214px; }
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home).is-open .ulbra-gflip__back { position: relative; inset: auto; min-height: 214px; overflow: visible; }
+}
+@media (max-width: 379.98px) { .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) { height: 214px; } }
+@media (max-width: 339.98px) { .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) { height: 230px; } }
