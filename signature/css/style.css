@@ -1370,3 +1370,8 @@
 }
 @media (max-width: 379.98px) { .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) { height: 214px; } }
 @media (max-width: 339.98px) { .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) { height: 230px; } }
+/* Gold · CTA final: INSCREVA-SE só sublinhado, fundo transparente, texto amarelo */
+.ulbra-rotina--gold .ulbra-rotina__copy .ulbra-btn { background: transparent; border: 0; box-shadow: none; min-height: 0; padding: 6px 0; border-radius: 0;
+  color: var(--ulbra-areia) !important; font-size: .9rem; letter-spacing: .14em; text-decoration: underline !important; text-decoration-color: var(--ulbra-areia); text-decoration-thickness: 2px; text-underline-offset: 8px; transition: text-underline-offset .25s, color .25s; }
+.ulbra-rotina--gold .ulbra-rotina__copy .ulbra-btn:hover, .ulbra-rotina--gold .ulbra-rotina__copy .ulbra-btn:focus-visible { transform: none; color: #fff !important; text-underline-offset: 11px; }
+@media (max-width: 767.98px) { .ulbra-rotina--gold .ulbra-rotina__copy .ulbra-btn { width: auto; } }
