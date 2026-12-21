@@ -1088,3 +1088,13 @@
   .ulbra-quando__icon { width: 130px; margin: 0 0 24px; }
   .ulbra-quando .ulbra-h2::after { margin-left: auto; margin-right: auto; }
 }
+/* Páginas institucionais: hero ocupando a tela, como na Home, com o detalhe dourado no canto */
+.ulbra-chero--page .ulbra-chero__deco { position: absolute; left: 0; bottom: 0; z-index: 3; width: clamp(120px, 14vw, 230px); height: auto; pointer-events: none; }
+@media (max-width: 991.98px) { .ulbra-chero--page .ulbra-chero__deco { display: none; } }
+@media (min-width: 992px) {
+  .ulbra-chero.ulbra-chero--page { min-height: max(640px, min(100vh, 56vw)); padding: 120px 0 96px; }
+  .ulbra-chero--page .ulbra-chero__photo { width: 66%; }
+}
+@media (max-width: 991.98px) {
+  .ulbra-chero--page .ulbra-chero__photo { height: 56vh; min-height: 340px; max-height: 560px; }
+}
