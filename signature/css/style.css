@@ -1375,3 +1375,9 @@
   color: var(--ulbra-areia) !important; font-size: .9rem; letter-spacing: .14em; text-decoration: underline !important; text-decoration-color: var(--ulbra-areia); text-decoration-thickness: 2px; text-underline-offset: 8px; transition: text-underline-offset .25s, color .25s; }
 .ulbra-rotina--gold .ulbra-rotina__copy .ulbra-btn:hover, .ulbra-rotina--gold .ulbra-rotina__copy .ulbra-btn:focus-visible { transform: none; color: #fff !important; text-underline-offset: 11px; }
 @media (max-width: 767.98px) { .ulbra-rotina--gold .ulbra-rotina__copy .ulbra-btn { width: auto; } }
+/* Metodologia · hero: frase em Inter branca + "Ulbra Signature" grande em Playfair amarelo; apoio maior */
+.ulbra-chero__big { display: inline-block; font-size: 1.5em; line-height: 1.02; white-space: nowrap; }
+.ulbra-page-met .ulbra-chero__inter { font-size: .62em; margin-bottom: .1em; }
+.ulbra-page-met .ulbra-chero__lead { font-size: 1.3rem; line-height: 1.55; max-width: 560px; }
+@media (min-width: 992px) { .ulbra-page-met .ulbra-chero--page .ulbra-chero__copy { max-width: 720px; } .ulbra-page-met .ulbra-chero__lead { font-size: 1.45rem; } }
+@media (max-width: 575.98px) { .ulbra-chero__big { font-size: 1.32em; white-space: normal; } .ulbra-page-met .ulbra-chero__lead { font-size: 1.15rem; } }
