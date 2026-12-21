@@ -849,3 +849,5 @@
 .ulbra-sem__track--v2 .ulbra-sem__card:hover { transform: translateZ(0) scale(1.06); box-shadow: 0 36px 60px -30px rgba(13,54,52,.55); z-index: 2; }
 .ulbra-sem__track--v2 .ulbra-sem__card, .ulbra-sem__track--v2 .ulbra-sem__card * { transition-property: transform, box-shadow; }
 @media (prefers-reduced-motion: reduce) { .ulbra-sem__track--v2 .ulbra-sem__card:hover { transform: none; } }
+.ulbra-sem__track--v2 .ulbra-sem__list li.is-gold,
+.ulbra-sem__track--v2 .ulbra-sem__card:hover .ulbra-sem__list li.is-gold { background: rgba(245,206,153,.18); }
