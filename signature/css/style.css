@@ -806,3 +806,10 @@
 .ulbra-page-curso .ulbra-insc::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: linear-gradient(90deg, rgba(13,54,52,.85) 0%, rgba(13,54,52,.55) 45%, rgba(13,54,52,0) 75%); }
 @media (max-width: 991.98px) { .ulbra-page-curso .ulbra-insc::before { background: linear-gradient(180deg, rgba(13,54,52,.85) 0%, rgba(13,54,52,.4) 50%, rgba(13,54,52,0) 80%); } }
 .ulbra-page-curso .ulbra-insc > .container { position: relative; z-index: 1; }
+/* Inscrição (página de curso): foto mais evidente, contraste garantido pela camada verde só atrás do texto */
+.ulbra-page-curso .ulbra-insc__photo { width: 100%; opacity: .55; background-position: 50% 30%; -webkit-mask-image: none; mask-image: none; filter: saturate(.9); }
+.ulbra-page-curso .ulbra-insc::before { background: linear-gradient(180deg, rgba(13,54,52,.9) 0%, rgba(13,54,52,.7) 35%, rgba(13,54,52,.35) 60%, rgba(13,54,52,.55) 100%); }
+@media (min-width: 992px) {
+  .ulbra-page-curso .ulbra-insc__photo { opacity: .9; background-position: 70% 35%; }
+  .ulbra-page-curso .ulbra-insc::before { background: linear-gradient(90deg, rgba(13,54,52,.94) 0%, rgba(13,54,52,.82) 30%, rgba(13,54,52,.4) 55%, rgba(13,54,52,.15) 75%, rgba(13,54,52,.35) 100%); }
+}
