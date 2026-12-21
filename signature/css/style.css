@@ -842,3 +842,10 @@
 .ulbra-sem__track--v2 .ulbra-sem__gold,
 .ulbra-sem__track--v2 .ulbra-sem__card:hover .ulbra-sem__gold { color: var(--ulbra-marrom); font-weight: 600; }
 .ulbra-sem__track--v2 { padding-top: 16px; }
+/* Semestres v2: zoom no hover (sem translate, para o texto não tremer) */
+.ulbra-sem__track--v2 { padding-top: 28px; padding-bottom: 40px; }
+.ulbra-sem__track--v2 .ulbra-sem__card { transform: translateZ(0) scale(1); transform-origin: 50% 50%; backface-visibility: hidden; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s cubic-bezier(.2,.7,.2,1); }
+.ulbra-sem__track--v2 .ulbra-sem__card:hover { transform: translateZ(0) scale(1.06); box-shadow: 0 36px 60px -30px rgba(13,54,52,.55); z-index: 2; }
+.ulbra-sem__track--v2 .ulbra-sem__card, .ulbra-sem__track--v2 .ulbra-sem__card * { transition-property: transform, box-shadow; }
+@media (prefers-reduced-motion: reduce) { .ulbra-sem__track--v2 .ulbra-sem__card:hover { transform: none; } }
