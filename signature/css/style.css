@@ -910,3 +910,12 @@
     radial-gradient(34% 34% at 88% 22%, rgba(245,206,153,.28), transparent 70%),
     radial-gradient(40% 40% at 10% 75%, rgba(145,186,163,.18), transparent 70%),
     radial-gradient(42% 38% at 70% 96%, rgba(102,86,61,.12), transparent 70%); }
+/* Página de curso: abertura mais compacta para a 2ª seção aparecer na primeira dobra */
+@media (min-width: 992px) {
+  .ulbra-chero { min-height: clamp(480px, calc(100vh - 230px), 600px); padding: 112px 0 48px; }
+  .ulbra-page-curso .ulbra-cs2 { padding-top: 56px; }
+}
+@media (max-width: 991.98px) {
+  .ulbra-chero__copy { padding-bottom: 40px; }
+  .ulbra-page-curso .ulbra-cs2 { padding-top: 40px; }
+}
