@@ -1347,3 +1347,18 @@
 }
 @media (max-width: 379.98px) { .ulbra-gflip--home { height: 248px; } .ulbra-gflip--home .ulbra-gflip__text { font-size: .78rem; } .ulbra-gflip--home .ulbra-gflip__back { padding: 12px 12px; } }
 @media (max-width: 339.98px) { .ulbra-gflip--home { height: 280px; } }
+/* Página Gold: duas colunas também no celular */
+@media (max-width: 767.98px) {
+  .ulbra-gcards.ulbra-gflips { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) { height: 300px; border-radius: 20px; }
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) .ulbra-gflip__front { padding: 14px 10px 30px; }
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) .ulbra-gflip__icon { width: 58px; height: 58px; margin-bottom: 12px; }
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) .ulbra-gflip__icon svg { width: 28px; height: 28px; }
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) .ulbra-gflip__title { font-size: 1rem; line-height: 1.25; }
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) .ulbra-gflip__more { bottom: 14px; font-size: .6rem; letter-spacing: .12em; }
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) .ulbra-gflip__back { padding: 14px 13px; justify-content: flex-start; }
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) .ulbra-gflip__btitle { font-size: .92rem; margin-bottom: 6px; }
+  .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) .ulbra-gflip__text { font-size: .78rem; line-height: 1.45; }
+}
+@media (max-width: 379.98px) { .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) { height: 340px; } }
+@media (max-width: 339.98px) { .ulbra-gflips .ulbra-gflip:not(.ulbra-gflip--home) { height: 390px; } }
