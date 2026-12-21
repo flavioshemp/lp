@@ -1315,3 +1315,6 @@
 .ulbra-gflip--home .ulbra-gflip__btitle { font-size: 1.15rem; }
 .ulbra-gflip--home .ulbra-gflip__text { font-size: .98rem; }
 @media (min-width: 992px) { .ulbra-gflips--home { margin-top: 8px; } }
+/* Home · Gold: medalha dourada no lugar do certificado */
+.ulbra-gold__medal { width: 120px; height: auto; transform: none; filter: drop-shadow(0 14px 18px rgba(102,86,61,.3)); }
+@media (max-width: 991.98px) { .ulbra-gold__medal { width: 96px; } }
