@@ -550,10 +550,11 @@
 .ulbra-page-curso .ulbra-header.is-solid .ulbra-brand img { height: 48px; }
 
 /* 1. Hero do curso */
-.ulbra-chero { position: relative; background: var(--ulbra-verde-escuro); color: #fff; overflow: hidden; padding-top: 88px; }
+.ulbra-chero { position: relative; background: radial-gradient(ellipse 60% 70% at 15% 40%, rgba(4,90,82,.55), transparent 70%), var(--ulbra-verde-escuro); color: #fff; overflow: hidden; padding-top: 88px; }
 .ulbra-chero__photo { position: relative; height: 320px; }
 .ulbra-chero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 30%; display: block;
-  -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 100%); mask-image: linear-gradient(180deg, #000 55%, transparent 100%); }
+  -webkit-mask-image: linear-gradient(180deg, #000 30%, rgba(0,0,0,.85) 45%, rgba(0,0,0,.55) 62%, rgba(0,0,0,.25) 78%, rgba(0,0,0,.07) 91%, transparent 100%);
+          mask-image: linear-gradient(180deg, #000 30%, rgba(0,0,0,.85) 45%, rgba(0,0,0,.55) 62%, rgba(0,0,0,.25) 78%, rgba(0,0,0,.07) 91%, transparent 100%); }
 .ulbra-chero__wrap { position: relative; z-index: 2; }
 .ulbra-chero__copy { position: relative; margin-top: -72px; padding-bottom: 64px; }
 .ulbra-chero__title { display: inline-block; padding-right: .08em; max-width: 100%; margin: 0 0 18px; font-family: var(--ulbra-font-destaque); font-weight: 700; letter-spacing: -.01em; line-height: 1.02; font-size: clamp(3.25rem, 10vw, 6.5rem);
@@ -561,12 +562,14 @@
 .ulbra-chero__info { margin: 0 0 32px; }
 .ulbra-chero__meta { margin: 0 0 22px; font-size: .9rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--ulbra-verde-claro); display: flex; flex-wrap: wrap; align-items: center; }
 .ulbra-chero__sep { margin: 0 .7em; color: var(--ulbra-dourado); letter-spacing: 0; }
-.ulbra-chero__destaque { margin: 0; display: flex; align-items: center; font-family: var(--ulbra-font-destaque); font-style: italic; font-weight: 500; font-size: clamp(1.35rem, 2.4vw, 1.9rem); line-height: 1.2; color: #fff; }
-.ulbra-chero__dbar { flex: none; width: 44px; height: 2px; margin-right: 16px; background: var(--ulbra-grad-ouro); border-radius: 2px; }
+.ulbra-chero__destaque { margin: 0; font-family: var(--ulbra-font-destaque); font-style: italic; font-weight: 500; font-size: clamp(1.35rem, 2.4vw, 1.9rem); line-height: 1.2; color: #fff; }
 @media (min-width: 992px) {
   .ulbra-chero { min-height: 640px; display: flex; align-items: center; padding: 120px 0 80px; }
   .ulbra-chero__photo { position: absolute; top: 0; right: 0; bottom: 0; width: 60%; height: auto; }
-  .ulbra-chero__photo img { -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 38%); mask-image: linear-gradient(90deg, transparent 0%, #000 38%); object-position: 50% 30%; }
+  .ulbra-chero__photo { width: 68%; }
+  .ulbra-chero__photo img { object-position: 50% 30%;
+    -webkit-mask-image: radial-gradient(ellipse 95% 135% at 92% 45%, #000 38%, rgba(0,0,0,.8) 52%, rgba(0,0,0,.45) 66%, rgba(0,0,0,.15) 80%, transparent 94%);
+            mask-image: radial-gradient(ellipse 95% 135% at 92% 45%, #000 38%, rgba(0,0,0,.8) 52%, rgba(0,0,0,.45) 66%, rgba(0,0,0,.15) 80%, transparent 94%); }
   .ulbra-chero__wrap { width: 100%; }
   .ulbra-chero__copy { margin-top: 0; padding: 0; max-width: 680px; }
   .ulbra-chero__title { font-size: clamp(4rem, 6.6vw, 6rem); }
