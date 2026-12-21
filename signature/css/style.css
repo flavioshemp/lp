@@ -1302,3 +1302,16 @@
   .ulbra-quando__b { border-left: 0; }
 }
 .ulbra-quando__b { font-size: .82em; line-height: 1.55; }
+/* Home · Gold Curriculum: mesmos cartões da página Gold (ícone + título, conteúdo no hover/toque) */
+.ulbra-gflips--home { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 16px; counter-reset: none; }
+@media (min-width: 576px) { .ulbra-gflips--home { grid-template-columns: 1fr 1fr; gap: 18px; } }
+.ulbra-gflip--home { height: 250px; border-top: 0; padding: 0; }
+.ulbra-gflip--home::before { display: none; }
+.ulbra-gflip--home .ulbra-gflip__icon { width: 76px; height: 76px; margin-bottom: 16px; }
+.ulbra-gflip--home .ulbra-gflip__icon svg { width: 36px; height: 36px; }
+.ulbra-gflip--home .ulbra-gflip__title { font-size: 1.2rem; }
+.ulbra-gflip--home .ulbra-gflip__more { bottom: 18px; }
+.ulbra-gflip--home .ulbra-gflip__back { padding: 24px 26px; }
+.ulbra-gflip--home .ulbra-gflip__btitle { font-size: 1.15rem; }
+.ulbra-gflip--home .ulbra-gflip__text { font-size: .98rem; }
+@media (min-width: 992px) { .ulbra-gflips--home { margin-top: 8px; } }
