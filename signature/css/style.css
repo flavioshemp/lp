@@ -1391,3 +1391,7 @@
   color: var(--ulbra-areia) !important; font-size: .875rem; letter-spacing: .06em; text-decoration: none !important; transition: background .25s, color .25s, transform .25s var(--ulbra-ease); }
 .ulbra-rotina--outline .ulbra-rotina__copy .ulbra-btn:hover, .ulbra-rotina--outline .ulbra-rotina__copy .ulbra-btn:focus-visible { background: var(--ulbra-areia); color: var(--ulbra-verde-escuro) !important; transform: translateY(-2px); }
 @media (max-width: 767.98px) { .ulbra-rotina--outline .ulbra-rotina__copy .ulbra-btn, .ulbra-rotina--gold .ulbra-rotina__copy .ulbra-btn { width: auto; } }
+/* Menu · página atual: sublinhado fixo e fonte mais pesada */
+.ulbra-menu__list > .nav-item > .nav-link.is-current { font-weight: 700; }
+.ulbra-menu__list > .nav-item > .nav-link.is-current::before { transform: scaleX(1); height: 2px; }
+@media (max-width: 991.98px) { .ulbra-menu__list > .nav-item > .nav-link.is-current { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; } }
