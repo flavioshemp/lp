@@ -1240,3 +1240,21 @@
 /* Título em duas partes: frase em Inter + "Gold Curriculum" em Playfair dourado escuro */
 .ulbra-h2__inter { display: block; font-family: var(--ulbra-font-base); font-weight: 600; font-size: .5em; letter-spacing: -.01em; line-height: 1.3; color: var(--ulbra-verde-escuro); margin-bottom: .15em; }
 .ulbra-h2__gold { display: inline-block; padding-bottom: .08em; background: linear-gradient(180deg, #CCA269 0%, #A88850 55%, #66563D 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: #8C7346; }
+/* Gold · Quando você faz — fundo claro, ícone integrado ao texto e CTA */
+.ulbra-quando { background: linear-gradient(180deg, #fff 0%, #FDFAF5 60%, #FBF5EC 100%); }
+.ulbra-quando::before { background: radial-gradient(34% 40% at 12% 30%, rgba(145,186,163,.28), transparent 70%), radial-gradient(30% 36% at 88% 70%, rgba(245,206,153,.35), transparent 70%); filter: blur(24px); }
+.ulbra-quando__box { position: relative; max-width: 980px; margin: 0 auto; display: flex; align-items: center; background: #fff; border-radius: 36px; padding: 48px 56px; border: 1px solid rgba(204,162,105,.3); box-shadow: 0 40px 80px -50px rgba(13,54,52,.45); overflow: hidden; }
+.ulbra-quando__box::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; border: 1.5px solid rgba(204,162,105,.35); pointer-events: none; }
+.ulbra-quando__media { position: relative; flex: none; width: 220px; height: 220px; margin-right: 52px; display: flex; align-items: center; justify-content: center; }
+.ulbra-quando__halo { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 40% 35%, rgba(145,186,163,.45), rgba(145,186,163,.16) 62%, rgba(145,186,163,0) 72%); }
+.ulbra-quando__halo::after { content: ""; position: absolute; inset: 14px; border-radius: 50%; border: 1.5px dashed rgba(4,90,82,.25); animation: ulbraSpin 40s linear infinite; }
+@keyframes ulbraSpin { to { transform: rotate(360deg); } }
+.ulbra-quando__media .ulbra-quando__icon { position: relative; width: 150px; margin: 0; }
+.ulbra-quando__text .ulbra-lead { font-size: 1.2rem; margin-bottom: 26px; }
+@media (prefers-reduced-motion: reduce) { .ulbra-quando__halo::after { animation: none; } }
+@media (max-width: 767.98px) {
+  .ulbra-quando__box { flex-direction: column; text-align: center; padding: 36px 24px 40px; border-radius: 28px; }
+  .ulbra-quando__media { width: 170px; height: 170px; margin: 0 0 20px; }
+  .ulbra-quando__media .ulbra-quando__icon { width: 116px; }
+  .ulbra-quando__text .ulbra-btn { width: 100%; }
+}
