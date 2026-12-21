@@ -1098,3 +1098,6 @@
 @media (max-width: 991.98px) {
   .ulbra-chero--page .ulbra-chero__photo { height: 56vh; min-height: 340px; max-height: 560px; }
 }
+/* Hero das páginas: trecho em branco e espaço para as descendentes (g, p) não cortarem */
+.ulbra-chero--page .ulbra-chero__title { padding-bottom: .14em; margin-bottom: 8px; }
+.ulbra-chero__white { color: #fff; -webkit-text-fill-color: #fff; background: none; }
