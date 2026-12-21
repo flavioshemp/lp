@@ -96,6 +96,18 @@
     setTimeout(function () { scrollToEl(document.getElementById('cursos')); }, 300);
   }
 
+  /* ---------- Cartões do Gold Curriculum: toque abre/fecha (telas sem hover) ---------- */
+  document.querySelectorAll('[data-flip]').forEach(function (card) {
+    card.addEventListener('click', function () {
+      var open = !card.classList.contains('is-open');
+      document.querySelectorAll('[data-flip].is-open').forEach(function (c) { c.classList.remove('is-open'); });
+      if (open) card.classList.add('is-open');
+    });
+    card.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); card.click(); }
+    });
+  });
+
   /* ---------- Carrossel horizontal (semestres) ---------- */
   document.querySelectorAll('[data-carousel]').forEach(function (track) {
     var wrap = track.parentNode;

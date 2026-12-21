@@ -1198,3 +1198,35 @@
 }
 @media (max-width: 575.98px) { .ulbra-chero--page .ulbra-chero__deco { width: 78px; } .ulbra-chero--page .ulbra-chero__copy { padding-bottom: 88px; } }
 @media (max-width: 991.98px) { .ulbra-chero--page .ulbra-chero__deco { width: 130px; } .ulbra-chero--page .ulbra-chero__copy { padding-bottom: 120px; } } @media (max-width: 575.98px) { .ulbra-chero--page .ulbra-chero__deco { width: 104px; } .ulbra-chero--page .ulbra-chero__copy { padding-bottom: 100px; } }
+
+/* Gold · O que você aprende — cartões com ícone + título; conteúdo revelado no hover/toque */
+.ulbra-gflip { position: relative; height: 300px; border-radius: 26px; overflow: hidden; cursor: pointer; outline: none; isolation: isolate;
+  background: #fff; box-shadow: 0 22px 44px -30px rgba(13,54,52,.45); transform: translateZ(0); -webkit-font-smoothing: antialiased;
+  transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s; }
+.ulbra-gflip:focus-visible { box-shadow: 0 0 0 3px var(--ulbra-dourado), 0 22px 44px -30px rgba(13,54,52,.45); }
+.ulbra-gflip__front { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 28px; transition: opacity .35s, transform .5s cubic-bezier(.2,.7,.2,1); }
+.ulbra-gflip__icon { width: 92px; height: 92px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 22px;
+  background: var(--ulbra-grad-ouro); color: var(--ulbra-verde-escuro); box-shadow: 0 18px 30px -16px rgba(102,86,61,.8), inset 0 2px 0 rgba(255,255,255,.45); transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+.ulbra-gflip__icon svg { width: 44px; height: 44px; }
+.ulbra-gflip__title { margin: 0; font-family: var(--ulbra-font-destaque); font-weight: 600; font-size: 1.75rem; color: var(--ulbra-verde-escuro); }
+.ulbra-gflip__hint { position: absolute; bottom: 22px; left: 50%; width: 30px; height: 30px; margin-left: -15px; border-radius: 50%; border: 1.5px solid rgba(204,162,105,.8); }
+.ulbra-gflip__hint::before, .ulbra-gflip__hint::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.5px; margin: -.75px 0 0 -6px; background: var(--ulbra-dourado); }
+.ulbra-gflip__hint::after { transform: rotate(90deg); }
+.ulbra-gflip__back { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; justify-content: center; padding: 30px 32px; overflow: auto;
+  background: radial-gradient(ellipse 80% 70% at 100% 0%, rgba(204,162,105,.22), transparent 60%), var(--ulbra-grad-verde); color: #fff;
+  clip-path: circle(0% at 50% 38%); transition: clip-path .6s cubic-bezier(.65,0,.35,1); }
+.ulbra-gflip__btitle { margin: 0 0 10px; font-family: var(--ulbra-font-destaque); font-weight: 600; font-size: 1.45rem; color: var(--ulbra-areia); opacity: 0; transform: translateY(10px); transition: opacity .35s .15s, transform .45s .15s; }
+.ulbra-gflip__text { margin: 0; font-size: 1rem; line-height: 1.6; color: #fff; opacity: 0; transform: translateY(14px); transition: opacity .35s .22s, transform .45s .22s; }
+/* estado aberto: hover (mouse), foco (teclado) ou toque */
+@media (hover: hover) {
+  .ulbra-gflip:hover { transform: translateZ(0) scale(1.03); box-shadow: 0 34px 56px -30px rgba(13,54,52,.6); }
+  .ulbra-gflip:hover .ulbra-gflip__back { clip-path: circle(150% at 50% 38%); }
+  .ulbra-gflip:hover .ulbra-gflip__icon { transform: scale(1.15) rotate(-8deg); }
+  .ulbra-gflip:hover .ulbra-gflip__btitle, .ulbra-gflip:hover .ulbra-gflip__text { opacity: 1; transform: none; }
+}
+.ulbra-gflip.is-open .ulbra-gflip__back, .ulbra-gflip:focus-visible .ulbra-gflip__back { clip-path: circle(150% at 50% 38%); }
+.ulbra-gflip.is-open .ulbra-gflip__btitle, .ulbra-gflip.is-open .ulbra-gflip__text,
+.ulbra-gflip:focus-visible .ulbra-gflip__btitle, .ulbra-gflip:focus-visible .ulbra-gflip__text { opacity: 1; transform: none; }
+@media (min-width: 768px) and (max-width: 1199.98px) { .ulbra-gflip { height: 330px; } }
+@media (max-width: 767.98px) { .ulbra-gflip { height: 290px; } .ulbra-gflip__icon { width: 80px; height: 80px; } .ulbra-gflip__icon svg { width: 38px; height: 38px; } .ulbra-gflip__back { padding: 26px 24px; } }
+@media (prefers-reduced-motion: reduce) { .ulbra-gflip__back { transition: none; } }
