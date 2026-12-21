@@ -1288,3 +1288,16 @@
 .ulbra-quando__title { font-weight: 600; font-size: clamp(1.4rem, 2.3vw, 1.85rem); margin-bottom: 10px; }
 @media (min-width: 992px) { .ulbra-gold-dis { padding-bottom: 56px; } .ulbra-quando { padding-top: 24px; padding-bottom: 104px; } }
 .ulbra-rotina__mix { font-weight: 400; }
+/* Gold · Quando você faz: frase em duas partes com divisor dourado (mesmo tamanho de fonte) */
+.ulbra-quando__box { max-width: 860px; }
+.ulbra-quando__duo { display: flex; align-items: center; justify-content: center; max-width: none; margin: 18px auto 30px; }
+.ulbra-quando__a, .ulbra-quando__b { flex: 1 1 0; }
+.ulbra-quando__a { text-align: right; padding-right: 28px; }
+.ulbra-quando__b { text-align: left; padding-left: 28px; border-left: 2px solid var(--ulbra-dourado); }
+.ulbra-quando__a strong { color: var(--ulbra-verde-escuro); font-weight: 700; }
+@media (max-width: 767.98px) {
+  .ulbra-quando__duo { flex-direction: column; }
+  .ulbra-quando__a, .ulbra-quando__b { text-align: center; padding: 0; }
+  .ulbra-quando__a { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 2px solid var(--ulbra-dourado); }
+  .ulbra-quando__b { border-left: 0; }
+}
