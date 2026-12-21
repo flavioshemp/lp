@@ -950,3 +950,5 @@
 .ulbra-trab__list li:hover { padding-left: 6px; }
 .ulbra-trab__list li:hover .ulbra-trab__chev { background: var(--ulbra-verde); color: var(--ulbra-areia); transform: translateX(4px); }
 @media (max-width: 767.98px) { .ulbra-trab__list li { font-size: 1.02rem; padding: 16px 0; } .ulbra-trab__chev { width: 40px; height: 40px; margin-right: 14px; } }
+.ulbra-units__item small { color: #fff; }
+@media (min-width: 992px) { .ulbra-units { width: 580px; } .ulbra-units .ulbra-units__item { white-space: nowrap; } }
