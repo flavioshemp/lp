@@ -1272,3 +1272,9 @@
 /* Gold · Quando você faz: link "Ver cursos" só sublinhado */
 .ulbra-quando__link { display: inline-block; padding: 6px 0; font-size: .85rem; font-weight: 700; letter-spacing: .14em; color: var(--ulbra-verde-escuro) !important; text-decoration: underline; text-decoration-color: var(--ulbra-dourado); text-decoration-thickness: 2px; text-underline-offset: 7px; transition: color .25s, text-underline-offset .25s; }
 .ulbra-quando__link:hover, .ulbra-quando__link:focus-visible { color: var(--ulbra-verde) !important; text-underline-offset: 10px; }
+/* Gold · Quando você faz: sem ícone, tudo centralizado, título em Inter */
+.ulbra-quando__box { display: block; max-width: 720px; text-align: center; }
+.ulbra-quando__title { font-family: var(--ulbra-font-base); font-weight: 700; font-size: clamp(1.75rem, 3.2vw, 2.4rem); letter-spacing: -.02em; }
+.ulbra-quando__title::after { margin-left: auto; margin-right: auto; }
+.ulbra-quando__text .ulbra-lead { margin-left: auto; margin-right: auto; }
+@media (max-width: 767.98px) { .ulbra-quando__text .ulbra-btn { width: 100%; } }
