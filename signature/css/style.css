@@ -680,3 +680,32 @@
 .ulbra-sem__nav .ulbra-sem__tab.active, .ulbra-sem__nav .ulbra-sem__tab.active .ulbra-sem__tl { color: var(--ulbra-verde-escuro); }
 .ulbra-sem__nav .ulbra-sem__tab.active .ulbra-sem__tl { font-weight: 700; }
 .ulbra-sem__nav .ulbra-sem__tab.active { transform: none; }
+
+/* 4b. O que você vai estudar — semestres em acordeão (BS4 collapse) */
+@media (min-width: 992px) { .ulbra-sem__side { position: sticky; top: calc(var(--ulbra-hdr, 80px) + 40px); } }
+.ulbra-acc { border-top: 1px solid rgba(13,54,52,.15); }
+.ulbra-acc__item { border-bottom: 1px solid rgba(13,54,52,.15); }
+.ulbra-acc__h { margin: 0; }
+.ulbra-acc__btn { width: 100%; display: flex; align-items: baseline; padding: 20px 4px; background: none; border: 0; text-align: left; color: var(--ulbra-verde-escuro); cursor: pointer; transition: color .25s; }
+.ulbra-acc__btn:hover { color: var(--ulbra-verde); }
+.ulbra-acc__btn:focus { outline: none; }
+.ulbra-acc__btn:focus-visible { outline: 2px solid var(--ulbra-dourado); outline-offset: 2px; border-radius: 4px; }
+.ulbra-acc__n { font-family: var(--ulbra-font-destaque); font-weight: 700; font-size: 1.75rem; line-height: 1; min-width: 48px; }
+.ulbra-acc__l { font-size: 1.05rem; font-weight: 500; flex: 1; }
+.ulbra-acc__btn.collapsed .ulbra-acc__n, .ulbra-acc__btn.collapsed .ulbra-acc__l { color: rgba(13,54,52,.55); }
+.ulbra-acc__btn:not(.collapsed) .ulbra-acc__l { font-weight: 700; }
+.ulbra-acc__ico { position: relative; align-self: center; flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgba(13,54,52,.2); transition: background .3s, border-color .3s, transform .35s var(--ulbra-ease); }
+.ulbra-acc__ico::before, .ulbra-acc__ico::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 2px; margin: -1px 0 0 -6px; border-radius: 2px; background: var(--ulbra-verde); transition: transform .35s var(--ulbra-ease), background .3s; }
+.ulbra-acc__ico::after { transform: rotate(90deg); }
+.ulbra-acc__btn:not(.collapsed) .ulbra-acc__ico { background: var(--ulbra-grad-ouro); border-color: transparent; transform: rotate(180deg); }
+.ulbra-acc__btn:not(.collapsed) .ulbra-acc__ico::before, .ulbra-acc__btn:not(.collapsed) .ulbra-acc__ico::after { background: var(--ulbra-verde-escuro); }
+.ulbra-acc__btn:not(.collapsed) .ulbra-acc__ico::after { transform: rotate(0deg); }
+.ulbra-acc__list { list-style: none; margin: 0; padding: 0 0 22px 52px; }
+.ulbra-acc__list li { position: relative; padding: 9px 0 9px 20px; font-size: 1rem; line-height: 1.45; color: var(--ulbra-verde-escuro); }
+.ulbra-acc__list li::before { content: ""; position: absolute; left: 0; top: 17px; width: 7px; height: 7px; border-radius: 50%; background: var(--ulbra-verde-claro); }
+.ulbra-acc__list li.is-gold::before { background: var(--ulbra-dourado); }
+@media (max-width: 767.98px) {
+  .ulbra-acc__btn { padding: 16px 2px; }
+  .ulbra-acc__n { font-size: 1.5rem; min-width: 40px; }
+  .ulbra-acc__list { padding-left: 4px; }
+}
