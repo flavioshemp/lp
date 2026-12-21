@@ -892,3 +892,15 @@
 .ulbra-page-curso .ulbra-faq::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background: linear-gradient(180deg, rgba(255,255,255,.3) 0%, transparent 30%, transparent 70%, rgba(13,54,52,.05) 100%); }
 @media (prefers-reduced-motion: reduce) { .ulbra-page-curso .ulbra-faq::before { animation: none; } }
+/* 4. O que você vai estudar — fundo claro no topo, ganhando tom para destacar os cartões brancos */
+.ulbra-page-curso .ulbra-sem { position: relative; overflow: hidden; isolation: isolate;
+  background: linear-gradient(180deg, #fff 0%, #F4F8F5 22%, #E3EEE7 55%, #CFE1D6 100%); }
+.ulbra-page-curso .ulbra-sem::before { content: ""; position: absolute; inset: -15% -20%; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(34% 34% at 88% 22%, rgba(245,206,153,.45), transparent 70%),
+    radial-gradient(40% 40% at 10% 72%, rgba(145,186,163,.55), transparent 70%),
+    radial-gradient(42% 38% at 70% 95%, rgba(4,90,82,.22), transparent 70%),
+    radial-gradient(30% 30% at 35% 100%, rgba(204,162,105,.22), transparent 70%);
+  filter: blur(24px); animation: ulbraVejaFlow 30s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .ulbra-page-curso .ulbra-sem::before { animation: none; } }
+.ulbra-sem__track--v2 .ulbra-sem__card { box-shadow: 0 22px 44px -28px rgba(13,54,52,.5); }
