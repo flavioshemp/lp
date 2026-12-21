@@ -851,3 +851,27 @@
 @media (prefers-reduced-motion: reduce) { .ulbra-sem__track--v2 .ulbra-sem__card:hover { transform: none; } }
 .ulbra-sem__track--v2 .ulbra-sem__list li.is-gold,
 .ulbra-sem__track--v2 .ulbra-sem__card:hover .ulbra-sem__list li.is-gold { background: rgba(245,206,153,.18); }
+/* 9. Veja também — fundo com profundidade e gradiente fluido */
+.ulbra-veja { position: relative; overflow: hidden; isolation: isolate;
+  background: linear-gradient(165deg, var(--ulbra-creme) 0%, #F6EADA 55%, #EEDFC8 100%); }
+.ulbra-veja::before { content: ""; position: absolute; inset: -20%; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(38% 45% at 12% 18%, rgba(145,186,163,.55), transparent 70%),
+    radial-gradient(34% 40% at 88% 12%, rgba(245,206,153,.75), transparent 70%),
+    radial-gradient(42% 48% at 78% 88%, rgba(204,162,105,.40), transparent 70%),
+    radial-gradient(30% 36% at 25% 85%, rgba(4,90,82,.16), transparent 70%);
+  filter: blur(20px); animation: ulbraVejaFlow 22s ease-in-out infinite alternate; }
+.ulbra-veja::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(180deg, rgba(255,255,255,.35) 0%, transparent 30%, transparent 70%, rgba(13,54,52,.06) 100%); }
+@keyframes ulbraVejaFlow {
+  0%   { transform: translate3d(0, 0, 0) rotate(0deg) scale(1); }
+  50%  { transform: translate3d(3%, -2%, 0) rotate(4deg) scale(1.06); }
+  100% { transform: translate3d(-3%, 2%, 0) rotate(-3deg) scale(1.02); }
+}
+@media (prefers-reduced-motion: reduce) { .ulbra-veja::before { animation: none; } }
+.ulbra-veja__card { box-shadow: 0 24px 46px -30px rgba(13,54,52,.45); border-color: rgba(255,255,255,.6); }
+.ulbra-veja::before { background:
+    radial-gradient(40% 48% at 10% 15%, rgba(145,186,163,.75), transparent 70%),
+    radial-gradient(36% 42% at 90% 10%, rgba(245,206,153,.9), transparent 70%),
+    radial-gradient(44% 50% at 80% 90%, rgba(204,162,105,.5), transparent 70%),
+    radial-gradient(34% 40% at 22% 88%, rgba(4,90,82,.24), transparent 70%); }
