@@ -1407,3 +1407,8 @@
 /* Biomedicina · selo Gold alinhado ao topo do título */
 .ulbra-cgold__box { align-items: flex-start; }
 .ulbra-cgold__icon { margin-top: 4px; }
+/* Formulário · FALE COM UM CONSULTOR como botão outline em toda a largura, leve */
+.ulbra-form__consultor { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; margin-top: 12px; padding: 12px 20px; border: 1px solid rgba(102,86,61,.45); border-radius: 999px; background: transparent;
+  font-size: .8125rem; font-weight: 500; letter-spacing: .06em; color: var(--ulbra-marrom) !important; text-decoration: none !important; transition: border-color .25s, color .25s, background .25s; }
+.ulbra-form__consultor:hover, .ulbra-form__consultor:focus-visible { border-color: var(--ulbra-verde-escuro); color: var(--ulbra-verde-escuro) !important; background: rgba(13,54,52,.04); }
+@media (max-width: 767.98px) { .ulbra-form__consultor { font-size: .75rem; } }
