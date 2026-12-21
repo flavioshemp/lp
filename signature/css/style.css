@@ -1287,3 +1287,4 @@
 .ulbra-quando { padding-top: 16px; }
 .ulbra-quando__title { font-weight: 600; font-size: clamp(1.4rem, 2.3vw, 1.85rem); margin-bottom: 10px; }
 @media (min-width: 992px) { .ulbra-gold-dis { padding-bottom: 56px; } .ulbra-quando { padding-top: 24px; padding-bottom: 104px; } }
+.ulbra-rotina__mix { font-weight: 400; }
