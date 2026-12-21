@@ -875,3 +875,6 @@
     radial-gradient(36% 42% at 90% 10%, rgba(245,206,153,.9), transparent 70%),
     radial-gradient(44% 50% at 80% 90%, rgba(204,162,105,.5), transparent 70%),
     radial-gradient(34% 40% at 22% 88%, rgba(4,90,82,.24), transparent 70%); }
+/* Veja também: botões dourados; hover verde-escuro */
+.ulbra-veja__body .ulbra-btn { background: var(--ulbra-grad-ouro); border: 1px solid transparent; color: var(--ulbra-verde-escuro); box-shadow: 0 12px 22px -14px rgba(102,86,61,.7); transition: background .3s, color .3s, box-shadow .3s, transform .3s var(--ulbra-ease); }
+.ulbra-veja__body .ulbra-btn:hover, .ulbra-veja__body .ulbra-btn:focus-visible { background: var(--ulbra-verde-escuro); color: var(--ulbra-areia); border-color: transparent; box-shadow: 0 16px 26px -14px rgba(13,54,52,.7); transform: translateY(-1px); }
