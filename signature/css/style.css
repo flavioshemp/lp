@@ -1230,3 +1230,10 @@
 @media (min-width: 768px) and (max-width: 1199.98px) { .ulbra-gflip { height: 330px; } }
 @media (max-width: 767.98px) { .ulbra-gflip { height: 290px; } .ulbra-gflip__icon { width: 80px; height: 80px; } .ulbra-gflip__icon svg { width: 38px; height: 38px; } .ulbra-gflip__back { padding: 26px 24px; } }
 @media (prefers-reduced-motion: reduce) { .ulbra-gflip__back { transition: none; } }
+/* Gold · cartões: ícone sem sombra, títulos em Inter, "Veja mais" e preenchimento dourado */
+.ulbra-gflip__icon { box-shadow: none; }
+.ulbra-gflip__title { font-family: var(--ulbra-font-base); font-weight: 700; font-size: 1.35rem; letter-spacing: -.01em; }
+.ulbra-gflip__more { position: absolute; bottom: 22px; left: 0; right: 0; text-align: center; font-size: .7rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ulbra-marrom); }
+.ulbra-gflip__back { background: radial-gradient(ellipse 80% 70% at 100% 0%, rgba(255,255,255,.28), transparent 60%), var(--ulbra-grad-ouro); color: var(--ulbra-verde-escuro); }
+.ulbra-gflip__btitle { font-family: var(--ulbra-font-base); font-weight: 700; font-size: 1.25rem; letter-spacing: -.01em; color: var(--ulbra-verde-escuro); }
+.ulbra-gflip__text { color: var(--ulbra-verde-escuro); }
