@@ -96,6 +96,51 @@
     setTimeout(function () { scrollToEl(document.getElementById('cursos')); }, 300);
   }
 
+  /* ---------- Carrossel horizontal (semestres) ---------- */
+  document.querySelectorAll('[data-carousel]').forEach(function (track) {
+    var wrap = track.parentNode;
+    var prev = wrap.querySelector('[data-carousel-prev]');
+    var next = wrap.querySelector('[data-carousel-next]');
+    var bar = wrap.querySelector('[data-carousel-bar]');
+    function step() { var c = track.querySelector('li'); return c ? c.getBoundingClientRect().width + 20 : track.clientWidth; }
+    function update() {
+      var max = track.scrollWidth - track.clientWidth;
+      if (prev) prev.disabled = track.scrollLeft <= 4;
+      if (next) next.disabled = track.scrollLeft >= max - 4;
+      if (bar) {
+        var vis = Math.min(1, track.clientWidth / track.scrollWidth);
+        bar.style.width = (vis * 100) + '%';
+        bar.style.transform = 'translateX(' + (max > 0 ? (track.scrollLeft / max) * (1 / vis - 1) * 100 : 0) + '%)';
+      }
+    }
+    if (prev) prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+    if (next) next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); track.scrollBy({ left: step(), behavior: 'smooth' }); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); track.scrollBy({ left: -step(), behavior: 'smooth' }); }
+    });
+    // arrastar com o mouse (no toque, a rolagem é nativa)
+    var down = false, startX = 0, startL = 0, moved = false;
+    track.addEventListener('mousedown', function (e) { down = true; moved = false; startX = e.pageX; startL = track.scrollLeft; });
+    window.addEventListener('mousemove', function (e) {
+      if (!down) return;
+      var dx = e.pageX - startX;
+      if (Math.abs(dx) > 4) { moved = true; track.classList.add('is-dragging'); }
+      if (moved) { e.preventDefault(); track.scrollLeft = startL - dx; }
+    });
+    window.addEventListener('mouseup', function () {
+      if (!down) return; down = false;
+      if (moved) {
+        track.classList.remove('is-dragging');
+        var s = step(), target = Math.round(track.scrollLeft / s) * s;
+        track.scrollTo({ left: target, behavior: 'smooth' });
+      }
+    });
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  });
+
   /* ---------- Âncoras internas com compensação do cabeçalho ---------- */
   $(document).on('click', 'a[href^="#"]:not([data-toggle]):not([data-pending])', function (e) {
     var id = this.getAttribute('href');

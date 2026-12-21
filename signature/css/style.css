@@ -709,3 +709,31 @@
   .ulbra-acc__n { font-size: 1.5rem; min-width: 40px; }
   .ulbra-acc__list { padding-left: 4px; }
 }
+
+/* 4c. O que você vai estudar — cartões em carrossel horizontal */
+.ulbra-sem__top { display: flex; align-items: flex-end; justify-content: space-between; }
+.ulbra-sem__top .ulbra-head { flex: 1; min-width: 0; }
+.ulbra-sem__arrows { display: none; flex: none; margin: 0 0 48px 24px; }
+.ulbra-sem__arrow { width: 52px; height: 52px; border-radius: 50%; border: 1px solid rgba(13,54,52,.2); background: #fff; color: var(--ulbra-verde-escuro); display: inline-flex; align-items: center; justify-content: center; margin-left: 10px; cursor: pointer; transition: background .25s, color .25s, border-color .25s, opacity .25s; }
+.ulbra-sem__arrow .ulbra-ico-arrow { width: 22px; height: 22px; }
+.ulbra-sem__arrow.is-prev .ulbra-ico-arrow { transform: rotate(180deg); }
+.ulbra-sem__arrow:hover:not(:disabled) { background: var(--ulbra-verde-escuro); color: var(--ulbra-areia); border-color: transparent; }
+.ulbra-sem__arrow:focus { outline: none; }
+.ulbra-sem__arrow:focus-visible { outline: 2px solid var(--ulbra-dourado); outline-offset: 3px; }
+.ulbra-sem__arrow:disabled { opacity: .35; cursor: default; }
+@media (min-width: 768px) { .ulbra-sem__arrows { display: flex; } }
+.ulbra-sem__track { list-style: none; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth; -webkit-overflow-scrolling: touch; scrollbar-width: none; margin: 0 -15px; padding: 12px 15px 28px; scroll-padding: 0 15px; cursor: grab; }
+.ulbra-sem__track::-webkit-scrollbar { display: none; }
+.ulbra-sem__track.is-dragging { cursor: grabbing; scroll-snap-type: none; scroll-behavior: auto; user-select: none; }
+.ulbra-sem__track:focus { outline: none; }
+.ulbra-sem__track:focus-visible { outline: 2px solid var(--ulbra-dourado); outline-offset: 4px; border-radius: 8px; }
+.ulbra-sem__track .ulbra-sem__card { flex: 0 0 82%; scroll-snap-align: start; margin-right: 16px; background: var(--ulbra-creme); border-color: rgba(204,162,105,.35); }
+.ulbra-sem__track .ulbra-sem__card:last-child { margin-right: 0; }
+.ulbra-sem__track .ulbra-sem__card:hover { transform: translateY(-6px); background: #fff; }
+.ulbra-sem__track .ulbra-sem__list li { font-size: 1rem; }
+.ulbra-sem__track .ulbra-sem__list li.is-gold::before { background: var(--ulbra-dourado); }
+@media (min-width: 576px) { .ulbra-sem__track .ulbra-sem__card { flex-basis: 60%; } }
+@media (min-width: 768px) { .ulbra-sem__track .ulbra-sem__card { flex-basis: calc((100% - 32px) / 2.4); margin-right: 20px; } }
+@media (min-width: 1200px) { .ulbra-sem__track .ulbra-sem__card { flex-basis: calc((100% - 60px) / 3.35); padding: 30px 28px 28px; } }
+.ulbra-sem__bar { position: relative; height: 3px; border-radius: 3px; background: rgba(13,54,52,.1); overflow: hidden; }
+.ulbra-sem__bar span { position: absolute; left: 0; top: 0; bottom: 0; width: 30%; border-radius: 3px; background: var(--ulbra-grad-ouro); transition: transform .15s linear; }
