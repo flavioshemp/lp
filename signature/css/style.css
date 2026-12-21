@@ -956,3 +956,135 @@
 .ulbra-trab__head { margin-bottom: 48px; }
 .ulbra-trab__list--top { margin-top: 0; }
 @media (max-width: 991.98px) { .ulbra-trab__head { margin-bottom: 36px; } }
+
+/* =========================================================
+   PÁGINAS INSTITUCIONAIS (Fase 2) — Metodologia e Gold Curriculum
+   ========================================================= */
+.ulbra-signature .nav-link.is-current { color: var(--ulbra-areia) !important; }
+
+/* Hero das páginas: título de frase (menor que o nome de curso) */
+.ulbra-chero--page .ulbra-chero__title { font-size: clamp(2.3rem, 6.4vw, 3.1rem); line-height: 1.08; margin-bottom: 18px; }
+.ulbra-chero__gold { font-style: italic; }
+.ulbra-chero__lead { color: #fff; font-size: 1.1rem; line-height: 1.6; max-width: 520px; margin: 0 0 30px; }
+.ulbra-chero__badge { display: block; width: 84px; height: auto; margin: 0 0 18px; filter: drop-shadow(0 16px 22px rgba(0,0,0,.4)); animation: ulbraFloat 6s ease-in-out infinite; }
+@media (min-width: 992px) {
+  .ulbra-chero--page .ulbra-chero__title { font-size: clamp(2.8rem, 3.9vw, 3.7rem); }
+  .ulbra-chero--page .ulbra-chero__copy { max-width: 600px; }
+  .ulbra-chero__badge { width: 104px; }
+}
+.ulbra-page-met .ulbra-chero__photo img { object-position: 30% 30%; }
+@media (min-width: 992px) { .ulbra-page-met .ulbra-chero__photo img { object-position: 25% 30%; } }
+.ulbra-page-gold .ulbra-chero__photo img { object-position: 60% 25%; }
+
+/* 2. Duas noites no campus */
+.ulbra-met2 { background: linear-gradient(180deg, #fff 0%, var(--ulbra-creme) 100%); }
+.ulbra-met2 .ulbra-h2 em { font-style: italic; color: var(--ulbra-verde); }
+.ulbra-met2__photo img { aspect-ratio: 4 / 5; object-position: 48% 40%; }
+@media (max-width: 991.98px) { .ulbra-met2__photo img { aspect-ratio: 16 / 10; } }
+.ulbra-modos { list-style: none; margin: 28px 0 0; padding: 0; }
+.ulbra-modo { position: relative; background: #fff; border-radius: 20px; padding: 22px 24px 22px 28px; margin-bottom: 14px; border: 1px solid rgba(204,162,105,.3); box-shadow: 0 18px 34px -28px rgba(13,54,52,.45); overflow: hidden; transition: transform .35s var(--ulbra-ease), box-shadow .35s; }
+.ulbra-modo::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--ulbra-verde-claro); }
+.ulbra-modo.is-vivo::before { background: var(--ulbra-grad-ouro); }
+.ulbra-modo.is-campus::before { background: var(--ulbra-verde); }
+.ulbra-modo:hover { transform: translateX(6px); box-shadow: 0 24px 40px -26px rgba(13,54,52,.5); }
+.ulbra-modo__title { margin: 0 0 6px; font-size: 1.2rem; font-weight: 700; color: var(--ulbra-verde-escuro); }
+.ulbra-modo__sep { color: var(--ulbra-dourado); margin: 0 2px; }
+.ulbra-modo__days { color: var(--ulbra-marrom); font-weight: 600; }
+.ulbra-modo__text { margin: 0; font-size: 1rem; line-height: 1.55; color: #3a4a47; }
+
+/* 3. Por que ir ao campus — carrossel com espaços para fotos */
+.ulbra-fotos { position: relative; overflow: hidden; background: linear-gradient(180deg, #fff 0%, #FAF9F7 30%, #F1EEE9 70%, #E6E1D8 100%); }
+.ulbra-fotos .ulbra-lead { max-width: 64ch; }
+.ulbra-fotos .ulbra-lead strong { color: var(--ulbra-verde-escuro); font-weight: 700; }
+.ulbra-fotos__track { list-style: none; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; margin: 0 -15px; padding: 12px 15px 28px; cursor: grab; }
+.ulbra-fotos__track::-webkit-scrollbar { display: none; }
+.ulbra-fotos__track.is-dragging { cursor: grabbing; scroll-snap-type: none; scroll-behavior: auto; user-select: none; }
+.ulbra-fotos__track:focus { outline: none; }
+.ulbra-fotos__track:focus-visible { outline: 2px solid var(--ulbra-dourado); outline-offset: 4px; border-radius: 8px; }
+.ulbra-fotos__slide { flex: 0 0 82%; margin-right: 16px; scroll-snap-align: start; }
+.ulbra-fotos__slide:last-child { margin-right: 0; }
+@media (min-width: 576px) { .ulbra-fotos__slide { flex-basis: 60%; } }
+@media (min-width: 768px) { .ulbra-fotos__slide { flex-basis: calc((100% - 32px) / 2.3); margin-right: 20px; } }
+@media (min-width: 1200px) { .ulbra-fotos__slide { flex-basis: calc((100% - 40px) / 2.6); } }
+.ulbra-fotos__ph { aspect-ratio: 4 / 3; border-radius: 24px; background: #fff; border: 1.5px dashed rgba(204,162,105,.7); box-shadow: 0 22px 44px -30px rgba(13,54,52,.45); display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--ulbra-marrom); }
+.ulbra-fotos__ph svg { width: 44px; height: 44px; color: var(--ulbra-dourado); margin-bottom: 12px; }
+.ulbra-fotos__ph span { font-size: .85rem; font-weight: 700; letter-spacing: .18em; }
+
+/* 4. Projetos em equipe (faixa verde, mesmo bloco do Gold da página de curso) */
+.ulbra-proj__icon { width: 170px; transform: rotate(-4deg); }
+.ulbra-proj .ulbra-lead { max-width: 62ch; margin-bottom: 0; }
+@media (max-width: 767.98px) { .ulbra-proj__icon { width: 120px; } }
+
+/* 5. Comparação de semanas */
+.ulbra-cmp { position: relative; overflow: hidden; isolation: isolate; background: linear-gradient(195deg, var(--ulbra-creme) 0%, #F7ECDD 50%, #F1E3CF 100%); }
+.ulbra-cmp::before { content: ""; position: absolute; inset: -20%; z-index: -1; pointer-events: none;
+  background: radial-gradient(36% 44% at 85% 15%, rgba(145,186,163,.6), transparent 70%), radial-gradient(34% 40% at 10% 25%, rgba(245,206,153,.8), transparent 70%), radial-gradient(40% 46% at 20% 92%, rgba(204,162,105,.4), transparent 70%);
+  filter: blur(20px); animation: ulbraVejaFlow 26s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .ulbra-cmp::before { animation: none; } }
+.ulbra-cmp .ulbra-head { max-width: 760px; }
+.ulbra-cmp__lead { font-weight: 600; color: var(--ulbra-verde-escuro); }
+.ulbra-cmp__box { max-width: 860px; margin: 8px auto 0; background: #fff; border-radius: 26px; padding: 10px; box-shadow: 0 30px 60px -36px rgba(13,54,52,.5); }
+.ulbra-cmp__table { width: 100%; border-collapse: separate; border-spacing: 0; }
+.ulbra-cmp__table th, .ulbra-cmp__table td { padding: 16px 18px; text-align: left; vertical-align: middle; border-bottom: 1px solid rgba(13,54,52,.08); }
+.ulbra-cmp__table tbody tr:last-child th, .ulbra-cmp__table tbody tr:last-child td { border-bottom: 0; }
+.ulbra-cmp__table thead th { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ulbra-marrom); border-bottom: 1px solid rgba(13,54,52,.14); }
+.ulbra-cmp__table thead th.is-sig { background: var(--ulbra-verde-escuro); color: var(--ulbra-areia); border-radius: 18px 18px 0 0; border-bottom-color: transparent; }
+.ulbra-cmp__table tbody th { font-weight: 700; color: var(--ulbra-verde-escuro); font-size: 1rem; }
+.ulbra-cmp__table td.is-sig { background: rgba(145,186,163,.16); }
+.ulbra-cmp__table tbody tr:last-child td.is-sig { border-radius: 0 0 18px 18px; }
+.ulbra-cmp__chip { display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; white-space: nowrap; }
+.ulbra-cmp__chip.is-campus { background: rgba(13,54,52,.07); color: var(--ulbra-verde-escuro); }
+.ulbra-cmp__chip.is-casa { background: rgba(145,186,163,.35); color: var(--ulbra-verde-escuro); }
+.ulbra-cmp__chip.is-vivo { background: rgba(245,206,153,.55); color: var(--ulbra-verde-escuro); }
+.ulbra-cmp__table td.is-sig .ulbra-cmp__chip.is-campus { background: var(--ulbra-verde); color: #fff; }
+@media (max-width: 575.98px) {
+  .ulbra-cmp__box { padding: 4px; border-radius: 20px; }
+  .ulbra-cmp__table th, .ulbra-cmp__table td { padding: 12px 8px; }
+  .ulbra-cmp__table thead th { font-size: .66rem; letter-spacing: .06em; }
+  .ulbra-cmp__table tbody th { font-size: .9rem; }
+  .ulbra-cmp__chip { padding: 5px 9px; font-size: .78rem; }
+}
+
+/* 6. CTA com a foto da rotina */
+.ulbra-rotina { position: relative; overflow: hidden; background: var(--ulbra-verde-escuro); min-height: 520px; display: flex; align-items: center; }
+.ulbra-rotina__photo, .ulbra-rotina__photo img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ulbra-rotina__photo img { object-fit: cover; object-position: 70% 40%; }
+.ulbra-rotina::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(13,54,52,.94) 0%, rgba(13,54,52,.82) 32%, rgba(13,54,52,.35) 58%, rgba(13,54,52,0) 80%); }
+.ulbra-rotina__wrap { position: relative; z-index: 1; padding-top: 88px; padding-bottom: 88px; }
+.ulbra-rotina__copy { max-width: 520px; }
+.ulbra-rotina__copy .ulbra-h2 { margin-bottom: 28px; }
+@media (max-width: 767.98px) {
+  .ulbra-rotina { min-height: 560px; align-items: flex-end; }
+  .ulbra-rotina__photo img { object-position: 62% 30%; }
+  .ulbra-rotina::after { background: linear-gradient(0deg, rgba(13,54,52,.96) 0%, rgba(13,54,52,.85) 38%, rgba(13,54,52,.25) 70%, rgba(13,54,52,0) 100%); }
+  .ulbra-rotina__wrap { padding-top: 240px; padding-bottom: 56px; }
+}
+
+/* Gold · 2. O que você aprende */
+.ulbra-gold-dis { background: linear-gradient(180deg, #fff 0%, #FAF9F7 25%, #F1EEE9 70%, #E6E1D8 100%); }
+.ulbra-gcards { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 18px; }
+@media (min-width: 768px) { .ulbra-gcards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; } }
+@media (min-width: 1200px) { .ulbra-gcards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ulbra-gcard { position: relative; background: #fff; border-radius: 24px; padding: 30px 28px 30px; box-shadow: 0 22px 44px -30px rgba(13,54,52,.45); overflow: hidden; transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s, background .35s; }
+.ulbra-gcard::before { content: ""; display: block; width: 46px; height: 46px; margin-bottom: 18px; border-radius: 50%; box-shadow: 0 8px 16px -8px rgba(102,86,61,.7);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23F5CE99'/%3E%3Cstop offset='1' stop-color='%23CCA269'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='15' cy='15' r='15' fill='url(%23g)'/%3E%3Cpath d='M9 15.5l4 4 8-9' fill='none' stroke='%230D3634' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+.ulbra-gcard__title { font-family: var(--ulbra-font-destaque); font-weight: 600; font-size: 1.65rem; color: var(--ulbra-verde-escuro); margin: 0 0 10px; transition: color .35s; }
+.ulbra-gcard__text { margin: 0; font-size: 1rem; line-height: 1.6; color: #3a4a47; transition: color .35s; }
+.ulbra-gcard:hover { transform: translateZ(0) scale(1.03); background: var(--ulbra-verde); box-shadow: 0 34px 56px -30px rgba(4,90,82,.6); }
+.ulbra-gcard:hover .ulbra-gcard__title { color: var(--ulbra-areia); }
+.ulbra-gcard:hover .ulbra-gcard__text { color: #fff; }
+
+/* Gold · 3. Quando você faz */
+.ulbra-quando { position: relative; overflow: hidden; isolation: isolate; background: linear-gradient(165deg, var(--ulbra-creme) 0%, #F6EADA 55%, #EEDFC8 100%); }
+.ulbra-quando::before { content: ""; position: absolute; inset: -20%; z-index: -1; pointer-events: none;
+  background: radial-gradient(40% 48% at 10% 20%, rgba(145,186,163,.7), transparent 70%), radial-gradient(36% 42% at 90% 15%, rgba(245,206,153,.85), transparent 70%), radial-gradient(44% 50% at 80% 92%, rgba(204,162,105,.45), transparent 70%);
+  filter: blur(20px); animation: ulbraVejaFlow 24s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .ulbra-quando::before { animation: none; } }
+.ulbra-quando__box { display: flex; align-items: center; max-width: 900px; margin: 0 auto; }
+.ulbra-quando__icon { flex: none; width: 190px; height: auto; margin-right: 48px; animation: ulbraFloat 6s ease-in-out infinite; }
+.ulbra-quando__text .ulbra-lead { margin-bottom: 0; font-size: 1.2rem; }
+@media (max-width: 767.98px) {
+  .ulbra-quando__box { flex-direction: column; text-align: center; }
+  .ulbra-quando__icon { width: 130px; margin: 0 0 24px; }
+  .ulbra-quando .ulbra-h2::after { margin-left: auto; margin-right: auto; }
+}
