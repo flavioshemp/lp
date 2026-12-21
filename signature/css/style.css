@@ -737,3 +737,10 @@
 @media (min-width: 1200px) { .ulbra-sem__track .ulbra-sem__card { flex-basis: calc((100% - 60px) / 3.35); padding: 30px 28px 28px; } }
 .ulbra-sem__bar { position: relative; height: 3px; border-radius: 3px; background: rgba(13,54,52,.1); overflow: hidden; }
 .ulbra-sem__bar span { position: absolute; left: 0; top: 0; bottom: 0; width: 30%; border-radius: 3px; background: var(--ulbra-grad-ouro); transition: transform .15s linear; }
+/* carrossel: cartões em sálvia e itens em linhas de grade */
+.ulbra-sem__track .ulbra-sem__card { background: linear-gradient(180deg, rgba(145,186,163,.22) 0%, rgba(145,186,163,.12) 100%), #fff; border-color: rgba(4,90,82,.14); }
+.ulbra-sem__track .ulbra-sem__card:hover { background: #fff; border-color: var(--ulbra-verde-claro); }
+.ulbra-sem__track .ulbra-sem__title { color: var(--ulbra-verde-escuro); margin-bottom: 4px; padding-bottom: 14px; border-bottom: 2px solid var(--ulbra-verde); border-image: none; }
+.ulbra-sem__track .ulbra-sem__list li { padding: 11px 0; border-bottom: 1px solid rgba(13,54,52,.12); color: var(--ulbra-verde-escuro); }
+.ulbra-sem__track .ulbra-sem__list li:last-child { border-bottom: 0; }
+.ulbra-sem__track .ulbra-sem__list li::before { display: none; }
