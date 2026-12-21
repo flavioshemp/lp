@@ -1381,3 +1381,7 @@
 .ulbra-page-met .ulbra-chero__lead { font-size: 1.3rem; line-height: 1.55; max-width: 560px; }
 @media (min-width: 992px) { .ulbra-page-met .ulbra-chero--page .ulbra-chero__copy { max-width: 720px; } .ulbra-page-met .ulbra-chero__lead { font-size: 1.45rem; } }
 @media (max-width: 575.98px) { .ulbra-chero__big { font-size: 1.32em; white-space: normal; } .ulbra-page-met .ulbra-chero__lead { font-size: 1.15rem; } }
+/* Gold · CTA final: INSCREVA-SE como botão de contorno (outline) amarelo */
+.ulbra-rotina--gold .ulbra-rotina__copy .ulbra-btn { display: inline-flex; min-height: 52px; padding: 14px 30px; border-radius: 999px; border: 1.5px solid var(--ulbra-areia); background: transparent; box-shadow: none;
+  color: var(--ulbra-areia) !important; font-size: .875rem; letter-spacing: .06em; text-decoration: none !important; transition: background .25s, color .25s, transform .25s var(--ulbra-ease); }
+.ulbra-rotina--gold .ulbra-rotina__copy .ulbra-btn:hover, .ulbra-rotina--gold .ulbra-rotina__copy .ulbra-btn:focus-visible { background: var(--ulbra-areia); color: var(--ulbra-verde-escuro) !important; transform: translateY(-2px); }
