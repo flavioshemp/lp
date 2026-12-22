@@ -1522,3 +1522,17 @@
 .ulbra-areas .ulbra-head .ulbra-lead--light { font-size: 1.25rem; line-height: 1.5; }
 .ulbra-cat__filtros { margin-top: 0; }
 @media (max-width: 767.98px) { .ulbra-areas .ulbra-head { margin-bottom: 18px; } .ulbra-areas .ulbra-head .ulbra-lead--light { font-size: 1.15rem; } }
+/* catálogo · desktop: título + filtro fixos à esquerda, áreas e cursos rolam à direita */
+@media (min-width: 992px) {
+  .ulbra-cat__side { position: sticky; top: calc(var(--ulbra-hdr, 76px) + 32px); padding-right: 12px; }
+  .ulbra-cat__side .ulbra-head { margin-bottom: 26px; }
+  .ulbra-cat__side .ulbra-cat__filtros { flex-direction: column; align-items: stretch; border-bottom: 0; padding-bottom: 0; margin-bottom: 12px; }
+  .ulbra-cat__side .ulbra-cat__fgrupo--unid { width: 100%; }
+  .ulbra-cat__grupo { grid-template-columns: 1fr; padding: 28px 32px 18px; }
+  .ulbra-cat__titulo { margin: 0 0 8px; }
+  .ulbra-cat__lista { columns: 2; }
+}
+@media (min-width: 1200px) { .ulbra-cat__grupo { grid-template-columns: 190px 1fr; gap: 0 24px; } .ulbra-cat__titulo { margin-top: 8px; font-size: 1.45rem; } }
+/* sticky do catálogo: a seção corta o excesso sem virar área de rolagem */
+.ulbra-areas { overflow: clip; }
+@media (min-width: 992px) { .ulbra-cat__grupo { grid-template-columns: 1fr; padding: 26px 32px 16px; } .ulbra-cat__titulo { margin: 0 0 6px; font-size: 1.5rem; } .ulbra-cat__lista { columns: 2; column-gap: 32px; } }
