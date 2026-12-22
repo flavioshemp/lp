@@ -1513,3 +1513,7 @@
 .ulbra-cat__grupo:focus-within { border-color: rgba(245,206,153,.65); }
 @media (prefers-reduced-motion: reduce) { .ulbra-cat__grupo, .ulbra-cat__grupo:hover { transform: none; } }
 @media (hover: hover) { .ulbra-cat__grupo:hover { background: rgba(255,255,255,.13); border-color: rgba(245,206,153,.9); box-shadow: 0 28px 56px -30px rgba(0,0,0,.6); } }
+/* catálogo: área de clique maior nos cursos */
+.ulbra-cat__lista a { min-height: 50px; padding: 14px 0; align-items: center; }
+.ulbra-cat__lista a .ulbra-ico-arrow { margin-top: 0; }
+@media (max-width: 767.98px) { .ulbra-cat__lista a { min-height: 56px; padding: 16px 4px 16px 0; font-size: 1rem; } }
