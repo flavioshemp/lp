@@ -1536,3 +1536,10 @@
 /* sticky do catálogo: a seção corta o excesso sem virar área de rolagem */
 .ulbra-areas { overflow: clip; }
 @media (min-width: 992px) { .ulbra-cat__grupo { grid-template-columns: 1fr; padding: 26px 32px 16px; } .ulbra-cat__titulo { margin: 0 0 6px; font-size: 1.5rem; } .ulbra-cat__lista { columns: 2; column-gap: 32px; } }
+/* filtro por unidade mais discreto: só uma linha embaixo, sem caixa */
+.ulbra-areas__fsel .custom-select { height: 44px; padding: 0 30px 0 28px; border: 0; border-bottom: 1px solid rgba(245,206,153,.45); border-radius: 0; background-color: transparent; font-size: .95rem; font-weight: 500; color: rgba(255,255,255,.9); background-position: right 2px center; box-shadow: none; }
+.ulbra-areas__fsel .custom-select:hover { border-bottom-color: var(--ulbra-areia); background-color: transparent; }
+.ulbra-areas__fsel .custom-select:focus { box-shadow: none; border-bottom-color: var(--ulbra-areia); }
+.ulbra-areas__fsel .custom-select:focus-visible { outline: 2px solid var(--ulbra-areia); outline-offset: 4px; }
+.ulbra-areas__fpin { left: 0; width: 17px; height: 17px; margin-top: -8.5px; }
+.ulbra-areas__fsel.is-ativo .custom-select { background-color: transparent; border-bottom: 2px solid var(--ulbra-areia); color: var(--ulbra-areia); }
