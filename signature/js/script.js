@@ -244,3 +244,31 @@
     });
   }
 })(jQuery);
+
+/* Áreas · filtro por unidade (vínculo de exemplo em data-unidades) */
+(function () {
+  var sel = document.querySelector('[data-filtro-unidade]');
+  if (!sel) return;
+  var status = document.querySelector('[data-filtro-status]');
+  function aplicar() {
+    var u = sel.value, total = 0;
+    document.querySelectorAll('.ulbra-areas__content .tab-pane').forEach(function (pane) {
+      var n = 0;
+      pane.querySelectorAll('.ulbra-areas__list li').forEach(function (li) {
+        var ok = !u || (' ' + li.getAttribute('data-unidades') + ' ').indexOf(' ' + u + ' ') > -1;
+        li.hidden = !ok; if (ok) n++;
+      });
+      total += n;
+      var vazio = pane.querySelector('.ulbra-areas__vazio'); if (vazio) vazio.hidden = n > 0;
+      var tab = document.querySelector('.ulbra-areas__tab[href="#' + pane.id + '"]');
+      if (tab) {
+        var c = tab.querySelector('[data-area-count]');
+        if (c) { c.hidden = !u; c.textContent = n; }
+        tab.classList.toggle('is-vazia', !!u && n === 0);
+      }
+    });
+    if (status) status.textContent = u ? total + (total === 1 ? ' curso' : ' cursos') + ' em ' + sel.options[sel.selectedIndex].text : '';
+    sel.closest('.ulbra-areas__fsel').classList.toggle('is-ativo', !!u);
+  }
+  sel.addEventListener('change', aplicar);
+})();

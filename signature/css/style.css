@@ -1423,3 +1423,26 @@
   .ulbra-faq__list .ulbra-faq__btn { padding: 20px 0; }
   .ulbra-faq__list .ulbra-faq__a { padding: 0 0 20px; }
 }
+/* Áreas · filtro por unidade */
+.ulbra-areas__filtro { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 0 0 36px; }
+.ulbra-areas__flabel { margin: 0; font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ulbra-areia); }
+.ulbra-areas__fsel { position: relative; width: 300px; max-width: 100%; }
+.ulbra-areas__fpin { position: absolute; left: 16px; top: 50%; width: 18px; height: 18px; margin-top: -9px; color: var(--ulbra-areia); pointer-events: none; }
+.ulbra-areas__fsel .custom-select { height: 48px; padding: 0 44px 0 44px; border-radius: 999px; border: 1px solid rgba(245,206,153,.45); background-color: rgba(255,255,255,.06); color: #fff; font-weight: 500; font-size: .95rem; cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6' fill='none' stroke='%23F5CE99' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; background-size: 16px; transition: border-color .2s, background-color .2s; }
+.ulbra-areas__fsel .custom-select:hover { border-color: var(--ulbra-areia); }
+.ulbra-areas__fsel .custom-select:focus { border-color: var(--ulbra-areia); box-shadow: 0 0 0 3px rgba(245,206,153,.3); }
+.ulbra-areas__fsel .custom-select option { color: var(--ulbra-verde-escuro); background: #fff; }
+.ulbra-areas__fsel.is-ativo .custom-select { background-color: rgba(245,206,153,.14); border-color: var(--ulbra-areia); }
+.ulbra-areas__fstatus { margin: 0; font-size: .9rem; color: rgba(255,255,255,.8); }
+.ulbra-areas__fstatus:empty { display: none; }
+.ulbra-areas__count { flex: none; min-width: 26px; height: 22px; margin-right: 10px; padding: 0 7px; border-radius: 999px; background: rgba(245,206,153,.16); color: var(--ulbra-areia); font-size: .75rem; font-weight: 700; line-height: 22px; text-align: center; }
+.ulbra-areas__tab.is-vazia { opacity: .45; }
+.ulbra-areas__list li[hidden] { display: none; }
+.ulbra-areas__vazio { margin: 0; padding: 14px 0 4px; color: rgba(255,255,255,.75); font-style: italic; }
+@media (max-width: 991.98px) {
+  .ulbra-areas__filtro { margin-bottom: 24px; }
+  .ulbra-areas__fsel { width: 100%; }
+  .ulbra-areas__count { margin: 0 0 0 8px; }
+  .ulbra-areas__tab.active .ulbra-areas__count { background: rgba(13,54,52,.15); color: var(--ulbra-verde-escuro); }
+}
