@@ -1632,3 +1632,7 @@
   body.ulbra-menu-open .ulbra-menu-veu { opacity: 1; pointer-events: auto; }
 }
 @media (min-width: 992px) { .ulbra-menu-veu { display: none; } }
+/* Barra do menu mais leve: translúcida com desfoque (todas as páginas) */
+.ulbra-header.is-solid,
+.ulbra-page-curso .ulbra-header { background: rgba(13,54,52,.55); -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4); box-shadow: 0 1px 0 rgba(245,206,153,.14), 0 10px 30px -24px rgba(0,0,0,.6); }
+body.ulbra-menu-open .ulbra-header { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
