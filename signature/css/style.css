@@ -1613,3 +1613,5 @@
   .ulbra-gold__list.ulbra-gflips { margin-top: 0; padding-top: 0; }
   .ulbra-gold__list.ulbra-gflips > li:nth-child(-n+2) { margin-top: 0; }
 }
+/* celular: a foto da seção de perfis não pode passar da largura da tela (gerava rolagem lateral) */
+@media (max-width: 991.98px) { .ulbra-perfis { overflow-x: hidden; overflow-x: clip; } }
