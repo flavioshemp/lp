@@ -1596,3 +1596,6 @@
   .ulbra-cgold__text > :not(h2) { grid-column: 1 / -1; }
   .ulbra-cgold__text > .ulbra-lead { margin-top: 18px; }
 }
+/* catálogo: cartões das áreas mais escuros (celular e computador) */
+.ulbra-cat__grupo { background: rgba(12,57,55,.3); }
+@media (hover: hover) { .ulbra-cat__grupo:hover { background: rgba(12,57,55,.5); } }
