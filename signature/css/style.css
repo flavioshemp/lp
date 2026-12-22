@@ -1517,3 +1517,8 @@
 .ulbra-cat__lista a { min-height: 50px; padding: 14px 0; align-items: center; }
 .ulbra-cat__lista a .ulbra-ico-arrow { margin-top: 0; }
 @media (max-width: 767.98px) { .ulbra-cat__lista a { min-height: 56px; padding: 16px 4px 16px 0; font-size: 1rem; } }
+/* catálogo: frase maior e filtro mais próximo do título */
+.ulbra-areas .ulbra-head { margin-bottom: 22px; }
+.ulbra-areas .ulbra-head .ulbra-lead--light { font-size: 1.25rem; line-height: 1.5; }
+.ulbra-cat__filtros { margin-top: 0; }
+@media (max-width: 767.98px) { .ulbra-areas .ulbra-head { margin-bottom: 18px; } .ulbra-areas .ulbra-head .ulbra-lead--light { font-size: 1.15rem; } }
