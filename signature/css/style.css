@@ -1412,3 +1412,14 @@
   font-size: .8125rem; font-weight: 500; letter-spacing: .06em; color: var(--ulbra-marrom) !important; text-decoration: none !important; transition: border-color .25s, color .25s, background .25s; }
 .ulbra-form__consultor:hover, .ulbra-form__consultor:focus-visible { border-color: var(--ulbra-verde-escuro); color: var(--ulbra-verde-escuro) !important; background: rgba(13,54,52,.04); }
 @media (max-width: 767.98px) { .ulbra-form__consultor { font-size: .75rem; } }
+/* FAQ · um único bloco branco, perguntas separadas por linhas finas */
+.ulbra-faq__list { background: #fff; border-radius: 22px; padding: 6px 28px; border: 1px solid rgba(204,162,105,.25); box-shadow: 0 30px 60px -44px rgba(13,54,52,.45); }
+.ulbra-faq__list .ulbra-faq__item, .ulbra-faq__list .ulbra-faq__item:hover, .ulbra-faq__list .ulbra-faq__item:has(.ulbra-faq__btn:not(.collapsed)) { background: none; border: 0; border-radius: 0; margin: 0; box-shadow: none; border-bottom: 1px solid rgba(204,162,105,.35); }
+.ulbra-faq__list .ulbra-faq__item:last-child { border-bottom: 0; }
+.ulbra-faq__list .ulbra-faq__btn { padding: 24px 0; }
+.ulbra-faq__list .ulbra-faq__a { padding: 0 40px 24px 0; }
+@media (max-width: 575.98px) {
+  .ulbra-faq__list { padding: 2px 18px; border-radius: 18px; }
+  .ulbra-faq__list .ulbra-faq__btn { padding: 20px 0; }
+  .ulbra-faq__list .ulbra-faq__a { padding: 0 0 20px; }
+}
