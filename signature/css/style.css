@@ -1446,3 +1446,41 @@
   .ulbra-areas__count { margin: 0 0 0 8px; }
   .ulbra-areas__tab.active .ulbra-areas__count { background: rgba(13,54,52,.15); color: var(--ulbra-verde-escuro); }
 }
+/* Cursos · catálogo completo (32 cursos por área) com filtros de área e unidade */
+.ulbra-cat__filtros { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 32px; margin: 0 0 14px; padding-bottom: 24px; border-bottom: 1px solid rgba(245,206,153,.2); }
+.ulbra-cat__fgrupo { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.ulbra-cat__fgrupo--unid { flex: none; width: 300px; max-width: 100%; }
+.ulbra-cat__fgrupo--unid .ulbra-areas__fsel { width: 100%; }
+.ulbra-cat__flabel { margin: 0; font-size: .74rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ulbra-areia); }
+.ulbra-cat__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.ulbra-cat__chip { appearance: none; border: 1px solid rgba(245,206,153,.32); background: rgba(255,255,255,.04); color: rgba(255,255,255,.85); border-radius: 999px; padding: 9px 16px; font-family: var(--ulbra-font-base); font-size: .88rem; font-weight: 500; line-height: 1.2; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+.ulbra-cat__chip:hover { border-color: var(--ulbra-areia); color: #fff; }
+.ulbra-cat__chip:focus { outline: none; }
+.ulbra-cat__chip:focus-visible { outline: 3px solid var(--ulbra-areia); outline-offset: 2px; }
+.ulbra-cat__chip.is-on { background: var(--ulbra-grad-ouro); border-color: transparent; color: var(--ulbra-verde-escuro); font-weight: 600; }
+.ulbra-cat__status { min-height: 1.4em; margin: 0 0 18px; font-size: .9rem; color: rgba(255,255,255,.75); }
+.ulbra-cat__grid { columns: 3; column-gap: 24px; }
+.ulbra-cat__grupo { break-inside: avoid; display: inline-block; width: 100%; margin: 0 0 24px; padding: 26px 26px 14px; border-radius: 22px; background: rgba(255,255,255,.05); border: 1px solid rgba(204,162,105,.28); }
+.ulbra-cat__grupo[hidden] { display: none; }
+.ulbra-cat__titulo { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 10px; font-family: var(--ulbra-font-destaque); font-weight: 600; font-size: 1.55rem; line-height: 1.15; color: var(--ulbra-areia); }
+.ulbra-cat__n { flex: none; min-width: 30px; height: 26px; padding: 0 9px; border-radius: 999px; background: rgba(245,206,153,.14); font-family: var(--ulbra-font-base); font-size: .78rem; font-weight: 700; line-height: 26px; text-align: center; color: var(--ulbra-areia); }
+.ulbra-cat__lista { list-style: none; margin: 0; padding: 0; }
+.ulbra-cat__lista li { border-bottom: 1px solid rgba(255,255,255,.09); }
+.ulbra-cat__lista li:last-child { border-bottom: 0; }
+.ulbra-cat__lista li[hidden] { display: none; }
+.ulbra-cat__lista a { display: flex; align-items: flex-start; padding: 11px 0; color: #fff; text-decoration: none; font-size: .95rem; font-weight: 500; line-height: 1.35; transition: color .2s, transform .25s var(--ulbra-ease); }
+.ulbra-cat__lista a .ulbra-ico-arrow { flex: none; color: var(--ulbra-dourado); margin: 3px 10px 0 0; }
+.ulbra-cat__lista a:hover, .ulbra-cat__lista a:focus-visible { color: var(--ulbra-areia); transform: translateX(4px); }
+.ulbra-cat__vazio { margin: 8px 0 0; padding: 28px; border-radius: 22px; border: 1px dashed rgba(245,206,153,.35); text-align: center; color: rgba(255,255,255,.8); font-style: italic; }
+.ulbra-cat__grupo:target { border-color: var(--ulbra-areia); }
+@media (max-width: 1199.98px) { .ulbra-cat__grid { columns: 2; } }
+@media (max-width: 767.98px) {
+  .ulbra-cat__filtros { flex-direction: column; align-items: stretch; gap: 18px; padding-bottom: 18px; }
+  .ulbra-cat__fgrupo--unid { width: 100%; }
+  .ulbra-cat__chips { flex-wrap: nowrap; overflow-x: auto; margin: 0 -15px; padding: 0 15px 4px; scrollbar-width: none; }
+  .ulbra-cat__chips::-webkit-scrollbar { display: none; }
+  .ulbra-cat__chip { flex: none; }
+  .ulbra-cat__grid { columns: 1; }
+  .ulbra-cat__grupo { padding: 22px 20px 10px; margin-bottom: 16px; }
+  .ulbra-cat__titulo { font-size: 1.4rem; }
+}
