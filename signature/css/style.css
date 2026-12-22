@@ -1491,3 +1491,25 @@
 .ulbra-cat__grid { columns: 2; column-gap: 28px; }
 @media (min-width: 1200px) { .ulbra-cat__grupo { padding: 30px 34px 16px; } }
 @media (max-width: 767.98px) { .ulbra-cat__grid { columns: 1; } }
+/* Catálogo em 1 coluna: cada área em linha inteira, cursos em 3 colunas dentro */
+@media (min-width: 768px) {
+  .ulbra-cat__grid { columns: 1; }
+  .ulbra-cat__grupo { display: grid; grid-template-columns: 240px 1fr; gap: 0 32px; align-items: start; padding: 28px 34px; margin-bottom: 16px; }
+  .ulbra-cat__titulo { margin: 6px 0 0; }
+  .ulbra-cat__lista { columns: 3; column-gap: 28px; }
+  .ulbra-cat__lista li { break-inside: avoid; }
+  .ulbra-cat__lista li:not([hidden]) ~ li:not([hidden]) { border-top: 0; }
+  .ulbra-cat__lista li { border-bottom: 1px solid rgba(255,255,255,.09) !important; }
+}
+@media (min-width: 768px) and (max-width: 1199.98px) { .ulbra-cat__grupo { grid-template-columns: 1fr; } .ulbra-cat__titulo { margin-bottom: 10px; } .ulbra-cat__lista { columns: 2; } }
+/* catálogo: destaque do bloco ao passar o mouse */
+.ulbra-cat__grupo { position: relative; transition: background .3s, border-color .3s, box-shadow .3s, transform .3s var(--ulbra-ease); }
+.ulbra-cat__grupo::before { content: ""; position: absolute; left: -1px; top: 22px; bottom: 22px; width: 3px; border-radius: 3px; background: var(--ulbra-grad-ouro); opacity: 0; transform: scaleY(.4); transition: opacity .3s, transform .35s var(--ulbra-ease); }
+.ulbra-cat__titulo { transition: color .3s; }
+@media (hover: hover) {
+  .ulbra-cat__grupo:hover { background: rgba(255,255,255,.1); border-color: rgba(245,206,153,.65); box-shadow: 0 24px 50px -30px rgba(0,0,0,.55); transform: translateY(-2px); }
+  .ulbra-cat__grupo:hover::before { opacity: 1; transform: none; }
+}
+.ulbra-cat__grupo:focus-within { border-color: rgba(245,206,153,.65); }
+@media (prefers-reduced-motion: reduce) { .ulbra-cat__grupo, .ulbra-cat__grupo:hover { transform: none; } }
+@media (hover: hover) { .ulbra-cat__grupo:hover { background: rgba(255,255,255,.13); border-color: rgba(245,206,153,.9); box-shadow: 0 28px 56px -30px rgba(0,0,0,.6); } }
