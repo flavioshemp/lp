@@ -1558,3 +1558,11 @@
 /* Ajustes vindos do quadro "Biomedicina · versão mobile" */
 @media (max-width: 991.98px) { .ulbra-page-curso .ulbra-brand img { height: 70px; } }
 @media (max-width: 767.98px) { .ulbra-page-curso:not(.ulbra-page-inst) .ulbra-main > .ulbra-section, .ulbra-page-curso:not(.ulbra-page-inst) main > .ulbra-section { padding-top: 60px; } }
+/* Biomedicina mobile · "O que você vai estudar" mais compacto, como no quadro */
+@media (max-width: 767.98px) {
+  .ulbra-page-curso:not(.ulbra-page-inst) .ulbra-sem .ulbra-head { margin-top: 0; margin-bottom: 24px; padding-top: 0; }
+  .ulbra-page-curso:not(.ulbra-page-inst) .ulbra-sem .ulbra-head h2 { margin-top: 0; }
+  .ulbra-page-curso:not(.ulbra-page-inst) .ulbra-sem .ulbra-sem__top { padding-top: 0; margin-top: 0; }
+  .ulbra-page-curso:not(.ulbra-page-inst) .ulbra-sem .ulbra-sem__track { padding-top: 6px; }
+}
+@media (max-width: 767.98px) { .ulbra-page-curso:not(.ulbra-page-inst) .ulbra-sem .ulbra-sem__top { align-items: flex-start; } }
