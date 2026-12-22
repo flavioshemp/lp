@@ -1587,3 +1587,12 @@
   .ulbra-difs__title { grid-column: 2; grid-row: 1; margin: 0; max-width: none; font-size: 1.75rem; }
   .ulbra-difs__text { grid-column: 1 / -1; grid-row: 2; margin-top: 14px; }
 }
+/* Biomedicina · celular: selo Gold ao lado do título */
+@media (max-width: 767.98px) {
+  .ulbra-cgold__box { display: grid; grid-template-columns: 64px 1fr; column-gap: 14px; align-items: center; }
+  .ulbra-cgold__text { display: contents; }
+  .ulbra-cgold__icon { grid-column: 1; grid-row: 1; width: 64px; margin: 0; }
+  .ulbra-cgold .ulbra-h2 { grid-column: 2; grid-row: 1; margin: 0; font-size: 1.6rem; line-height: 1.15; }
+  .ulbra-cgold__text > :not(h2) { grid-column: 1 / -1; }
+  .ulbra-cgold__text > .ulbra-lead { margin-top: 18px; }
+}
