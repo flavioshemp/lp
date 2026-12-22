@@ -1615,3 +1615,9 @@
 }
 /* celular: a foto da seção de perfis não pode passar da largura da tela (gerava rolagem lateral) */
 @media (max-width: 991.98px) { .ulbra-perfis { overflow-x: hidden; overflow-x: clip; } }
+/* catálogo: menos espaço depois do filtro de unidades */
+.ulbra-cat__filtros { margin-bottom: 10px; }
+.ulbra-cat__status { margin-bottom: 12px; }
+.ulbra-cat__status:empty { display: none; }
+@media (max-width: 767.98px) { .ulbra-cat__filtros { padding-bottom: 10px; margin-bottom: 18px; } }
+@media (max-width: 767.98px) { .ulbra-cat__filtros { border-bottom: 0; padding-bottom: 0; margin-bottom: 22px; } }
