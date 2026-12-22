@@ -73,8 +73,7 @@
     closeMobileMenu();
 
     if (fb && fb.indexOf('#area-') === 0 && document.getElementById('cursos')) {           // área → abre a aba correspondente na Home
-      if (window.ulbraFiltroArea) window.ulbraFiltroArea(fb.slice(6));
-      scrollToEl(document.getElementById('cursos'));
+      scrollToEl(document.querySelector(fb) || document.getElementById('cursos'));
       return;
     }
     if (fb && document.querySelector(fb)) { scrollToEl(document.querySelector(fb)); return; }
@@ -92,8 +91,7 @@
 
   /* ---------- Home aberta com #area-… (vindo de uma página interna) ---------- */
   if (/^#area-/.test(location.hash) && document.getElementById('cursos')) {
-    if (window.ulbraFiltroArea) window.ulbraFiltroArea(location.hash.slice(6));
-    setTimeout(function () { scrollToEl(document.getElementById('cursos')); }, 300);
+    setTimeout(function () { scrollToEl(document.querySelector(location.hash) || document.getElementById('cursos')); }, 300);
   }
 
   /* ---------- Cartões do Gold Curriculum: toque abre/fecha (telas sem hover) ---------- */
@@ -249,7 +247,7 @@
 (function () {
   var sel = document.querySelector('[data-filtro-unidade]');
   var chips = document.querySelectorAll('[data-filtro-area]');
-  if (!sel || !chips.length) return;
+  if (!sel) return;
   var status = document.querySelector('[data-filtro-status]'), vazio = document.querySelector('[data-filtro-vazio]');
   var area = '';
   function aplicar() {

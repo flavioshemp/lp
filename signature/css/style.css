@@ -1484,3 +1484,6 @@
   .ulbra-cat__grupo { padding: 22px 20px 10px; margin-bottom: 16px; }
   .ulbra-cat__titulo { font-size: 1.4rem; }
 }
+/* catálogo: linha só entre cursos visíveis */
+.ulbra-cat__lista li, .ulbra-cat__lista li:last-child { border-bottom: 0; }
+.ulbra-cat__lista li:not([hidden]) ~ li:not([hidden]) { border-top: 1px solid rgba(255,255,255,.09); }
