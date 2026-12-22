@@ -1543,3 +1543,7 @@
 .ulbra-areas__fsel .custom-select:focus-visible { outline: 2px solid var(--ulbra-areia); outline-offset: 4px; }
 .ulbra-areas__fpin { left: 0; width: 17px; height: 17px; margin-top: -8.5px; }
 .ulbra-areas__fsel.is-ativo .custom-select { background-color: transparent; border-bottom: 2px solid var(--ulbra-areia); color: var(--ulbra-areia); }
+/* rodapé sem unidades: links institucionais alinhados à lista de cursos */
+.ulbra-footer__list--links { margin-top: 44px; }
+@media (max-width: 575.98px) { .ulbra-footer__list--links { margin-top: 40px; } }
+.ulbra-footer__list--links { margin-top: 48px; }
