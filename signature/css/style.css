@@ -1555,3 +1555,6 @@
   .ulbra-chero--page .ulbra-chero__copy { margin-top: -150px; }
   .ulbra-chero--page .ulbra-chero__badge { width: 64px; margin-bottom: 12px; }
 }
+/* Ajustes vindos do quadro "Biomedicina · versão mobile" */
+@media (max-width: 991.98px) { .ulbra-page-curso .ulbra-brand img { height: 70px; } }
+@media (max-width: 767.98px) { .ulbra-page-curso:not(.ulbra-page-inst) .ulbra-main > .ulbra-section, .ulbra-page-curso:not(.ulbra-page-inst) main > .ulbra-section { padding-top: 60px; } }
