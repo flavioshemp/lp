@@ -271,3 +271,14 @@
   sel.addEventListener('change', aplicar);
   window.ulbraFiltroArea = function (a) { area = document.querySelector('[data-filtro-area="' + a + '"]') ? a : ''; aplicar(); };
 })();
+
+/* Menu do celular: véu desfocado atrás do painel; tocar nele fecha o menu */
+(function () {
+  var menu = document.getElementById('ulbra-menu');
+  if (!menu) return;
+  var veu = document.createElement('div');
+  veu.className = 'ulbra-menu-veu';
+  veu.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(veu);
+  veu.addEventListener('click', function () { if (window.jQuery) jQuery(menu).collapse('hide'); });
+})();
