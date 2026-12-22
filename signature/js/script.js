@@ -90,7 +90,7 @@
   });
 
   /* ---------- Home aberta com #area-… (vindo de uma página interna) ---------- */
-  if (/^#area-/.test(location.hash) && document.getElementById('cursos')) {
+  if (/^#(area-|cursos$)/.test(location.hash) && document.getElementById('cursos')) {
     setTimeout(function () { scrollToEl(document.querySelector(location.hash) || document.getElementById('cursos')); }, 300);
   }
 
