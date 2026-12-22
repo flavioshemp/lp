@@ -1487,3 +1487,7 @@
 /* catálogo: linha só entre cursos visíveis */
 .ulbra-cat__lista li, .ulbra-cat__lista li:last-child { border-bottom: 0; }
 .ulbra-cat__lista li:not([hidden]) ~ li:not([hidden]) { border-top: 1px solid rgba(255,255,255,.09); }
+/* catálogo: 2 colunas no desktop */
+.ulbra-cat__grid { columns: 2; column-gap: 28px; }
+@media (min-width: 1200px) { .ulbra-cat__grupo { padding: 30px 34px 16px; } }
+@media (max-width: 767.98px) { .ulbra-cat__grid { columns: 1; } }
