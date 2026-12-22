@@ -1547,3 +1547,11 @@
 .ulbra-footer__list--links { margin-top: 44px; }
 @media (max-width: 575.98px) { .ulbra-footer__list--links { margin-top: 40px; } }
 .ulbra-footer__list--links { margin-top: 48px; }
+/* Páginas internas · hero no celular: foto mais baixa, degradê mais alto e conteúdo subindo sobre a foto */
+@media (max-width: 767.98px) {
+  .ulbra-chero--page { padding-top: 76px; }
+  .ulbra-chero--page .ulbra-chero__photo { height: 46vh; min-height: 280px; max-height: 400px; }
+  .ulbra-chero--page .ulbra-chero__photo img { -webkit-mask-image: linear-gradient(180deg, #000 18%, rgba(0,0,0,.8) 38%, rgba(0,0,0,.45) 58%, rgba(0,0,0,.15) 78%, transparent 94%); mask-image: linear-gradient(180deg, #000 18%, rgba(0,0,0,.8) 38%, rgba(0,0,0,.45) 58%, rgba(0,0,0,.15) 78%, transparent 94%); }
+  .ulbra-chero--page .ulbra-chero__copy { margin-top: -150px; }
+  .ulbra-chero--page .ulbra-chero__badge { width: 64px; margin-bottom: 12px; }
+}
