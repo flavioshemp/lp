@@ -1566,3 +1566,16 @@
   .ulbra-page-curso:not(.ulbra-page-inst) .ulbra-sem .ulbra-sem__track { padding-top: 6px; }
 }
 @media (max-width: 767.98px) { .ulbra-page-curso:not(.ulbra-page-inst) .ulbra-sem .ulbra-sem__top { align-items: flex-start; } }
+/* Biomedicina mobile · cartões dos semestres mais baixos (título e disciplinas) */
+@media (max-width: 767.98px) {
+  .ulbra-sem__track--v2 .ulbra-sem__title--bar,
+  .ulbra-sem__track--v2 .ulbra-sem__card:hover .ulbra-sem__title--bar { padding: 13px 18px 12px; font-size: 1.25rem; }
+  .ulbra-sem__track--v2 .ulbra-sem__list { padding: 6px 16px 12px; }
+  .ulbra-sem__track--v2 .ulbra-sem__list li,
+  .ulbra-sem__track--v2 .ulbra-sem__card:hover .ulbra-sem__list li,
+  .ulbra-sem__track--v2 .ulbra-sem__card:hover .ulbra-sem__list li:nth-child(n) { padding: 8px 4px; font-size: .9rem; line-height: 1.35; }
+  .ulbra-sem__track--v2 .ulbra-sem__list li.is-gold,
+  .ulbra-sem__track--v2 .ulbra-sem__card:hover .ulbra-sem__list li.is-gold { padding: 8px 10px; margin-top: 4px; }
+  .ulbra-sem__track--v2 .ulbra-sem__card { flex-basis: 86%; }
+}
+@media (max-width: 767.98px) { .ulbra-sem__track--v2 { align-items: flex-start; } .ulbra-sem__track--v2 .ulbra-sem__card { align-self: flex-start; height: auto; } }
