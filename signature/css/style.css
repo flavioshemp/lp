@@ -1638,3 +1638,6 @@
 body.ulbra-menu-open .ulbra-header { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
 /* FAQ: título alinhado ao topo do quadro das perguntas (sem acompanhar a rolagem) */
 @media (min-width: 992px) { .ulbra-faq__head { position: static; top: auto; margin-top: 0; } }
+/* Hero: "O SEU TEMPO IMPORTA" um pouco mais alto, para o R aparecer mais acima do boné */
+@media (min-width: 768px) { .ulbra-hero { --l1-top: 12.9vw; --l2-top: 15.7vw; } }
+@media (min-width: 992px) { .ulbra-hero { --l1-top: 6.9vw; --l2-top: 9.25vw; } }
