@@ -46,7 +46,6 @@ As posições ficam nas variáveis `--stage-h`, `--pos-x`, `--l1-*` e `--l2-*` d
    Quando todas existirem, o `.ulbra-toast` pode sair do HTML.
 4. **Endereço final do site**: as tags de compartilhamento (`og:url`, `og:image`, `twitter:image`) apontam para
    `https://flavioshemp.github.io/lp/signature/`. Troque pelo domínio definitivo em todas as páginas. A imagem é `img/compartilhar.jpg` (1200×630).
-5. **Política de Privacidade** (rodapé): o link está com `href="#"`.
 
 ## Comportamento no celular
 
